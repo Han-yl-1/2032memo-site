@@ -106,4 +106,19 @@ h1.title{font-size:clamp(19px,2.4vw,21px);line-height:1.5;font-weight:600;color:
 .more-langs .books{margin-top:6px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 ::selection{background:color-mix(in srgb,var(--accent) 24%,transparent)}
+.excerpt{margin:0 0 36px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.excerpt blockquote{margin:0;font:600 20px/1.8 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif}
+.excerpt p{margin:0 0 8px;text-wrap:pretty}.excerpt figcaption{font-size:14px;margin-top:10px}
+.acct{margin:12px 0 14px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.acct div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px;padding:8px 0}
+.acct div+div{border-top:1px solid var(--line)}
+.acct dt{color:var(--muted);font-size:15px}.acct dd{margin:0;font:700 clamp(21px,4.6vw,28px)/1.4 "Songti SC","STSong","Noto Serif CJK SC",Georgia,serif;font-variant-numeric:tabular-nums}
+.linkline{display:flex;flex-wrap:wrap;gap:8px 20px}
+.bets{margin:14px 0}
+.bets section{border-top:1px solid var(--line);padding:12px 0}
+.bets h3{font-size:16px;margin:0 0 4px}.bets dl{margin:0;font-size:14.5px;line-height:1.65}
+.bets dl div{display:grid;grid-template-columns:7.5em 1fr;gap:10px}
+html[lang^="zh"] .bets dl div{grid-template-columns:4em 1fr}
+.bets dt{color:var(--muted)}.bets dd{margin:0}
+.followline{font-size:15px;color:var(--muted);margin:12px 4px 0}
 footer{margin-top:52px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
