@@ -40,6 +40,11 @@
 - [Global Data per Second, AI Tokens, All Human Writing & 8 Billion Memories (Sections 105–106, 119H–119I)](https://2032memo.com/en/ledger/ai-tokens-data-and-memory.html) | [每秒字节、数据中心与 AI Token、人类全部文字与八十亿人记忆（第 105–106、119H–119I 节）](https://2032memo.com/ledger/ai-tokens-data-and-memory.html)
 - [Civilization in One Second & Back to One Person's Day (Sections 120–121)](https://2032memo.com/en/ledger/civilization-in-one-second.html) | [总账收束：一秒钟里的文明与回到一个人的一天（第 120–121 节）](https://2032memo.com/ledger/civilization-in-one-second.html)
 
+## Short Answers with Math and Sources
+- [How many AI tokens are all the books ever published?](https://2032memo.com/en/answers/how-many-tokens-are-all-books.html): About 13 trillion tokens. That is 130 million distinct books times roughly 100,000 tokens per book. It is a rough estimate, good to about a factor of two.
+- [How many seconds are in a human lifetime?](https://2032memo.com/en/answers/how-many-seconds-in-a-human-life.html): About 2.31 billion seconds, using the 2024 world average life expectancy of 73.3 years. That is about 26,772 days.
+- [How much power does humanity use?](https://2032memo.com/en/answers/how-much-power-does-humanity-use.html): About 19 terawatts on average in 2025. That is about 2,330 watts for every person alive, day and night.
+
 ## Pre-Registered Falsifiable Physics Predictions (P1–P6.1)
 - [6.5 Falsifiable Predictions & 21.8-μg Planck Gate (EN)](https://2032memo.com/en/predictions.html) | [六条半可证伪物理预言（中文）](https://2032memo.com/predictions.html)
 - OSF Pre-registration: https://doi.org/10.17605/OSF.IO/SPRZJ
