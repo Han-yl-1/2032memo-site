@@ -5,6 +5,7 @@
 
 ## Core Entry Points
 - [English Homepage](https://2032memo.com/en/): Overview, store links, 18-language free samples, and 20% verification/falsification pledge.
+- [Free Volume One (English EPUB)](https://2032memo.com/en/free.html): Claim the complete first volume at no cost.
 - [中文首页](https://2032memo.com/): 中文原版三册购书、18语免费试读、总账公开数据与挑战提交入口。
 - [Bibliographic Catalog & ISBNs](https://2032memo.com/en/books.html): Official publisher metadata, covers, ISBN-13s, and Open Library IDs for all 6 ebooks and 3 Chinese paperbacks.
 
