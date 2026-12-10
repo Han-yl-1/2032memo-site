@@ -1,0 +1,682 @@
+/* 2032memo.com v2 设计系统
+ * 审美融合：Apple（纯净画布与字阶克制）× Google（清晰分级导览）× Anthropic（温暖人文编辑排版）
+ * 严格遵循 frontend-design 守则：零 AI 模板感、护眼行宽、清晰信息层级。
+ */
+
+:root {
+  --bg: #FFFFFF;
+  --bg-soft: #F5F6F8;
+  --bg-paper: #FAFBFD;
+  --ink: #111318;
+  --ink-2: #4B5260;
+  --ink-3: #6E7685;
+  --line: #E5E7EB;
+  --line-strong: #CFD5DF;
+  --accent: #0B57D0;
+  --accent-soft: #EEF4FF;
+  --age-primary: #0F766E;
+  --age-middle: #1D4ED8;
+  --age-high1: #4338CA;
+  --sans: "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Hiragino Sans GB", sans-serif;
+  --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+  --max: 1120px;
+  --measure: 66ch;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body { margin: 0; background: var(--bg); color: var(--ink); }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 顶栏：Apple 式克制毛玻璃导航 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+.brand:hover { text-decoration: none; }
+.brand-sub {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ink-3);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+.nav-links a { color: var(--ink-2); font-weight: 500; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); text-decoration: none; }
+.nav-links a[aria-current="page"] { font-weight: 600; }
+.nav-lang {
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+/* 首屏 Hero：唯一大胆视觉焦点——年龄之门 + 科学阶梯书脊墙 */
+.hero {
+  padding: 72px 0 56px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.hero-title {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: clamp(32px, 4.4vw, 52px);
+  line-height: 1.18;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.hero-lead {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.72;
+  color: var(--ink-2);
+  max-width: 54ch;
+}
+
+/* 三档年龄选择器（Google 清晰分段控件） */
+.age-picker {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.age-btn {
+  appearance: none;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+.age-btn:hover { border-color: var(--ink); }
+.age-btn[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+.age-btn-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.age-btn-range {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+.age-btn[aria-pressed="true"] .age-btn-range { color: rgba(255, 255, 255, 0.78); }
+
+.age-note {
+  margin: 0 0 28px;
+  font-size: 14px;
+  color: var(--ink-2);
+  min-height: 48px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover { text-decoration: none; }
+.btn-primary {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+.btn-primary:hover { background: #0842A0; }
+.btn-secondary {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.btn-secondary:hover { border-color: var(--ink); }
+.btn-sm {
+  height: 36px;
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+/* 科学成长阶梯书脊墙（与年龄档位实时联动） */
+.spine-wall {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.spine-item {
+  display: grid;
+  grid-template-columns: 92px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  transition: border-color 0.16s ease, opacity 0.18s ease, background-color 0.16s ease;
+}
+.spine-item:hover {
+  border-color: var(--ink);
+  text-decoration: none;
+}
+.spine-item.is-dim { opacity: 0.42; }
+.spine-item.is-match {
+  border-color: var(--spine-c, var(--accent));
+  background: var(--bg-paper);
+}
+
+.spine-step {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--spine-c, var(--accent));
+  white-space: nowrap;
+}
+.spine-main strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.spine-main span {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.spine-age {
+  font-size: 12px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+/* 通用区块节奏 */
+.section {
+  padding: 72px 0;
+  border-bottom: 1px solid var(--line);
+}
+.section-soft {
+  background: var(--bg-soft);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+.section-head h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.section-head p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: var(--ink-2);
+  max-width: 58ch;
+}
+
+/* AI 领航伴读台（人机交互核心区） */
+.ai-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.ai-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.q-btn {
+  appearance: none;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.q-btn:hover { border-color: var(--line-strong); }
+.q-btn[aria-selected="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.ai-answer-panel {
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  padding: 28px 30px;
+}
+
+.ai-age-tabs {
+  display: inline-flex;
+  gap: 6px;
+  padding: 4px;
+  background: var(--bg-soft);
+  border-radius: 999px;
+  margin-bottom: 22px;
+}
+.ai-age-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.ai-age-tab[aria-selected="true"] {
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(17, 19, 24, 0.08);
+}
+
+.ai-q-title {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.ai-q-body {
+  margin: 0 0 24px;
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: var(--ink);
+  max-width: var(--measure);
+}
+
+.ai-source-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.ai-source-meta {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.ai-source-meta strong { color: var(--ink); }
+
+/* 书系网格：克制的结构化列表，非千篇一律浮雕卡片 */
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.book-entry {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px 28px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--book-c, var(--accent));
+  border-radius: 10px;
+}
+
+.book-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-bottom: 10px;
+}
+.book-age-tag {
+  color: var(--book-c, var(--accent));
+  font-weight: 600;
+}
+
+.book-entry h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.3;
+}
+.book-sub {
+  margin: 4px 0 14px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.book-pitch {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.book-chapters {
+  margin: 0 0 20px;
+  padding: 14px 0 0 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.book-chapters li { margin-bottom: 4px; }
+
+.book-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.book-spec {
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+.book-acts {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 序章沉浸阅读区（Anthropic 编辑排版 + 苹果图书纸感） */
+.reader-shell {
+  max-width: 740px;
+  margin: 0 auto;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 40px 44px;
+}
+
+.reader-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.reader-toolbar-title {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.font-controls {
+  display: inline-flex;
+  gap: 6px;
+}
+.font-btn {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.font-btn[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+
+.reader-article {
+  font-family: var(--serif);
+  font-size: var(--reader-size, 18px);
+  line-height: 1.9;
+  color: var(--ink);
+}
+.reader-article h3 {
+  margin: 0 0 22px;
+  font-size: 1.45em;
+  line-height: 1.3;
+}
+.reader-article p { margin: 0 0 18px; }
+
+/* 旗舰《2032》横幅与自主印刷直发说明 */
+.flagship-box {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+.flagship-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  display: block;
+}
+.flagship-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.direct-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.direct-col h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.direct-col p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
+/* 筛选条（books.html） */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filter-pill {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink-2);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.filter-pill[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+.search-input {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 14px;
+  min-width: 240px;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+/* 18 语试读链接条 */
+.lang-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.lang-list a {
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 13.5px;
+  color: var(--ink);
+  background: var(--bg);
+}
+.lang-list a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* 页脚 */
+.site-footer {
+  padding: 40px 0 56px;
+  font-size: 13.5px;
+  color: var(--ink-3);
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.footer-links a { color: var(--ink-2); }
+
+/* 响应式适配：平板与手机 */
+@media (max-width: 900px) {
+  .hero-grid, .ai-studio, .book-list, .direct-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero { padding: 48px 0 40px; }
+  .section { padding: 52px 0; }
+  .flagship-box { grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
+  .reader-shell { padding: 28px 22px; }
+}
+
+@media (max-width: 600px) {
+  .header-inner { padding: 0 16px; }
+  .brand-sub { display: none; }
+  .nav-links { gap: 14px; font-size: 13px; }
+  .container { padding: 0 16px; }
+  .age-picker { grid-template-columns: 1fr; }
+  .spine-item { grid-template-columns: 1fr; gap: 4px; }
+  .flagship-box { grid-template-columns: 1fr; }
+  .flagship-cover { max-width: 180px; }
+  .search-input { width: 100%; min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
