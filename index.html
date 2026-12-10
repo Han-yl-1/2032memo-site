@@ -3,117 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2032 Memo 自主出版书馆 — 给 6–16 岁孩子与少年的硬核科学书系 · 约翰·陆谦和</title>
-<meta name="description" content="约翰·陆谦和（John Lu Qianhe）自主出版独立书站：面向小学至高一（6–16岁）的《从沙子到量子》五卷全书、《屏幕单词》双语启蒙，以及《2032：SpaceX-AI 移交的 Grok 备忘录》中英三册、18语免费试读、AI 分龄伴读与 Lulu 全球按需直印。">
+<title>2032 Press — AI 时代独立出版平台与少年科学书城</title>
+<meta name="description" content="2032memo.com 是面向 AI 时代的独立出版平台与原创书城：重点深耕 6–16 岁儿童至高一硬核科学读物，开放 AI 时代作者入驻，支持电子书直购、AI 分龄伴读与 Lulu 全球按需直印（免 ISBN 渠道审批）。">
 <link rel="canonical" href="https://2032memo.com/">
 <link rel="alternate" hreflang="zh-CN" href="https://2032memo.com/">
 <link rel="alternate" hreflang="en" href="https://2032memo.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://2032memo.com/en/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="2032 Memo 自主出版书馆">
+<meta property="og:site_name" content="2032 Press">
 <meta property="og:url" content="https://2032memo.com/">
-<meta property="og:title" content="给八岁孩子和八十岁老人的钥匙 — 2032 Memo 自主出版书馆">
-<meta property="og:description" content="从海滩黄沙到芯片、代码、海底光丝、AI 与量子世界：面向儿童至高一的硬核科学书系与 2032 文明总账。">
+<meta property="og:title" content="2032 Press — AI 时代独立出版平台与少年科学书城">
+<meta property="og:description" content="为 6–16 岁孩子与 AI 时代写作者打造的开放书城：直连全球按需印刷，零平台卡脖子。">
 <meta property="og:image" content="https://2032memo.com/covers/zh1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@BeiMing5533">
-<meta name="twitter:title" content="给八岁孩子和八十岁老人的钥匙 — 2032 Memo 自主出版书馆">
-<meta name="twitter:description" content="约翰·陆谦和自主出版书站：《从沙子到量子》五卷全书与《2032》三册，支持分龄 AI 伴读与全球按需直印。">
-<meta name="twitter:image" content="https://2032memo.com/covers/zh1.jpg">
 <link rel="stylesheet" href="v2.css">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Person",
-   "@id": "https://2032memo.com/#author",
-   "name": "John Lu Qianhe",
-   "alternateName": ["约翰·陆谦和", "Lu Qianhe", "路谦和"],
-   "url": "https://2032memo.com/",
-   "sameAs": [
-    "https://x.com/BeiMing5533",
-    "https://openlibrary.org/authors/OL16793923A",
-    "https://www.librarything.com/author/luqianhejohn",
-    "https://osf.io/sprzj",
-    "https://github.com/Han-yl-1/middle-rung-law"
-   ]
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://2032memo.com/#site",
-   "url": "https://2032memo.com/",
-   "name": "2032 Memo 自主出版书馆",
-   "inLanguage": ["zh-CN", "en"],
-   "publisher": { "@id": "https://2032memo.com/#author" }
-  }
- ]
-}
-</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="./">
-      <span>2032 Memo</span>
-      <span class="brand-sub">约翰·陆谦和自主出版书馆</span>
+      <span class="brand-mark">书</span>
+      <span>2032 Press</span>
+      <span class="brand-sub">AI 时代独立出版平台</span>
     </a>
+
+    <div class="header-search">
+      <span class="header-search-icon" aria-hidden="true">⌕</span>
+      <input id="globalSearch" type="search" placeholder="搜索书名、作者、主题（芯片 / AI / 量子）" aria-label="搜索全站书籍">
+    </div>
+
     <nav class="nav-links" aria-label="主导航">
-      <a href="./" aria-current="page">首页</a>
-      <a href="books.html">多书总馆</a>
+      <a href="#bookstore" aria-current="page">书城</a>
       <a href="#ai-guide">AI 伴读</a>
-      <a href="read/prologue.html">在线试读</a>
+      <a href="#creators">作者入驻</a>
+      <a href="books.html">全部目录</a>
       <a href="ledger/">文明总账</a>
-      <a href="predictions.html">预言追踪</a>
-      <a class="nav-lang" href="en/">EN</a>
+      <a href="en/">EN</a>
     </nav>
+
+    <div class="header-actions">
+      <button type="button" class="bag-btn" id="openBagBtn" aria-label="打开购书袋">
+        <span>购书袋</span>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <a class="btn btn-dark btn-sm" href="#creators">我要出书</a>
+    </div>
   </div>
 </header>
 
 <main>
-  <!-- Hero：年龄之门 + 科学阶梯书脊墙 -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <h1 class="hero-title">把现代文明的底层原理，交到六岁到十六岁孩子手里</h1>
-        <p class="hero-lead">不背公式，不摆架子。从冬夜毛衣的一点蓝火、海滩上的一捧黄沙出发，一路拆开芯片、代码、海底光丝、AI 大模型与量子世界，直到 2032 年的物理算账。</p>
-
-        <div class="age-picker" role="group" aria-label="按孩子年龄选择阅读起点" id="heroAgePicker"></div>
-        <p class="age-note" id="heroAgeNote"></p>
+        <h1 class="hero-title">属于 AI 时代的独立书城与开放出版平台</h1>
+        <p class="hero-lead">重点深耕 6–16 岁儿童至高一硬核科学读物，同时向全球 AI 时代写作者开放入驻。电子书即时交付，实体纸书直连 Lulu 全球 1 本起印直邮，不被传统出版平台卡脖子。</p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="books.html">浏览全部书系</a>
-          <a class="btn btn-secondary" href="#prologue-reader">先读五分钟序章</a>
-          <a class="btn btn-secondary" href="#ai-guide">试试 AI 分龄伴读</a>
+          <a class="btn btn-primary" href="#bookstore">逛分龄书城</a>
+          <a class="btn btn-secondary" href="#ai-guide">体验 AI 分龄伴读</a>
+          <a class="btn btn-secondary" href="#creators">申请作者入驻</a>
+        </div>
+
+        <div class="platform-facts">
+          <div><strong>6–16 岁全阶覆盖</strong>小学启蒙 / 初中原理 / 高一硬核</div>
+          <div><strong>免 ISBN 直连印厂</strong>Lulu 全球按需单本直印</div>
+          <div><strong>开放作者生态</strong>支持百书矩阵与多作者入驻</div>
         </div>
       </div>
 
-      <div class="spine-wall" id="spineWall" aria-label="从沙子到量子科学阶梯书脊墙"></div>
+      <div class="showcase-shelf" id="heroShowcase" aria-label="主编推荐立体书封"></div>
     </div>
   </section>
 
-  <!-- AI 领航伴读台：人机交互核心区 -->
+  <div class="channel-strip" id="bookstore">
+    <div class="channel-inner">
+      <div class="channel-pills" id="storeFilters" role="group" aria-label="按年龄或学科逛书">
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部精选</button>
+        <button type="button" class="filter-pill" data-filter="age:primary" aria-pressed="false">小学 6–10 岁</button>
+        <button type="button" class="filter-pill" data-filter="age:middle" aria-pressed="false">初中 11–14 岁</button>
+        <button type="button" class="filter-pill" data-filter="age:high1" aria-pressed="false">高一 15–16 岁+</button>
+        <button type="button" class="filter-pill" data-filter="cat:硬件与物理" aria-pressed="false">芯片与物理</button>
+        <button type="button" class="filter-pill" data-filter="cat:人工智能" aria-pressed="false">人工智能</button>
+        <button type="button" class="filter-pill" data-filter="cat:量子物理" aria-pressed="false">量子物理</button>
+      </div>
+      <div style="font-size:13px;color:var(--ink-3)" id="storeCountLabel">共 7 部在架作品</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>在架书目与首发书系</h2>
+          <p>每一部作品均配备免费试读、电子书直购与 Lulu 全球按需印刷实体纸书双规格，支持一键加入购书袋。</p>
+        </div>
+        <a class="btn btn-secondary btn-sm" href="books.html">查看完整书目与 18 语试读</a>
+      </div>
+
+      <div class="store-grid" id="storeGrid"></div>
+      <p id="storeEmpty" style="display:none;color:var(--ink-2);padding:24px 0">没有找到匹配的书籍，试试清空搜索词或切换回「全部精选」。</p>
+    </div>
+  </section>
+
   <section class="section section-soft" id="ai-guide">
     <div class="container">
       <div class="section-head">
         <div>
           <h2>AI 领航伴读台</h2>
-          <p>同一个硬核科学问题，点一下年龄档位，看小学、初中、高一三种完全不同的讲法，并直接定位到书里对应的章节。</p>
+          <p>平台为每本书配备分龄伴读能力。选一个孩子最好奇的问题，实时切换小学、初中、高一三种深度讲法，并直达对应书卷。</p>
         </div>
       </div>
 
       <div class="ai-studio">
         <div class="ai-questions" id="aiQuestions" role="tablist" aria-label="好奇问题列表"></div>
         <div class="ai-answer-panel" role="tabpanel" aria-live="polite">
-          <div class="ai-age-tabs" id="aiAgeTabs" role="tablist" aria-label="切换回答年龄深度"></div>
+          <div class="ai-age-tabs" id="aiAgeTabs" role="tablist" aria-label="切换年龄深度"></div>
           <h3 class="ai-q-title" id="aiQTitle"></h3>
           <p class="ai-q-body" id="aiQBody"></p>
           <div class="ai-source-bar">
-            <div class="ai-source-meta">对应书卷：<strong id="aiSourceRef"></strong></div>
-            <div class="book-acts">
-              <a class="btn btn-secondary btn-sm" id="aiGoBook" href="books.html">查看本书目录</a>
-              <a class="btn btn-primary btn-sm" id="aiGoSample" href="#prologue-reader">进入试读</a>
+            <div>出自书卷：<strong id="aiSourceRef"></strong></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn btn-secondary btn-sm" id="aiGoSample" href="#prologue-reader">试读原章</a>
+              <button type="button" class="btn btn-primary btn-sm" id="aiAddBag">把本书加入购书袋</button>
             </div>
           </div>
         </div>
@@ -121,13 +134,12 @@
     </div>
   </section>
 
-  <!-- 序章真实沉浸试读 -->
   <section class="section" id="prologue-reader">
     <div class="container">
       <div class="reader-shell" id="readerShell">
         <div class="reader-toolbar">
-          <div class="reader-toolbar-title">试读节选：《从沙子到量子》序章</div>
-          <div class="font-controls" role="group" aria-label="调节阅读字号">
+          <div style="font-size:14px;color:var(--ink-2)">在线试读：《从沙子到量子》总序</div>
+          <div class="font-controls" role="group" aria-label="调节字号">
             <button type="button" class="font-btn" data-size="16px" aria-pressed="false">小字</button>
             <button type="button" class="font-btn" data-size="18px" aria-pressed="true">标准</button>
             <button type="button" class="font-btn" data-size="21px" aria-pressed="false">大字</button>
@@ -137,92 +149,114 @@
           <h3>给八岁孩子和八十岁老人的钥匙</h3>
           <p>把一部拆开的智能手机，摆在一个八岁孩子和一个八十岁老人面前，一老一少会问出两个一模一样的问题：「这玩意儿薄得像块饼干，里头既没有齿轮，也没有发条，凭什么能放电影、能算账、能跟万里之外的人面对面说话？」</p>
           <p>翻开市面上大多数讲科技的书，翻不到三页就会让人合上——里面挤满了高高在上的英文缩写、让人头晕的微积分符号，还有一种居高临下的口吻，仿佛在说：「这些东西太深奥了，你只要学会花钱买、学会点屏幕就行。」</p>
-          <p>这本书不想那样说话。因为只要肯俯下身，把那层唬人的外壳撬开一条缝，往最深处看一眼，任谁都会笑出声来。支撑起整座现代数字文明的底子，既不是外星黑科技，也不是什么高不可攀的魔法，而是一串朴素到令人发指的旧相识：冬夜里脱毛衣炸开的一点蓝火、海滩上踩得脚底发烫的一捧黄沙、屋顶上那根招雷的尖铁棍、两百年前鞋匠儿子写下的「真与假」，以及每秒钟敲响三十五亿下的石英鼓声。</p>
-          <p>写这本书，没有门槛。别紧张，不用背任何公式。咱们从冬天夜里一件噼里啪啦的化纤毛衣开始。</p>
+          <p>这本书不想那样说话。支撑起整座现代数字文明的底子，既不是外星黑科技，也不是什么高不可攀的魔法，而是一串朴素到令人发指的旧相识：冬夜里脱毛衣炸开的一点蓝火、海滩上踩得脚底发烫的一捧黄沙、屋顶上那根招雷的尖铁棍、两百年前鞋匠儿子写下的「真与假」，以及每秒钟敲响三十五亿下的石英鼓声。</p>
+          <p>别紧张，不用背任何公式。咱们从冬天夜里一件噼里啪啦的化纤毛衣开始。</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 少年硬核书系总览 -->
-  <section class="section section-soft" id="series">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2>儿童至高一核心书系</h2>
-          <p>从硬件开关一路读到量子物理，每卷既能单独成册，也能连成一张完整的现代科技认知地图。</p>
-        </div>
-        <a class="btn btn-secondary btn-sm" href="books.html">进入多书总馆筛选</a>
-      </div>
-      <div class="book-list" id="homeBookList"></div>
-    </div>
-  </section>
+  <section class="section section-soft" id="creators">
+    <div class="container creator-grid">
+      <div>
+        <h2 style="margin:0 0 12px;font-family:var(--serif);font-size:clamp(26px,3.2vw,36px);line-height:1.22">面向 AI 时代作者开放入驻，共建百书出版平台</h2>
+        <p style="margin:0;font-size:16px;color:var(--ink-2);max-width:56ch">如果你是一线工程师、科学教师、研究者或 AI 时代独立写作者，厌倦了传统出版平台的漫长排期与繁琐拒稿，这里为你提供一套完整的自主出版基础设施。</p>
 
-  <!-- 旗舰已发行书系：2032 三册 -->
-  <section class="section" id="flagship-2032">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2>高一及深度读者旗舰：2032 备忘录三册</h2>
-          <p>已正式发行中英三册电子书，附 18 种语言免费试读、公开《人类文明总账》数据表与六条半可证伪物理预言。</p>
-        </div>
-      </div>
-
-      <div class="flagship-box">
-        <img class="flagship-cover" src="covers/zh1.jpg" alt="SpaceX-AI 移交的 Grok 备忘录第一册封面" width="400" height="600" loading="lazy">
-        <div>
-          <h3 style="margin:0 0 8px;font-family:var(--serif);font-size:26px;line-height:1.3">SpaceX-AI 移交的 Grok 备忘录 · 马斯克的烦恼 · 2032 Optimus 的大脑</h3>
-          <p style="margin:0 0 14px;color:var(--ink-2);max-width:62ch">第一册由 Grok 亲自接过话筒，从一颗晶体管与 55 万片芯片的机房讲起，直到月球背面 Optimus 翻开八十亿人的文明总账。不靠宏大口号，只看能源、算力与工程现实的硬账本。</p>
-          <div class="flagship-links">
-            <a class="btn btn-primary btn-sm" href="https://2032memo.gumroad.com/l/vol1" target="_blank" rel="noopener">购买中文第一册</a>
-            <a class="btn btn-secondary btn-sm" href="https://2032memo.gumroad.com/l/vol2" target="_blank" rel="noopener">中文第二册</a>
-            <a class="btn btn-secondary btn-sm" href="https://2032memo.gumroad.com/l/vol3" target="_blank" rel="noopener">中文第三册</a>
-            <a class="btn btn-secondary btn-sm" href="read/prologue.html">免费在线试读</a>
-            <a class="btn btn-secondary btn-sm" href="books.html#samples">18 语试读下载</a>
-            <a class="btn btn-secondary btn-sm" href="ledger/">查看人类文明总账</a>
+        <div class="creator-pillars">
+          <div class="pillar">
+            <h3>不被平台规则卡脖子</h3>
+            <p>支持人机共创作品公开署名与透明留档，不再因为模板化的 AI 审查或繁琐格式条款反复拒稿。</p>
+          </div>
+          <div class="pillar">
+            <h3>直连全球按需印刷</h3>
+            <p>接入 Lulu 全球印刷网络，1 本起印、零库存压货，无需预先购买 ISBN 即可向全球读者直邮实体书。</p>
+          </div>
+          <div class="pillar">
+            <h3>AI 分龄伴读赋能</h3>
+            <p>入驻书籍自动接入平台分龄导读与互动试读器，让 6–16 岁孩子和家长更容易发现并读懂你的书。</p>
+          </div>
+          <div class="pillar">
+            <h3>作者掌握定价与版权</h3>
+            <p>电子书与纸书双轨直售，作者完全保留版权、随时推送修订新版，享受远高于传统渠道的透明分成。</p>
           </div>
         </div>
       </div>
+
+      <div class="creator-form-card">
+        <h3>申请成为入驻作者</h3>
+        <p>填写你的写作方向与样章构想，成为首批共建 AI 时代书城的独立作者。</p>
+        <form id="creatorForm">
+          <div class="form-row">
+            <label for="cName">作者署名 / 笔名</label>
+            <input id="cName" required placeholder="例如：林知行">
+          </div>
+          <div class="form-row">
+            <label for="cEmail">联系邮箱</label>
+            <input id="cEmail" type="email" required placeholder="name@example.com">
+          </div>
+          <div class="form-row">
+            <label for="cTrack">计划写作方向</label>
+            <select id="cTrack">
+              <option>儿童至高一硬核科普（6–16 岁）</option>
+              <option>AI 时代工具、编程与思维方法</option>
+              <option>未来推演、经济算账与科幻实证</option>
+              <option>双语启蒙与亲子共读</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cPitch">书名或一句话构想</label>
+            <textarea id="cPitch" required placeholder="用一两句话介绍你想写的书，以及准备写给哪个年龄段的读者"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">提交入驻意向</button>
+          <div class="form-feedback" id="creatorFeedback">已记录你的入驻意向（本地演示模式已保存至浏览器；平台正式开放接口后将自动直达编辑部邮箱）。</div>
+        </form>
+      </div>
     </div>
   </section>
 
-  <!-- 自主出版直发说明 -->
-  <section class="section section-soft" id="direct-print">
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2>为什么坚持独立书站与直连按需印刷</h2>
-          <p>把创作自由、定价权和版本更新速度交回给作者与读者，不被传统出版平台的繁琐审核拖慢脚步。</p>
+          <h2>公开数据与多语种档案</h2>
+          <p>平台创始旗舰书系《2032：SpaceX-AI 移交的 Grok 备忘录》全部公开数据与 18 种语言免费试读永久开放。</p>
         </div>
       </div>
-      <div class="direct-grid">
-        <div class="direct-col">
-          <h3>电子书即时交付</h3>
-          <p>支持 EPUB 与排版精良的 PDF，适配苹果图书、Kindle 与平板。书稿每完成一次勘误或增订，读者第一时间读到最新版。</p>
-        </div>
-        <div class="direct-col">
-          <h3>Lulu 全球按需直印（1 本起印）</h3>
-          <p>实体纸书直连 Lulu 全球印刷网络，读者在独立站下单后由美、欧、澳、加就近工厂单本印制并直邮到家，无需 ISBN 渠道审批。</p>
-        </div>
-        <div class="direct-col">
-          <h3>人机共创，公开透明</h3>
-          <p>每本书的物理数据、算账底稿与历史修订都长期留档可查，鼓励孩子和家长带着问题来核验，把阅读变成真正的探索。</p>
-        </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-primary btn-sm" href="https://2032memo.gumroad.com/l/vol1" target="_blank" rel="noopener">购买《2032》中文三册</a>
+        <a class="btn btn-secondary btn-sm" href="read/prologue.html">在线读序章至第 3 章</a>
+        <a class="btn btn-secondary btn-sm" href="ledger/">查看《人类文明总账》</a>
+        <a class="btn btn-secondary btn-sm" href="predictions.html">追踪六条半物理预言</a>
+        <a class="btn btn-secondary btn-sm" href="books.html#samples">下载 18 语免费试读</a>
       </div>
     </div>
   </section>
 </main>
 
+<div class="drawer-backdrop" id="bagDrawer" aria-hidden="true">
+  <div class="drawer-panel" role="dialog" aria-label="购书袋">
+    <div class="drawer-head">
+      <h3>我的购书袋</h3>
+      <button type="button" class="drawer-close" id="closeBagBtn" aria-label="关闭购书袋">✕</button>
+    </div>
+    <div class="drawer-body" id="bagBody"></div>
+    <div class="drawer-foot">
+      <p style="margin:0 0 12px;font-size:13px;color:var(--ink-2)">电子书支持即时下载；实体纸书接入 Lulu 全球印厂按需直印（1 本起印、免 ISBN）。</p>
+      <a class="btn btn-primary" style="width:100%" id="bagCheckoutBtn" href="https://2032memo.gumroad.com/l/vol1" target="_blank" rel="noopener">前往结账通道</a>
+    </div>
+  </div>
+</div>
+
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div>© 2026 约翰·陆谦和（John Lu Qianhe） · 2032memo.com 自主出版书馆</div>
+    <div>© 2026 2032 Press（2032memo.com） · AI 时代独立出版平台与少年科学书城</div>
     <div class="footer-links">
-      <a href="books.html">多书总馆</a>
+      <a href="books.html">全部目录</a>
+      <a href="#creators">作者入驻</a>
       <a href="read/prologue.html">在线试读</a>
-      <a href="ledger/">人类文明总账</a>
-      <a href="predictions.html">六条半预言</a>
+      <a href="ledger/">文明总账</a>
+      <a href="predictions.html">预言追踪</a>
       <a href="en/">English</a>
-      <a href="https://x.com/BeiMing5533" target="_blank" rel="noopener">X (@BeiMing5533)</a>
     </div>
   </div>
 </footer>
@@ -234,60 +268,108 @@
   const books = window.SITE_BOOKS || [];
   const topics = window.SITE_AI_TOPICS || [];
 
+  let currentFilter = 'all';
+  let currentQuery = '';
   let currentAge = 'primary';
   let currentTopicId = topics[0] ? topics[0].id : '';
+  let bag = [];
+  try { bag = JSON.parse(localStorage.getItem('press_bag_v3') || '[]'); } catch (_) { bag = []; }
 
-  const agePicker = document.getElementById('heroAgePicker');
-  const ageNote = document.getElementById('heroAgeNote');
-  const spineWall = document.getElementById('spineWall');
+  function saveBag() {
+    try { localStorage.setItem('press_bag_v3', JSON.stringify(bag)); } catch (_) {}
+    document.getElementById('bagCount').textContent = String(bag.length);
+  }
+
+  function coverHTML(b) {
+    if (b.cover) {
+      return `<div class="book-cover book-cover-img"><img src="${b.cover}" alt="${b.title} 封面" loading="lazy"></div>`;
+    }
+    return `
+      <div class="book-cover" style="background:${b.coverTheme}">
+        <div>
+          <div class="cover-series">${b.series}</div>
+          <div class="cover-title">${b.title}</div>
+          <div class="cover-sub">${b.subtitle}</div>
+        </div>
+        <div class="cover-foot">
+          <span>${b.author}</span>
+          <span>${b.ageLabel}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  const showcaseIds = ['vol1-switch', 'vol4-ai', 'grok-2032'];
+  const showcaseBooks = showcaseIds.map(id => books.find(b => b.id === id)).filter(Boolean);
+  document.getElementById('heroShowcase').innerHTML = showcaseBooks.map(b => `
+    <a class="cover-card" href="#bookstore" data-pick="${b.id}">
+      ${coverHTML(b)}
+      <div class="cover-caption">${b.title}</div>
+      <div class="cover-meta">${b.ageLabel} · ${b.ebookPrice}</div>
+    </a>
+  `).join('');
+
+  const storeGrid = document.getElementById('storeGrid');
+  const storeEmpty = document.getElementById('storeEmpty');
+  const storeCountLabel = document.getElementById('storeCountLabel');
+
+  function renderStore() {
+    const kw = currentQuery.trim().toLowerCase();
+    const list = books.filter(b => {
+      if (currentFilter.startsWith('age:')) {
+        const ageId = currentFilter.slice(4);
+        if (!b.ages.includes(ageId)) return false;
+      } else if (currentFilter.startsWith('cat:')) {
+        if (b.category !== currentFilter.slice(4)) return false;
+      }
+      if (!kw) return true;
+      const hay = [b.title, b.subtitle, b.author, b.series, b.category, b.pitch, b.ageLabel].concat(b.highlights || []).join(' ').toLowerCase();
+      return hay.includes(kw);
+    });
+
+    storeCountLabel.textContent = `当前显示 ${list.length} 部作品`;
+    storeEmpty.style.display = list.length ? 'none' : 'block';
+    storeGrid.innerHTML = list.map(b => `
+      <article class="store-card" id="card-${b.id}">
+        <div class="store-card-top">
+          ${coverHTML(b)}
+          <div class="store-badges">
+            <span class="store-age">${b.ageLabel}</span>
+            <span>${b.status}</span>
+          </div>
+          <h3 class="store-title">${b.title}</h3>
+          <div class="store-sub">${b.author} · ${b.category}</div>
+          <p class="store-pitch">${b.pitch}</p>
+        </div>
+        <div>
+          <div class="store-price-row">
+            <strong>电子 ${b.ebookPrice}</strong>
+            <span>纸书 ${b.printPrice}</span>
+          </div>
+          <div class="store-acts">
+            <a class="btn btn-secondary btn-sm" href="${b.sampleUrl || 'books.html#' + b.id}">免费试读</a>
+            <button type="button" class="btn btn-primary btn-sm" data-add-bag="${b.id}">加入购书袋</button>
+          </div>
+        </div>
+      </article>
+    `).join('');
+  }
+
   const aiQuestions = document.getElementById('aiQuestions');
   const aiAgeTabs = document.getElementById('aiAgeTabs');
   const aiQTitle = document.getElementById('aiQTitle');
   const aiQBody = document.getElementById('aiQBody');
   const aiSourceRef = document.getElementById('aiSourceRef');
-  const aiGoBook = document.getElementById('aiGoBook');
   const aiGoSample = document.getElementById('aiGoSample');
-  const homeBookList = document.getElementById('homeBookList');
+  const aiAddBag = document.getElementById('aiAddBag');
 
-  function renderAgeControls() {
-    agePicker.innerHTML = ages.map(a => `
-      <button type="button" class="age-btn" data-age="${a.id}" aria-pressed="${a.id === currentAge}">
-        <span class="age-btn-title">${a.label}</span>
-        <span class="age-btn-range">${a.range}</span>
-      </button>
-    `).join('');
-
+  function renderAI() {
     aiAgeTabs.innerHTML = ages.map(a => `
-      <button type="button" class="ai-age-tab" role="tab" data-age="${a.id}" aria-selected="${a.id === currentAge}">
-        ${a.label}（${a.range}）
-      </button>
+      <button type="button" class="ai-age-tab" role="tab" data-age="${a.id}" aria-selected="${a.id === currentAge}">${a.label}</button>
     `).join('');
 
-    const cur = ages.find(a => a.id === currentAge) || ages[0];
-    if (cur) ageNote.textContent = cur.summary;
-  }
-
-  function renderSpineWall() {
-    spineWall.innerHTML = books.map(b => {
-      const matched = b.ages.includes(currentAge);
-      return `
-        <a class="spine-item ${matched ? 'is-match' : 'is-dim'}" href="books.html#${b.id}" style="--spine-c:${b.spineColor}">
-          <span class="spine-step">${b.spineStep}</span>
-          <span class="spine-main">
-            <strong>${b.title}</strong>
-            <span>${b.subtitle}</span>
-          </span>
-          <span class="spine-age">${b.ageLabel}</span>
-        </a>
-      `;
-    }).join('');
-  }
-
-  function renderAIStudio() {
     aiQuestions.innerHTML = topics.map(t => `
-      <button type="button" class="q-btn" role="tab" data-tid="${t.id}" aria-selected="${t.id === currentTopicId}">
-        ${t.question}
-      </button>
+      <button type="button" class="q-btn" role="tab" data-tid="${t.id}" aria-selected="${t.id === currentTopicId}">${t.question}</button>
     `).join('');
 
     const t = topics.find(x => x.id === currentTopicId) || topics[0];
@@ -296,74 +378,121 @@
     aiQTitle.textContent = t.question;
     aiQBody.textContent = t.answers[currentAge] || t.answers.primary;
     aiSourceRef.textContent = t.chapterRef;
-    aiGoBook.href = 'books.html#' + t.bookId;
     aiGoSample.href = (book && book.sampleUrl) ? book.sampleUrl : '#prologue-reader';
+    aiAddBag.dataset.bookId = t.bookId;
   }
 
-  function renderHomeBooks() {
-    const youthBooks = books.filter(b => b.id !== 'grok-2032');
-    homeBookList.innerHTML = youthBooks.map(b => `
-      <article class="book-entry" style="--book-c:${b.spineColor}">
+  const bagDrawer = document.getElementById('bagDrawer');
+  const bagBody = document.getElementById('bagBody');
+  const bagCheckoutBtn = document.getElementById('bagCheckoutBtn');
+
+  function openBag() {
+    renderBag();
+    bagDrawer.classList.add('open');
+    bagDrawer.setAttribute('aria-hidden', 'false');
+  }
+  function closeBag() {
+    bagDrawer.classList.remove('open');
+    bagDrawer.setAttribute('aria-hidden', 'true');
+  }
+  function addToBag(bookId) {
+    const b = books.find(x => x.id === bookId);
+    if (!b) return;
+    if (!bag.some(x => x.id === bookId)) {
+      bag.push({ id: b.id, title: b.title, format: '电子书 / Lulu 纸书可选', price: b.ebookPrice, url: b.ebookUrl || 'books.html#' + b.id });
+    }
+    saveBag();
+    openBag();
+  }
+  function renderBag() {
+    if (!bag.length) {
+      bagBody.innerHTML = '<p style="color:var(--ink-2);font-size:14px">购书袋还是空的。去书城挑一本喜欢的书加入吧。</p>';
+      bagCheckoutBtn.href = 'books.html';
+      bagCheckoutBtn.textContent = '去逛全部书目';
+      return;
+    }
+    bagBody.innerHTML = bag.map((item, idx) => `
+      <div class="bag-item">
         <div>
-          <div class="book-meta">
-            <span>${b.series}</span>
-            <span class="book-age-tag">适读 ${b.ageLabel}</span>
-          </div>
-          <h3>${b.title}</h3>
-          <div class="book-sub">${b.subtitle}</div>
-          <p class="book-pitch">${b.pitch}</p>
-          <ul class="book-chapters">
-            ${b.highlights.map(h => `<li>${h}</li>`).join('')}
-          </ul>
+          <strong>${item.title}</strong>
+          <small>${item.format} · ${item.price}</small>
         </div>
-        <div class="book-foot">
-          <span class="book-spec">${b.status} · ${b.luluSpec}</span>
-          <div class="book-acts">
-            <a class="btn btn-secondary btn-sm" href="books.html#${b.id}">详情与购书</a>
-          </div>
-        </div>
-      </article>
+        <button type="button" class="btn btn-secondary btn-sm" data-rm-bag="${idx}">移除</button>
+      </div>
     `).join('');
+    const firstWithLink = bag.find(x => x.url && x.url.startsWith('http'));
+    bagCheckoutBtn.href = firstWithLink ? firstWithLink.url : 'books.html';
+    bagCheckoutBtn.textContent = firstWithLink ? '前往直购结账（已上架电子书）' : '查看电子书与 Lulu 直印进度';
   }
 
-  function setAge(ageId) {
-    currentAge = ageId;
-    renderAgeControls();
-    renderSpineWall();
-    renderAIStudio();
-  }
+  document.getElementById('storeFilters').addEventListener('click', e => {
+    const btn = e.target.closest('[data-filter]');
+    if (!btn) return;
+    currentFilter = btn.dataset.filter;
+    document.querySelectorAll('#storeFilters .filter-pill').forEach(p => p.setAttribute('aria-pressed', String(p === btn)));
+    renderStore();
+  });
 
-  agePicker.addEventListener('click', e => {
-    const btn = e.target.closest('[data-age]');
-    if (btn) setAge(btn.dataset.age);
+  document.getElementById('globalSearch').addEventListener('input', e => {
+    currentQuery = e.target.value;
+    renderStore();
+    if (currentQuery.trim()) {
+      document.getElementById('bookstore').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  storeGrid.addEventListener('click', e => {
+    const btn = e.target.closest('[data-add-bag]');
+    if (btn) addToBag(btn.dataset.addBag);
   });
 
   aiAgeTabs.addEventListener('click', e => {
     const btn = e.target.closest('[data-age]');
-    if (btn) setAge(btn.dataset.age);
+    if (!btn) return;
+    currentAge = btn.dataset.age;
+    renderAI();
   });
 
   aiQuestions.addEventListener('click', e => {
     const btn = e.target.closest('[data-tid]');
     if (!btn) return;
     currentTopicId = btn.dataset.tid;
-    renderAIStudio();
+    renderAI();
   });
 
-  /* 序章阅读字号切换 */
-  const readerShell = document.getElementById('readerShell');
+  aiAddBag.addEventListener('click', () => {
+    if (aiAddBag.dataset.bookId) addToBag(aiAddBag.dataset.bookId);
+  });
+
+  document.getElementById('openBagBtn').addEventListener('click', openBag);
+  document.getElementById('closeBagBtn').addEventListener('click', closeBag);
+  bagDrawer.addEventListener('click', e => { if (e.target === bagDrawer) closeBag(); });
+  bagBody.addEventListener('click', e => {
+    const btn = e.target.closest('[data-rm-bag]');
+    if (!btn) return;
+    bag.splice(Number(btn.dataset.rmBag), 1);
+    saveBag();
+    renderBag();
+  });
+
   document.querySelectorAll('.font-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.font-btn').forEach(b => b.setAttribute('aria-pressed', 'false'));
       btn.setAttribute('aria-pressed', 'true');
-      readerShell.style.setProperty('--reader-size', btn.dataset.size);
+      document.getElementById('readerShell').style.setProperty('--reader-size', btn.dataset.size);
     });
   });
 
-  renderAgeControls();
-  renderSpineWall();
-  renderAIStudio();
-  renderHomeBooks();
+  document.getElementById('creatorForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const fb = document.getElementById('creatorFeedback');
+    fb.style.display = 'block';
+    e.target.reset();
+  });
+
+  saveBag();
+  renderStore();
+  renderAI();
 })();
 </script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>多书自主出版总馆 — 2032 Memo · 约翰·陆谦和</title>
-<meta name="description" content="约翰·陆谦和自主出版多书总馆：按年龄段（6–10岁小学、11–14岁初中、15–16岁高一）筛选《从沙子到量子》五卷全书、《屏幕单词》与《2032》三册，支持电子书直购、Lulu 实体纸书按需直印与 18 语免费试读下载。">
+<title>全部书目总馆 — 2032 Press AI 时代独立出版平台</title>
+<meta name="description" content="2032 Press 全量书城目录：按小学、初中、高一与学科筛选全部在架图书，含《从沙子到量子》五卷全书、《屏幕单词》、《2032》三册及 18 种语言免费试读下载。">
 <link rel="canonical" href="https://2032memo.com/books.html">
 <link rel="stylesheet" href="v2.css">
 </head>
@@ -13,18 +13,28 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="./">
-      <span>2032 Memo</span>
-      <span class="brand-sub">约翰·陆谦和自主出版书馆</span>
+      <span class="brand-mark">书</span>
+      <span>2032 Press</span>
+      <span class="brand-sub">AI 时代独立出版平台</span>
     </a>
+
+    <div class="header-search">
+      <span class="header-search-icon" aria-hidden="true">⌕</span>
+      <input id="bookSearch" type="search" placeholder="搜索书名、作者、主题或章节" aria-label="搜索全部目录">
+    </div>
+
     <nav class="nav-links" aria-label="主导航">
-      <a href="./">首页</a>
-      <a href="books.html" aria-current="page">多书总馆</a>
+      <a href="./">书城首页</a>
+      <a href="books.html" aria-current="page">全部目录</a>
       <a href="./#ai-guide">AI 伴读</a>
-      <a href="read/prologue.html">在线试读</a>
+      <a href="./#creators">作者入驻</a>
       <a href="ledger/">文明总账</a>
-      <a href="predictions.html">预言追踪</a>
-      <a class="nav-lang" href="en/">EN</a>
+      <a href="en/">EN</a>
     </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-dark btn-sm" href="./#creators">我要出书</a>
+    </div>
   </div>
 </header>
 
@@ -33,33 +43,29 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <h1 style="margin:0;font-family:var(--serif);font-size:clamp(28px,3.6vw,42px);line-height:1.2">多书自主出版总馆</h1>
-          <p>按孩子的年龄段或关键词挑选书卷。每本书均支持独立站电子书直购与 Lulu 全球按需直印实体纸书（1 本起印、免 ISBN 渠道审批）。</p>
+          <h1 style="margin:0;font-family:var(--serif);font-size:clamp(28px,3.6vw,40px);line-height:1.2">全量书城总馆</h1>
+          <p>按孩子年龄段筛选书目。每本书均支持电子书即时下载与 Lulu 全球按需直印实体纸书（1 本起印、无需 ISBN）。</p>
         </div>
       </div>
 
-      <div class="filter-bar">
-        <div class="filter-pills" id="ageFilters" role="group" aria-label="按年龄筛选书目">
-          <button type="button" class="filter-pill" data-age="all" aria-pressed="true">全部书系</button>
-          <button type="button" class="filter-pill" data-age="primary" aria-pressed="false">小学 6–10 岁</button>
-          <button type="button" class="filter-pill" data-age="middle" aria-pressed="false">初中 11–14 岁</button>
-          <button type="button" class="filter-pill" data-age="high1" aria-pressed="false">高一 15–16 岁+</button>
-        </div>
-        <input class="search-input" id="bookSearch" type="search" placeholder="搜索书名、主题或章节（如 芯片 / 量子 / AI）" aria-label="搜索书目">
+      <div class="channel-pills" id="ageFilters" style="margin-bottom:28px" role="group" aria-label="按年龄筛选书目">
+        <button type="button" class="filter-pill" data-age="all" aria-pressed="true">全部作品</button>
+        <button type="button" class="filter-pill" data-age="primary" aria-pressed="false">小学 6–10 岁</button>
+        <button type="button" class="filter-pill" data-age="middle" aria-pressed="false">初中 11–14 岁</button>
+        <button type="button" class="filter-pill" data-age="high1" aria-pressed="false">高一 15–16 岁+</button>
       </div>
 
-      <div class="book-list" id="catalogList"></div>
-      <p id="emptyHint" style="display:none;color:var(--ink-2);padding:24px 0">没有找到匹配的书卷。请清空搜索词或切换「全部书系」查看。</p>
+      <div class="store-grid" id="catalogList"></div>
+      <p id="emptyHint" style="display:none;color:var(--ink-2);padding:24px 0">没有找到匹配的书籍，请清空关键词或切换「全部作品」。</p>
     </div>
   </section>
 
-  <!-- 2032 中英三册直购与 18 语免费试读下载（完整保留既有资产） -->
   <section class="section section-soft" id="samples">
     <div class="container">
       <div class="section-head">
         <div>
           <h2>《2032》三册直购与 18 种语言免费试读</h2>
-          <p>含中（简/繁）、英 PDF 及德、日、西、法、葡、意、韩、俄、阿、印地、印尼、波兰、泰、土、越共 18 种语言免费试读（序章 + 第 1 章 + 总账样表）。</p>
+          <p>含中（简/繁）、英 PDF 及 15 国语言免费试读 EPUB（序章 + 第 1 章 + 总账样表）。</p>
         </div>
       </div>
 
@@ -98,12 +104,13 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div>一部独立出版的思想与科学实验。 © 2026 约翰·陆谦和（John Lu Qianhe） · 2032memo.com</div>
+    <div>© 2026 2032 Press（2032memo.com） · AI 时代独立出版平台</div>
     <div class="footer-links">
-      <a href="./">返回首页</a>
+      <a href="./">书城首页</a>
+      <a href="./#creators">作者入驻</a>
       <a href="read/prologue.html">在线试读</a>
-      <a href="ledger/">人类文明总账</a>
-      <a href="predictions.html">六条半预言</a>
+      <a href="ledger/">文明总账</a>
+      <a href="predictions.html">预言追踪</a>
       <a href="en/">English</a>
     </div>
   </div>
@@ -118,48 +125,61 @@
   const searchEl = document.getElementById('bookSearch');
   let activeAge = 'all';
 
+  function coverHTML(b) {
+    if (b.cover) {
+      return `<div class="book-cover book-cover-img"><img src="${b.cover}" alt="${b.title} 封面" loading="lazy"></div>`;
+    }
+    return `
+      <div class="book-cover" style="background:${b.coverTheme}">
+        <div>
+          <div class="cover-series">${b.series}</div>
+          <div class="cover-title">${b.title}</div>
+          <div class="cover-sub">${b.subtitle}</div>
+        </div>
+        <div class="cover-foot">
+          <span>${b.author}</span>
+          <span>${b.ageLabel}</span>
+        </div>
+      </div>
+    `;
+  }
+
   function render() {
     const kw = (searchEl.value || '').trim().toLowerCase();
     const filtered = books.filter(b => {
       const ageOk = activeAge === 'all' || b.ages.includes(activeAge);
       if (!ageOk) return false;
       if (!kw) return true;
-      const hay = [b.title, b.subtitle, b.series, b.category, b.pitch, b.ageLabel].concat(b.highlights || []).join(' ').toLowerCase();
+      const hay = [b.title, b.subtitle, b.author, b.series, b.category, b.pitch, b.ageLabel].concat(b.highlights || []).join(' ').toLowerCase();
       return hay.includes(kw);
     });
 
     emptyEl.style.display = filtered.length ? 'none' : 'block';
     listEl.innerHTML = filtered.map(b => {
-      const sampleBtn = b.sampleUrl
-        ? `<a class="btn btn-secondary btn-sm" href="${b.sampleUrl === '#prologue-reader' ? './#prologue-reader' : b.sampleUrl}">免费试读</a>`
-        : '';
-      const ebookBtn = b.ebookUrl
-        ? `<a class="btn btn-primary btn-sm" href="${b.ebookUrl}" target="_blank" rel="noopener">购买电子书</a>`
-        : `<span class="btn btn-secondary btn-sm" style="cursor:default;opacity:.65">电子书排版定稿中</span>`;
-      const luluBtn = b.luluUrl
-        ? `<a class="btn btn-primary btn-sm" href="${b.luluUrl}" target="_blank" rel="noopener">Lulu 实体纸书直邮</a>`
-        : `<span class="btn btn-secondary btn-sm" style="cursor:default;opacity:.65">Lulu 实体直印筹备中</span>`;
-
+      const sampleHref = b.sampleUrl === '#prologue-reader' ? './#prologue-reader' : (b.sampleUrl || './#prologue-reader');
+      const buyBtn = b.ebookUrl
+        ? `<a class="btn btn-primary btn-sm" href="${b.ebookUrl}" target="_blank" rel="noopener">立即购买</a>`
+        : `<span class="btn btn-secondary btn-sm" style="cursor:default;opacity:.7">即将开售</span>`;
       return `
-        <article class="book-entry" id="${b.id}" style="--book-c:${b.spineColor}">
-          <div>
-            <div class="book-meta">
-              <span>${b.series} · ${b.chapters}</span>
-              <span class="book-age-tag">适读 ${b.ageLabel}</span>
+        <article class="store-card" id="${b.id}">
+          <div class="store-card-top">
+            ${coverHTML(b)}
+            <div class="store-badges">
+              <span class="store-age">${b.ageLabel}</span>
+              <span>${b.status}</span>
             </div>
-            <h3>${b.title}</h3>
-            <div class="book-sub">${b.subtitle}</div>
-            <p class="book-pitch">${b.pitch}</p>
-            <ul class="book-chapters">
-              ${b.highlights.map(h => `<li>${h}</li>`).join('')}
-            </ul>
+            <h3 class="store-title">${b.title}</h3>
+            <div class="store-sub">${b.author} · ${b.chapters}</div>
+            <p class="store-pitch">${b.pitch}</p>
           </div>
-          <div class="book-foot">
-            <span class="book-spec">${b.status} · ${b.luluSpec}</span>
-            <div class="book-acts">
-              ${sampleBtn}
-              ${ebookBtn}
-              ${luluBtn}
+          <div>
+            <div class="store-price-row">
+              <strong>电子 ${b.ebookPrice}</strong>
+              <span>纸书 ${b.printPrice}</span>
+            </div>
+            <div class="store-acts">
+              <a class="btn btn-secondary btn-sm" href="${sampleHref}">免费试读</a>
+              ${buyBtn}
             </div>
           </div>
         </article>
@@ -171,7 +191,7 @@
     const btn = e.target.closest('[data-age]');
     if (!btn) return;
     activeAge = btn.dataset.age;
-    document.querySelectorAll('.filter-pill').forEach(p => p.setAttribute('aria-pressed', String(p === btn)));
+    document.querySelectorAll('#ageFilters .filter-pill').forEach(p => p.setAttribute('aria-pressed', String(p === btn)));
     render();
   });
 

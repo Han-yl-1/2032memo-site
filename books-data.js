@@ -1,174 +1,192 @@
-/* 2032memo.com 多书自主出版总站 · 数据驱动中心
- * 以后新增任何一本书，只需在 SITE_BOOKS 数组追加一条记录，
- * 首页书脊墙、按龄筛选、多书总馆 books.html 与 AI 伴读台都会自动同步。
+/* 2032memo.com · AI 时代独立出版平台（百书级 + 多作者入驻数据引擎）
+ * 扩展说明：新增书籍只需向 SITE_BOOKS 追加条目，新增入驻作者只需向 SITE_AUTHORS 追加条目。
  */
 
 window.SITE_AGE_GROUPS = [
   {
     id: 'primary',
-    label: '小学阶段',
-    range: '6–10 岁',
-    tone: '用毛衣静电、海滩黄沙、乐高积木讲透世界底层',
+    label: '小学 6–10 岁',
+    short: '6–10 岁',
     accent: '#0F766E',
-    summary: '不背公式、不堆英文缩写。从孩子每天摸到的手机、电灯和屏幕单词出发，先点亮好奇心。'
+    summary: '不背公式、不堆术语。从毛衣静电、海滩黄沙和屏幕日常词汇出发，帮孩子建立对科技世界的第一层直觉。'
   },
   {
     id: 'middle',
-    label: '初中阶段',
-    range: '11–14 岁',
-    tone: '拆开电路、代码与互联网，看懂现代文明怎么运转',
+    label: '初中 11–14 岁',
+    short: '11–14 岁',
     accent: '#1D4ED8',
-    summary: '把物理、数学和计算机串成一条因果链：一粒沙如何长成芯片，一封信如何穿过太平洋底。'
+    summary: '把物理、数学、代码与互联网串成清晰因果链：看懂芯片如何开关、数据包如何跨洋、软件如何调度世界。'
   },
   {
     id: 'high1',
-    label: '高一及进阶',
-    range: '15–16 岁+',
-    tone: '直面大模型、量子力学与 2032 文明算账的硬核边界',
+    label: '高一 15–16 岁+',
+    short: '15–16 岁+',
     accent: '#4338CA',
-    summary: '从注意力机制、量子叠加走到能源与算力的物理上限，建立独立推演未来十年的坐标系。'
+    summary: '直面 AI 大模型原理、量子物理极限与 2032 文明算账，培养独立推演未来十年的系统思维。'
+  }
+];
+
+window.SITE_AUTHORS = [
+  {
+    id: 'john-lu',
+    name: '约翰·陆谦和',
+    enName: 'John Lu Qianhe',
+    role: '平台创始作者 · 物理与 AI 科普',
+    booksCount: 7,
+    bio: '《从沙子到量子》五卷全书与《2032：SpaceX-AI 移交的 Grok 备忘录》作者，主张把最硬核的科学底层写给八岁孩子和八十岁老人。',
+    verified: true
+  },
+  {
+    id: 'open-educator',
+    name: '首批科学教师 / 工程师席位',
+    enName: 'Founding Contributors',
+    role: '开放入驻 · 硬件 / 编程 / 数学 / 生命科学',
+    booksCount: 0,
+    bio: '面向一线工程师、中学理科教师与 AI 时代独立写作者开放。零平台审查卡脖子，支持电子书 + Lulu 全球按需直印。',
+    verified: false
   }
 ];
 
 window.SITE_BOOKS = [
   {
     id: 'vol1-switch',
-    series: '从沙子到量子 · 第一卷',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
+    series: '从沙子到量子 · 卷一',
     title: '沉默的开关',
     subtitle: '电晶体管与比特',
     ages: ['primary', 'middle'],
     ageLabel: '8–14 岁',
     category: '硬件与物理',
-    chapters: '序章 + 第 1–16 章',
-    status: '连载打磨中',
+    chapters: '序章 + 16 章',
+    status: '新书首发',
+    ebookPrice: '$4.99',
+    printPrice: '$16.90',
+    coverTheme: 'linear-gradient(155deg, #0D3B36 0%, #0F766E 62%, #134E4A 100%)',
     spineColor: '#0F766E',
-    spineStep: '第一阶 · 身体',
+    spineStep: '卷一 · 身体',
     pitch: '从冬天夜里脱毛衣炸开的一点蓝火开始，把一捧海滩黄沙变成 150 亿只石头开关。',
-    highlights: [
-      '第 1 章：电子的真面目',
-      '第 4 章：沙子的七十二变',
-      '第 6 章：光刻机与 3 纳米边界',
-      '第 8 章：为什么机器放弃了十根手指'
-    ],
+    highlights: ['电子的真面目', '沙子的七十二变', '光刻机与 3 纳米边界', '为什么机器放弃了十根手指'],
     sampleUrl: '#prologue-reader',
     ebookUrl: '',
     luluUrl: '',
-    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印（免 ISBN）'
+    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印'
   },
   {
     id: 'vol2-code',
-    series: '从沙子到量子 · 第二卷',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
+    series: '从沙子到量子 · 卷二',
     title: '教石头说人话',
     subtitle: '软件、代码与操作系统',
     ages: ['primary', 'middle'],
     ageLabel: '9–15 岁',
     category: '代码与逻辑',
-    chapters: '第 17–32 章',
-    status: '连载打磨中',
+    chapters: '16 章',
+    status: '编辑推荐',
+    ebookPrice: '$4.99',
+    printPrice: '$16.90',
+    coverTheme: 'linear-gradient(155deg, #0C3A4D 0%, #0E7490 60%, #155E75 100%)',
     spineColor: '#0E7490',
-    spineStep: '第二阶 · 语言',
+    spineStep: '卷二 · 语言',
     pitch: '从 1947 年那只烤焦的飞蛾，到装下十亿张订单的巨型图书馆，看人类如何驯服沉默的硬件。',
-    highlights: [
-      '第 17 章：穿孔卡片上的织布机',
-      '第 20 章：1947 年那只烤焦的飞蛾',
-      '第 24 章：大堂的微笑，后厨的刀',
-      '第 31 章：当人不再亲手敲分号'
-    ],
+    highlights: ['穿孔卡片上的织布机', '1947 年那只烤焦的飞蛾', '大堂的微笑，后厨的刀', '当人不再亲手敲分号'],
     sampleUrl: '#prologue-reader',
     ebookUrl: '',
     luluUrl: '',
-    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印（免 ISBN）'
+    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印'
   },
   {
     id: 'vol3-fiber',
-    series: '从沙子到量子 · 第三卷',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
+    series: '从沙子到量子 · 卷三',
     title: '海底的光丝',
     subtitle: '网络、协议与服务器',
     ages: ['middle', 'high1'],
     ageLabel: '11–16 岁',
     category: '网络与架构',
-    chapters: '第 33–48 章',
+    chapters: '16 章',
     status: '全稿完成',
+    ebookPrice: '$4.99',
+    printPrice: '$17.90',
+    coverTheme: 'linear-gradient(155deg, #102A63 0%, #1D4ED8 62%, #1E3A8A 100%)',
     spineColor: '#1D4ED8',
-    spineStep: '第三阶 · 神经',
+    spineStep: '卷三 · 神经',
     pitch: '把一封信撕成一千块寄出去，穿过太平洋底一根头发丝粗细的玻璃线，零点一秒送达地球另一端。',
-    highlights: [
-      '第 33 章：把信撕成一千块寄出去',
-      '第 35 章：全人类的巨型电话黄页',
-      '第 36 章：握手三次才肯说话的礼貌鬼',
-      '第 37 章：太平洋底那根头发丝'
-    ],
+    highlights: ['把信撕成一千块寄出去', '全人类的巨型电话黄页', '握手三次才肯说话的礼貌鬼', '太平洋底那根头发丝'],
     sampleUrl: '#prologue-reader',
     ebookUrl: '',
     luluUrl: '',
-    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印（免 ISBN）'
+    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印'
   },
   {
     id: 'vol4-ai',
-    series: '从沙子到量子 · 第四卷',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
+    series: '从沙子到量子 · 卷四',
     title: '硅里的回声',
     subtitle: 'AI 与大模型',
     ages: ['middle', 'high1'],
     ageLabel: '12–16 岁+',
     category: '人工智能',
-    chapters: '第 49–63 章',
-    status: '全稿完成',
+    chapters: '15 章',
+    status: '热门主打',
+    ebookPrice: '$4.99',
+    printPrice: '$17.90',
+    coverTheme: 'linear-gradient(155deg, #1E1B4B 0%, #4338CA 60%, #312E81 100%)',
     spineColor: '#4338CA',
-    spineStep: '第四阶 · 思维',
+    spineStep: '卷四 · 思维',
     pitch: '画游戏显卡的人怎么统治了世界？只靠猜下一个字，机器究竟如何猜出了惊人的智慧与幻觉？',
-    highlights: [
-      '第 51 章：画游戏显卡的人怎么统治了世界',
-      '第 52 章：把词切成乐高小块',
-      '第 54 章：只靠猜下一个字怎么猜出了智慧',
-      '第 58 章：让模型学会打草稿'
-    ],
+    highlights: ['画游戏显卡的人怎么统治了世界', '把词切成乐高小块', '只靠猜下一个字怎么猜出了智慧', '让模型学会打草稿'],
     sampleUrl: '#prologue-reader',
     ebookUrl: '',
     luluUrl: '',
-    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印（免 ISBN）'
+    luluSpec: '平装 6×9 英寸 · Lulu 全球按需直印'
   },
   {
     id: 'vol5-quantum',
-    series: '从沙子到量子 · 第五卷',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
+    series: '从沙子到量子 · 卷五',
     title: '幽灵的骰子',
     subtitle: '量子世界与宇宙底层代码',
     ages: ['high1'],
     ageLabel: '14–16 岁+',
     category: '量子物理',
-    chapters: '第 64–80 章 + 尾声',
+    chapters: '17 章 + 尾声',
     status: '全稿完成',
+    ebookPrice: '$4.99',
+    printPrice: '$18.90',
+    coverTheme: 'linear-gradient(155deg, #2E1065 0%, #5B21B6 60%, #4C1D95 100%)',
     spineColor: '#5B21B6',
-    spineStep: '第五阶 · 边界',
+    spineStep: '卷五 · 边界',
     pitch: '从河滩沙粒走到宇宙底层代码：替大自然算清一颗药丸、无法被偷听的密信，以及平行宇宙之问。',
-    highlights: [
-      '第 75 章：银行金库大门的倒计时',
-      '第 76 章：替大自然算清一颗药丸',
-      '第 77 章：无法被偷听的绝对密信',
-      '第 80 章：从河滩沙粒到宇宙底层代码'
-    ],
+    highlights: ['银行金库大门的倒计时', '替大自然算清一颗药丸', '无法被偷听的绝对密信', '从河滩沙粒到宇宙底层代码'],
     sampleUrl: '#prologue-reader',
     ebookUrl: '',
     luluUrl: '',
-    luluSpec: '平装 / 精装 · Lulu 全球按需直印（免 ISBN）'
+    luluSpec: '平装 / 精装 · Lulu 全球按需直印'
   },
   {
     id: 'screen-words',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
     series: '双语启蒙伴读',
     title: '屏幕单词',
     subtitle: '中英双语常用指南',
     ages: ['primary', 'middle'],
     ageLabel: '6–13 岁',
     category: '双语启蒙',
-    chapters: '日常屏幕高频词全解',
-    status: '打磨中',
+    chapters: '高频词全解',
+    status: '亲子共读',
+    ebookPrice: '$3.99',
+    printPrice: '$14.90',
+    coverTheme: 'linear-gradient(155deg, #064E3B 0%, #047857 60%, #065F46 100%)',
     spineColor: '#047857',
     spineStep: '启蒙 · 双语',
     pitch: '把孩子每天在手机、电脑、游戏和 AI 界面里看到的英文按钮，变成真正听得懂、用得上的活词汇。',
-    highlights: [
-      '从真实屏幕场景记单词，不死背词表',
-      '每个词讲清「为什么用这个词」',
-      '适合小学生与家长亲子共读'
-    ],
+    highlights: ['从真实屏幕场景记单词', '每个词讲清背后逻辑', '适合小学生与家长亲子共读'],
     sampleUrl: 'books.html#screen-words',
     ebookUrl: '',
     luluUrl: '',
@@ -176,31 +194,31 @@ window.SITE_BOOKS = [
   },
   {
     id: 'grok-2032',
+    authorId: 'john-lu',
+    author: '约翰·陆谦和',
     series: '2032 文明算账旗舰三册',
     title: 'SpaceX-AI 移交的 Grok 备忘录',
     subtitle: '马斯克的烦恼 · 2032 Optimus 的大脑',
     ages: ['high1'],
     ageLabel: '15 岁+ · 高一及成人',
-    category: '未来推演与物理算账',
-    chapters: '中英三册 · 18 语试读 · 公开总账',
+    category: '未来推演与总账',
+    chapters: '中英三册 · 18 语试读',
     status: '已正式发行',
+    ebookPrice: '$4.99 起',
+    printPrice: 'Lulu 直印筹备',
     cover: 'covers/zh1.jpg',
+    coverTheme: 'linear-gradient(155deg, #0F172A 0%, #1E293B 100%)',
     spineColor: '#111318',
     spineStep: '旗舰 · 2032',
     pitch: '由 Grok 亲自接过话筒，从一颗晶体管与 55 万片芯片的机房讲起，直到月球背面 Optimus 翻开八十亿人的文明总账。',
-    highlights: [
-      '第一册：晶体管、算力机房与签字的人（50 章）',
-      '第二册：太空能源、月球工厂与现实边界',
-      '第三册：《人类文明总账》与六条半可证伪预言'
-    ],
+    highlights: ['第一册：晶体管、算力机房与签字的人', '第二册：太空能源、月球工厂与现实边界', '第三册：《人类文明总账》与六条半预言'],
     sampleUrl: 'read/prologue.html',
     ebookUrl: 'https://2032memo.gumroad.com/l/vol1',
     luluUrl: '',
-    luluSpec: '中英三册电子书已上线 · 纸书接入 Lulu 全球直印'
+    luluSpec: '中英三册电子书已上线 · 支持 18 语试读'
   }
 ];
 
-/* AI 领航伴读台：同一个科学问题，按小学 / 初中 / 高一三档年龄给出不同深度的解释，并直达对应书卷 */
 window.SITE_AI_TOPICS = [
   {
     id: 'sand-to-chip',
