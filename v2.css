@@ -415,7 +415,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   padding: 26px 28px;
   background: var(--bg);
   border: 1px solid var(--line);
-  border-top: 3px solid var(--book-c, var(--accent));
   border-radius: 10px;
 }
 
