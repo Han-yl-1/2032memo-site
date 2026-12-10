@@ -80,15 +80,12 @@
   <div class="channel-strip" id="bookstore">
     <div class="channel-inner">
       <div class="channel-pills" id="storeFilters" role="group" aria-label="按年龄或学科逛书">
-        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部精选</button>
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部在架</button>
         <button type="button" class="filter-pill" data-filter="age:primary" aria-pressed="false">小学 6–10 岁</button>
         <button type="button" class="filter-pill" data-filter="age:middle" aria-pressed="false">初中 11–14 岁</button>
         <button type="button" class="filter-pill" data-filter="age:high1" aria-pressed="false">高一 15–16 岁+</button>
-        <button type="button" class="filter-pill" data-filter="cat:硬件与物理" aria-pressed="false">芯片与物理</button>
-        <button type="button" class="filter-pill" data-filter="cat:人工智能" aria-pressed="false">人工智能</button>
-        <button type="button" class="filter-pill" data-filter="cat:量子物理" aria-pressed="false">量子物理</button>
       </div>
-      <div style="font-size:13px;color:var(--ink-3)" id="storeCountLabel">共 7 部在架作品</div>
+      <div style="font-size:13px;color:var(--ink-3)" id="storeCountLabel">当前首发 1 部完整作品（全三册）</div>
     </div>
   </div>
 
@@ -96,14 +93,14 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <h2>在架书目与首发书系</h2>
-          <p>每一部作品均配备免费试读、电子书直购与 Lulu 全球按需印刷实体纸书双规格，支持一键加入购书袋。</p>
+          <h2>首发在架作品</h2>
+          <p>坚持只上架完整定稿的作品。面向 6–16 岁儿童至高一的全新 AI 时代系列读物正在精磨中，每完结一部即正式上架。</p>
         </div>
         <a class="btn btn-secondary btn-sm" href="books.html">查看完整书目与 18 语试读</a>
       </div>
 
       <div class="store-grid" id="storeGrid"></div>
-      <p id="storeEmpty" style="display:none;color:var(--ink-2);padding:24px 0">没有找到匹配的书籍，试试清空搜索词或切换回「全部精选」。</p>
+      <p id="storeEmpty" style="display:none;color:var(--ink-2);padding:24px 0">没有找到匹配的书籍，试试清空搜索词或切换回「全部在架」。</p>
     </div>
   </section>
 
@@ -138,7 +135,7 @@
     <div class="container">
       <div class="reader-shell" id="readerShell">
         <div class="reader-toolbar">
-          <div style="font-size:14px;color:var(--ink-2)">在线试读：《从沙子到量子》总序</div>
+          <div style="font-size:14px;color:var(--ink-2)">在线试读：《SpaceX-AI 移交的 Grok 备忘录》序章节选</div>
           <div class="font-controls" role="group" aria-label="调节字号">
             <button type="button" class="font-btn" data-size="16px" aria-pressed="false">小字</button>
             <button type="button" class="font-btn" data-size="18px" aria-pressed="true">标准</button>
@@ -146,11 +143,10 @@
           </div>
         </div>
         <article class="reader-article">
-          <h3>给八岁孩子和八十岁老人的钥匙</h3>
-          <p>把一部拆开的智能手机，摆在一个八岁孩子和一个八十岁老人面前，一老一少会问出两个一模一样的问题：「这玩意儿薄得像块饼干，里头既没有齿轮，也没有发条，凭什么能放电影、能算账、能跟万里之外的人面对面说话？」</p>
-          <p>翻开市面上大多数讲科技的书，翻不到三页就会让人合上——里面挤满了高高在上的英文缩写、让人头晕的微积分符号，还有一种居高临下的口吻，仿佛在说：「这些东西太深奥了，你只要学会花钱买、学会点屏幕就行。」</p>
-          <p>这本书不想那样说话。支撑起整座现代数字文明的底子，既不是外星黑科技，也不是什么高不可攀的魔法，而是一串朴素到令人发指的旧相识：冬夜里脱毛衣炸开的一点蓝火、海滩上踩得脚底发烫的一捧黄沙、屋顶上那根招雷的尖铁棍、两百年前鞋匠儿子写下的「真与假」，以及每秒钟敲响三十五亿下的石英鼓声。</p>
-          <p>别紧张，不用背任何公式。咱们从冬天夜里一件噼里啪啦的化纤毛衣开始。</p>
+          <h3>二〇二六年五月，七十二小时内，同一只手签下了五件事</h3>
+          <p>2026 年 5 月 6 日，美国田纳西州孟菲斯南郊，Colossus 1 机房的水泵慢了下来。一座塞满二十二万张英伟达芯片、吃掉三百多兆瓦电力的算力重镇易主时，听不见半点爆炸声。</p>
+          <p>第一册由 Grok 亲自接过话筒：从一颗晶体管到五十五万片芯片的数据中心，从预训练语料到工程与电力的硬边界；随后镜头离开服务器机柜，转向签下名字的人，直到月球背面的 Optimus 翻开一本记着八十亿人的《人类文明总账》。</p>
+          <p style="margin-top:24px"><a class="btn btn-primary btn-sm" href="read/prologue.html">继续免费阅读完整序章至第 3 章</a></p>
         </article>
       </div>
     </div>
@@ -299,15 +295,16 @@
     `;
   }
 
-  const showcaseIds = ['vol1-switch', 'vol4-ai', 'grok-2032'];
-  const showcaseBooks = showcaseIds.map(id => books.find(b => b.id === id)).filter(Boolean);
-  document.getElementById('heroShowcase').innerHTML = showcaseBooks.map(b => `
-    <a class="cover-card" href="#bookstore" data-pick="${b.id}">
-      ${coverHTML(b)}
-      <div class="cover-caption">${b.title}</div>
-      <div class="cover-meta">${b.ageLabel} · ${b.ebookPrice}</div>
-    </a>
-  `).join('');
+  const flagship = books[0];
+  if (flagship && Array.isArray(flagship.covers) && flagship.covers.length) {
+    document.getElementById('heroShowcase').innerHTML = flagship.covers.map(v => `
+      <a class="cover-card" href="${v.url}" target="_blank" rel="noopener">
+        <div class="book-cover book-cover-img"><img src="${v.src}" alt="2032 备忘录 ${v.label}封面" loading="lazy"></div>
+        <div class="cover-caption">${v.label}</div>
+        <div class="cover-meta">${v.sub}</div>
+      </a>
+    `).join('');
+  }
 
   const storeGrid = document.getElementById('storeGrid');
   const storeEmpty = document.getElementById('storeEmpty');
@@ -327,8 +324,41 @@
       return hay.includes(kw);
     });
 
-    storeCountLabel.textContent = `当前显示 ${list.length} 部作品`;
+    storeCountLabel.textContent = list.length === 1 ? '当前首发 1 部完整作品（全三册）' : `当前显示 ${list.length} 部作品`;
     storeEmpty.style.display = list.length ? 'none' : 'block';
+    storeGrid.classList.toggle('is-single', list.length === 1);
+
+    if (list.length === 1) {
+      const b = list[0];
+      const volBtns = (b.covers || []).map((v, i) => `
+        <a class="btn ${i === 0 ? 'btn-primary' : 'btn-secondary'} btn-sm" href="${v.url}" target="_blank" rel="noopener">购买中文${v.label}</a>
+      `).join('');
+      storeGrid.innerHTML = `
+        <article class="featured-book-card" id="card-${b.id}">
+          ${coverHTML(b)}
+          <div>
+            <div class="store-badges" style="margin-bottom:10px">
+              <span class="store-age">${b.series}</span>
+              <span>${b.status} · ${b.ebookPrice}</span>
+            </div>
+            <h3 style="margin:0;font-family:var(--serif);font-size:28px;line-height:1.28">${b.title}</h3>
+            <div class="store-sub" style="font-size:15px;margin:6px 0 14px">${b.subtitle} · ${b.author}</div>
+            <p class="store-pitch" style="font-size:15.5px;max-width:62ch">${b.pitch}</p>
+            <ul class="featured-highlights">
+              ${(b.highlights || []).map(h => `<li>${h}</li>`).join('')}
+            </ul>
+            <div style="font-size:13px;color:var(--ink-3);margin-bottom:14px">${b.luluSpec}</div>
+            <div class="featured-vols">
+              ${volBtns}
+              <a class="btn btn-secondary btn-sm" href="${b.sampleUrl}">免费在线试读</a>
+              <button type="button" class="btn btn-secondary btn-sm" data-add-bag="${b.id}">加入购书袋</button>
+            </div>
+          </div>
+        </article>
+      `;
+      return;
+    }
+
     storeGrid.innerHTML = list.map(b => `
       <article class="store-card" id="card-${b.id}">
         <div class="store-card-top">
@@ -378,7 +408,7 @@
     aiQTitle.textContent = t.question;
     aiQBody.textContent = t.answers[currentAge] || t.answers.primary;
     aiSourceRef.textContent = t.chapterRef;
-    aiGoSample.href = (book && book.sampleUrl) ? book.sampleUrl : '#prologue-reader';
+    aiGoSample.href = t.sampleUrl || (book && book.sampleUrl) || '#prologue-reader';
     aiAddBag.dataset.bookId = t.bookId;
   }
 

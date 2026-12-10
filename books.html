@@ -155,6 +155,36 @@
     });
 
     emptyEl.style.display = filtered.length ? 'none' : 'block';
+    listEl.classList.toggle('is-single', filtered.length === 1);
+    if (filtered.length === 1) {
+      const b = filtered[0];
+      const volBtns = (b.covers || []).map((v, i) => `
+        <a class="btn ${i === 0 ? 'btn-primary' : 'btn-secondary'} btn-sm" href="${v.url}" target="_blank" rel="noopener">购买中文${v.label}</a>
+      `).join('');
+      listEl.innerHTML = `
+        <article class="featured-book-card" id="${b.id}">
+          ${coverHTML(b)}
+          <div>
+            <div class="store-badges" style="margin-bottom:10px">
+              <span class="store-age">${b.series}</span>
+              <span>${b.status} · ${b.ebookPrice}</span>
+            </div>
+            <h3 style="margin:0;font-family:var(--serif);font-size:28px;line-height:1.28">${b.title}</h3>
+            <div class="store-sub" style="font-size:15px;margin:6px 0 14px">${b.subtitle} · ${b.author}</div>
+            <p class="store-pitch" style="font-size:15.5px;max-width:62ch">${b.pitch}</p>
+            <ul class="featured-highlights">
+              ${(b.highlights || []).map(h => `<li>${h}</li>`).join('')}
+            </ul>
+            <div style="font-size:13px;color:var(--ink-3);margin-bottom:14px">${b.luluSpec}</div>
+            <div class="featured-vols">
+              ${volBtns}
+              <a class="btn btn-secondary btn-sm" href="${b.sampleUrl}">免费在线试读</a>
+            </div>
+          </div>
+        </article>
+      `;
+      return;
+    }
     listEl.innerHTML = filtered.map(b => {
       const sampleHref = b.sampleUrl === '#prologue-reader' ? './#prologue-reader' : (b.sampleUrl || './#prologue-reader');
       const buyBtn = b.ebookUrl

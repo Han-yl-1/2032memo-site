@@ -405,11 +405,50 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   max-width: 60ch;
 }
 
-/* 书城货架网格（支持百书扩展） */
+/* 书城货架网格（支持单本首发旗舰展示 & 未来百书四列扩展） */
 .store-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px 20px;
+}
+.store-grid.is-single {
+  grid-template-columns: 1fr;
+}
+
+.featured-book-card {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+
+.featured-highlights {
+  margin: 0 0 20px;
+  padding: 16px 0 0 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+.featured-highlights li { margin-bottom: 6px; }
+
+.featured-vols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+@media (max-width: 780px) {
+  .featured-book-card {
+    grid-template-columns: 1fr;
+    padding: 22px;
+    gap: 22px;
+  }
+  .featured-book-card .book-cover { max-width: 220px; }
 }
 
 .store-card {
