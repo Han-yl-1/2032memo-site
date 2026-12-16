@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Coordinates in the Ledger of Human Civilization — 2.31B Seconds & 19 TW Calculator | 2032 Memo</title>
+<meta name="description" content="Interactive empirical calculator from Volume Three of The Grok Memo: enter your age and daily habits to compute your UN life-table remaining seconds, 2,330W energy footprint, ATP mass, and shareable receipt.">
+<link rel="canonical" href="https://2032memo.com/en/calculator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2032memo.com/calculator.html">
+<link rel="alternate" hreflang="en" href="https://2032memo.com/en/calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://2032memo.com/en/calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2032 Memo">
+<meta property="og:url" content="https://2032memo.com/en/calculator.html">
+<meta property="og:title" content="Your Coordinates in the Ledger of Human Civilization — 2.31B Seconds & 19 TW Calculator | 2032 Memo">
+<meta property="og:description" content="Interactive empirical calculator from Volume Three of The Grok Memo: enter your age and daily habits to compute your UN life-table remaining seconds, 2,330W energy footprint, ATP mass, and shareable receipt.">
+<meta property="og:image" content="https://2032memo.com/covers/en3.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BeiMing5533">
+<meta name="twitter:title" content="Your Coordinates in the Ledger of Human Civilization — 2.31B Seconds & 19 TW Calculator | 2032 Memo">
+<meta name="twitter:description" content="Interactive empirical calculator from Volume Three of The Grok Memo: enter your age and daily habits to compute your UN life-table remaining seconds, 2,330W energy footprint, ATP mass, and shareable receipt.">
+<meta name="twitter:image" content="https://2032memo.com/covers/en3.jpg">
+<link rel="stylesheet" href="../style.css">
+
+<style>
+  .calc-hero { margin: 18px 0 24px; }
+  .calc-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 22px; align-items: start; margin-bottom: 26px; }
+  @media (max-width: 820px) { .calc-grid { grid-template-columns: 1fr; } }
+  .calc-panel { border: 1.5px solid #d0d7e2; border-radius: 14px; padding: 22px; background: #fff; }
+  .calc-panel h2 { margin-top: 0; font-size: 19px; }
+  .field-row { margin-bottom: 16px; }
+  .field-head { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .field-val { color: #0b57d0; font-variant-numeric: tabular-nums; }
+  input[type="range"] { width: 100%; accent-color: #0b57d0; cursor: pointer; }
+  .stat-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
+  @media (max-width: 520px) { .stat-cards { grid-template-columns: 1fr; } }
+  .stat-box { padding: 14px; border-radius: 11px; background: #f6f8fc; border: 1px solid #e2e8f0; }
+  .stat-k { font-size: 12.5px; color: #555; margin-bottom: 4px; }
+  .stat-v { font-size: 21px; font-weight: 800; color: #111; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .stat-s { font-size: 12px; color: #666; margin-top: 5px; line-height: 1.4; }
+  .bar-wrap { height: 14px; border-radius: 999px; background: #e5e7eb; overflow: hidden; display: flex; margin: 10px 0 6px; }
+  .bar-lived { background: #1e293b; height: 100%; }
+  .bar-sleep { background: #94a3b8; height: 100%; }
+  .bar-screen { background: #f59e0b; height: 100%; }
+  .bar-free { background: #0b57d0; height: 100%; }
+  .legend-row { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: #444; margin-bottom: 16px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+  .pulse-strip { border: 1px solid #cbd5e1; background: #0f172a; color: #f8fafc; border-radius: 12px; padding: 16px 18px; margin: 20px 0; font-variant-numeric: tabular-nums; }
+  .pulse-title { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; color: #93c5fd; margin-bottom: 8px; font-weight: 700; }
+  .pulse-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; font-size: 13.5px; }
+  .pulse-grid strong { display: block; font-size: 18px; color: #fff; }
+  .receipt-box { background: #fafbfd; border: 1px dashed #94a3b8; border-radius: 10px; padding: 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; white-space: pre-wrap; line-height: 1.55; color: #1e293b; margin: 12px 0; }
+  .copy-btn { cursor: pointer; border: none; background: #0b57d0; color: #fff; font-weight: 700; padding: 10px 18px; border-radius: 8px; font-size: 14px; }
+  .copy-btn:hover { background: #0842a0; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Your Coordinates in the Ledger of Human Civilization",
+   "description": "Interactive empirical calculator from Volume Three of The Grok Memo: enter your age and daily habits to compute your UN life-table remaining seconds, 2,330W energy footprint, ATP mass, and shareable receipt.",
+   "url": "https://2032memo.com/en/calculator.html",
+   "inLanguage": "en",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "All",
+   "isAccessibleForFree": true,
+   "author": {
+    "@type": "Person",
+    "@id": "https://2032memo.com/#author",
+    "name": "John Lu Qianhe"
+   },
+   "isBasedOn": {
+    "@id": "https://2032memo.com/#book-en3"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://2032memo.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Your Coordinates in the Ledger of Human Civilization",
+     "item": "https://2032memo.com/en/calculator.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<main>
+  <nav class="topnav" aria-label="Main navigation"><a class="brand" href="../en/">2032 MEMO</a><div class="navlinks"><a href="../en/#buy">Buy</a><a href="../en/read/">Free Sample</a><a href="../en/ledger/">Master Ledger</a><a href="../en/answers/">Answers</a><a href="calculator.html" class="active">Calculator</a><a href="../en/predictions.html">Predictions</a><a href="../en/books.html">Books &amp; ISBNs</a></div><a class="lang-pill" href="/calculator.html" hreflang="zh-CN">中文</a></nav>
+  <p class="crumbs"><a href="./">Home</a> &rsaquo; Civilization Ledger Coordinate Calculator</p>
+  <div class="calc-hero">
+    <h1>Your Coordinates in the Ledger of Human Civilization</h1>
+    <p class="lead">Every figure below is computed live in your browser (zero data uploaded) from the verified tables of <em>Volume Three: The Master Ledger of Human Civilization</em>—UN WPP 2024 period life tables, Energy Institute 2026 (19.0 TW), ILO labor accounts, and IEA/Google AI throughput.</p>
+  </div>
+
+  <div class="pulse-strip" aria-live="off">
+    <div class="pulse-title">⏱ Live Planetary Pulse — Since You Opened This Page: <span id="pElapsed">0</span>s</div>
+    <div class="pulse-grid" id="pulseGrid"></div>
+  </div>
+
+  <div class="calc-grid">
+    <section class="calc-panel">
+      <h2>1. Your Daily Parameters</h2>
+      <div class="field-row">
+        <div class="field-head"><label for="inAge">Your current age</label><span class="field-val"><span id="vAge">32</span> yrs</span></div>
+        <input id="inAge" type="range" min="1" max="92" step="1" value="32">
+      </div>
+      <div class="field-row">
+        <div class="field-head"><label for="inSleep">Daily sleep</label><span class="field-val"><span id="vSleep">7.5</span> hrs/day</span></div>
+        <input id="inSleep" type="range" min="4" max="11" step="0.5" value="7.5">
+      </div>
+      <div class="field-row">
+        <div class="field-head"><label for="inScreen">Daily social media / leisure screen</label><span class="field-val"><span id="vScreen">2.5</span> hrs/day</span></div>
+        <input id="inScreen" type="range" min="0" max="10" step="0.5" value="2.5">
+      </div>
+      <div class="field-row">
+        <div class="field-head"><label for="inWork">Daily focused work / deep learning</label><span class="field-val"><span id="vWork">6.5</span> hrs/day</span></div>
+        <input id="inWork" type="range" min="0" max="14" step="0.5" value="6.5">
+      </div>
+      <p style="font-size:12.5px;color:#555;margin:14px 0 0;line-height:1.5" id="lifeTableNote"></p>
+    </section>
+
+    <section class="calc-panel">
+      <h2>2. Your Personal Ledger Balance</h2>
+      <div class="bar-wrap" aria-hidden="true">
+        <div class="bar-lived" id="bLived" style="width:40%"></div>
+        <div class="bar-sleep" id="bSleep" style="width:20%"></div>
+        <div class="bar-screen" id="bScreen" style="width:8%"></div>
+        <div class="bar-free" id="bFree" style="width:32%"></div>
+      </div>
+      <div class="legend-row" id="barLegend"></div>
+
+      <div class="stat-cards" id="statCards"></div>
+
+      <div class="receipt-box" id="receiptText"></div>
+      <button type="button" class="copy-btn" id="copyBtn">Copy My Ledger Receipt (Share on X / Reddit / HN)</button>
+    </section>
+  </div>
+
+  <div class="card" style="margin-top:26px">
+  <h2>Explore the Full 863-Table Master Ledger</h2>
+  <p>This calculator uses just 6 of the 863 sourced tables in <em>The Grok Memo · Volume Three: The Master Ledger of Human Civilization</em>.</p>
+  <p class="cta" style="display:flex;flex-wrap:wrap;gap:10px">
+    <a class="btn" href="free.html">Claim Free Volume One (EPUB)</a>
+    <a class="btn-outline" href="ledger/">Browse 8 Open Data Sections</a>
+    <a class="btn-outline" href="answers/">Read 30 Sourced Q&amp;As</a>
+    <a class="btn-outline" href="https://2032memo.gumroad.com/l/en-vol3" rel="noopener" target="_blank">Get Vol. 3 · Master Ledger ($7.99)</a>
+  </p>
+</div>
+  <footer>An unauthorized thought experiment. Not authorized, sponsored or endorsed by Elon Musk, SpaceXSI, SpaceX, Tesla or X. © 2026 John Lu Qianhe (约翰·陆谦和) · 2032memo.com</footer>
+</main>
+
+<script>
+(function() {
+  const LANG = "en";
+  const SEC_YEAR = 31556952;
+  // UN WPP 2024 period life table verified nodes from Section 8 of Master Ledger
+  const LIFE_TABLE = [
+    [0, 73.17], [10, 66.25], [15, 61.46], [25, 52.15],
+    [45, 33.87], [65, 17.57], [80, 8.31], [95, 3.10]
+  ];
+
+  function interpRemaining(age) {
+    if (age <= 0) return 73.17;
+    if (age >= 95) return Math.max(1.8, 3.10 - (age - 95) * 0.25);
+    for (let i = 0; i < LIFE_TABLE.length - 1; i++) {
+      const [a0, r0] = LIFE_TABLE[i];
+      const [a1, r1] = LIFE_TABLE[i + 1];
+      if (age >= a0 && age <= a1) {
+        const t = (age - a0) / (a1 - a0);
+        return r0 + t * (r1 - r0);
+      }
+    }
+    return 15;
+  }
+
+  const elAge = document.getElementById('inAge');
+  const elSleep = document.getElementById('inSleep');
+  const elScreen = document.getElementById('inScreen');
+  const elWork = document.getElementById('inWork');
+  let liveTickOffset = 0;
+  const openedAt = Date.now();
+
+  function fmtInt(n) { return Math.round(n).toLocaleString('en-US'); }
+
+  function recalc() {
+    const age = parseFloat(elAge.value);
+    const sleep = parseFloat(elSleep.value);
+    const screen = parseFloat(elScreen.value);
+    const work = parseFloat(elWork.value);
+
+    document.getElementById('vAge').textContent = age;
+    document.getElementById('vSleep').textContent = sleep;
+    document.getElementById('vScreen').textContent = screen;
+    document.getElementById('vWork').textContent = work;
+
+    const remYears = interpRemaining(age);
+    const totalHorizon = age + remYears;
+    const bonusVsBirth = totalHorizon - 73.17;
+
+    const livedSec = age * SEC_YEAR + liveTickOffset;
+    const remSec = Math.max(0, remYears * SEC_YEAR - liveTickOffset);
+    const awakeShare = Math.max(0, (24 - sleep) / 24);
+    const screenShare = Math.min(awakeShare, screen / 24);
+    const freeAwakeRemHours = remYears * 365.2425 * Math.max(0, 24 - sleep - screen);
+    const screenRemHours = remYears * 365.2425 * screen;
+
+    // Bar percentages over total expected horizon
+    const pLived = (age / totalHorizon) * 100;
+    const pRem = 100 - pLived;
+    const pSleep = pRem * (sleep / 24);
+    const pScreen = pRem * (screen / 24);
+    const pFree = Math.max(0, pRem - pSleep - pScreen);
+
+    document.getElementById('bLived').style.width = pLived.toFixed(2) + '%';
+    document.getElementById('bSleep').style.width = pSleep.toFixed(2) + '%';
+    document.getElementById('bScreen').style.width = pScreen.toFixed(2) + '%';
+    document.getElementById('bFree').style.width = pFree.toFixed(2) + '%';
+
+    // Energy, matter, ATP, and books
+    const energyGJSoFar = age * 73.5; // 2,330 W continuous = 73.5 GJ/yr
+    const matterTonsSoFar = (age * 365.2425 * 35.6) / 1000;
+    const atpTonsSoFar = (age * 365.2425 * 62) / 1000; // ~62 kg/day body-weight turnover
+    const redirect30mBooks = Math.round((remYears * 365.2425 * 0.5) / 6); // ~6 hrs per 100k-token book at 280 wpm
+    const researcherYearsEq = (screenRemHours / (42 * 52)).toFixed(1);
+
+    if (LANG === 'en') {
+      document.getElementById('lifeTableNote').innerHTML =
+        `<strong>UN WPP 2024 Life-Table Bonus:</strong> Having survived to age ${age}, your expected horizon is <strong>${totalHorizon.toFixed(1)} years</strong> (+${bonusVsBirth.toFixed(1)} yrs above the 73.2-year birth baseline), leaving <strong>${remYears.toFixed(2)} years</strong> on average.`;
+
+      document.getElementById('barLegend').innerHTML =
+        `<span><i class="dot" style="background:#1e293b"></i>Elapsed (${pLived.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#94a3b8"></i>Future Sleep (${pSleep.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#f59e0b"></i>Future Screens (${pScreen.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#0b57d0"></i>Awake Off-Screen (${pFree.toFixed(1)}%)</span>`;
+
+      document.getElementById('statCards').innerHTML = `
+        <div class="stat-box">
+          <div class="stat-k">Remaining Seconds (Live Countdown)</div>
+          <div class="stat-v">${fmtInt(remSec)} s</div>
+          <div class="stat-s">Already lived: ${fmtInt(livedSec)} s · UN WPP horizon: ${totalHorizon.toFixed(1)} yrs</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Awake, Non-Screen Hours Left</div>
+          <div class="stat-v">${fmtInt(freeAwakeRemHours)} hrs</div>
+          <div class="stat-s">Future screen hours: ${fmtInt(screenRemHours)} hrs (=${researcherYearsEq} FTE researcher-years)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Your Exo-Somatic Power &amp; Matter</div>
+          <div class="stat-v">2,330 W &middot; ${fmtInt(matterTonsSoFar)} t</div>
+          <div class="stat-s">~26 ”energy bodies” burning 24/7 (${fmtInt(energyGJSoFar)} GJ &amp; ${fmtInt(matterTonsSoFar)} tons mined for you so far)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">ATP Turned Over &amp; 30-Min Leverage</div>
+          <div class="stat-v">${fmtInt(atpTonsSoFar)} tons ATP</div>
+          <div class="stat-s">From just 50g standing ATP. Redirecting 30m/day reads ~${fmtInt(redirect30mBooks)} books</div>
+        </div>`;
+
+      document.getElementById('receiptText').textContent =
+`[MY COORDINATES IN THE LEDGER OF HUMAN CIVILIZATION]
+• Age: ${age} | UN WPP Horizon: ${totalHorizon.toFixed(1)} yrs (+${bonusVsBirth.toFixed(1)} yrs survival bonus)
+• Time Balance: ${fmtInt(livedSec)}s elapsed | ${fmtInt(remSec)}s remaining
+• Awake Off-Screen Pool Left: ${fmtInt(freeAwakeRemHours)} hours
+• Civilization Footprint So Far: ${fmtInt(energyGJSoFar)} GJ energy (2,330W = 26 bodies) | ${fmtInt(matterTonsSoFar)}t matter mined | ${fmtInt(atpTonsSoFar)}t ATP recycled
+Compute yours (zero tracking): $https://2032memo.com/en/calculator.html`;
+    } else {
+      document.getElementById('lifeTableNote').innerHTML =
+        `<strong>联合国 WPP 2024 时期生命表修正：</strong>你已走过早期风险窗口活到 ${age} 岁，全球同龄期望总寿已上移至 <strong>${totalHorizon.toFixed(1)} 岁</strong>（比出生基准 73.2 岁多出 +${bonusVsBirth.toFixed(1)} 年），平均还剩 <strong>${remYears.toFixed(2)} 年</strong>。`;
+
+      document.getElementById('barLegend').innerHTML =
+        `<span><i class="dot" style="background:#1e293b"></i>已走过 (${pLived.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#94a3b8"></i>余生睡眠 (${pSleep.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#f59e0b"></i>余生刷屏 (${pScreen.toFixed(1)}%)</span>` +
+        `<span><i class="dot" style="background:#0b57d0"></i>清醒非刷屏余额 (${pFree.toFixed(1)}%)</span>`;
+
+      document.getElementById('statCards').innerHTML = `
+        <div class="stat-box">
+          <div class="stat-k">你的生命剩余秒表（实时跳动）</div>
+          <div class="stat-v">${fmtInt(remSec)} 秒</div>
+          <div class="stat-s">已度过 ${fmtInt(livedSec)} 秒 · 期望总寿 ${totalHorizon.toFixed(1)} 岁</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">余生清醒且不刷屏的自由小时</div>
+          <div class="stat-v">${fmtInt(freeAwakeRemHours)} 小时</div>
+          <div class="stat-s">余生刷屏将耗去 ${fmtInt(screenRemHours)} 小时（够 1 名科学家做 ${researcherYearsEq} 年研究）</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">文明为你维持的功率与物质开采</div>
+          <div class="stat-v">2,330 瓦 &middot; ${fmtInt(matterTonsSoFar)} 吨</div>
+          <div class="stat-s">相当于 26 个身体昼夜替你产热；至今已为你耗能 ${fmtInt(energyGJSoFar)} 吉焦、开采 ${fmtInt(matterTonsSoFar)} 吨物质</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">体内 50 克 ATP 累计周转 &amp; 半小时杠杆</div>
+          <div class="stat-v">${fmtInt(atpTonsSoFar)} 吨 ATP</div>
+          <div class="stat-s">若每天从刷屏挪 30 分钟深度学习，余生可多读完约 ${fmtInt(redirect30mBooks)} 本书</div>
+        </div>`;
+
+      document.getElementById('receiptText').textContent =
+`【我在《人类文明总账》里的个人坐标】
+• 当前年龄：${age} 岁｜联合国生命表期望总寿：${totalHorizon.toFixed(1)} 岁（比出生基准多赢 +${bonusVsBirth.toFixed(1)} 年）
+• 时间秒表：已走过 ${fmtInt(livedSec)} 秒｜预计还剩 ${fmtInt(remSec)} 秒
+• 余生清醒非刷屏余额：${fmtInt(freeAwakeRemHours)} 小时
+• 文明至今为我托底：耗能 ${fmtInt(energyGJSoFar)} 吉焦（2,330 瓦＝26 个体外能量仆人）｜开采物质 ${fmtInt(matterTonsSoFar)} 吨｜体内 50 克 ATP 已周转 ${fmtInt(atpTonsSoFar)} 吨
+测算你的总账坐标（纯本地零上传）：$https://2032memo.com/en/calculator.html`;
+    }
+  }
+
+  function tickPulse() {
+    const sec = Math.max(1, Math.floor((Date.now() - openedAt) / 1000));
+    liveTickOffset = sec;
+    document.getElementById('pElapsed').textContent = fmtInt(sec);
+    if (LANG === 'en') {
+      document.getElementById('pulseGrid').innerHTML = `
+        <div><strong>+${ (4.20 * sec).toFixed(1) }</strong>Babies born</div>
+        <div><strong>${ fmtInt(3360 * sec) } t</strong>Matter mined</div>
+        <div><strong>${ fmtInt(1010000 * sec) } kWh</strong>Electricity generated</div>
+        <div><strong>$${ (3.74 * sec).toFixed(1) }M</strong>World GDP created</div>
+        <div><strong>${ (1.22 * sec).toFixed(1) }B</strong>Google AI tokens</div>`;
+    } else {
+      document.getElementById('pulseGrid').innerHTML = `
+        <div><strong>+${ (4.20 * sec).toFixed(1) } 人</strong>地球新生儿诞生</div>
+        <div><strong>${ fmtInt(3360 * sec) } 吨</strong>全球矿产物质开采</div>
+        <div><strong>${ fmtInt(101 * sec) } 万度</strong>全球电网发电量</div>
+        <div><strong>$${ fmtInt(374 * sec) } 万</strong>全球创造 GDP</div>
+        <div><strong>${ (12.2 * sec).toFixed(1) } 亿</strong>谷歌 AI 吞吐 Token</div>`;
+    }
+    recalc();
+  }
+
+  [elAge, elSleep, elScreen, elWork].forEach(el => el.addEventListener('input', recalc));
+
+  const copyBtn = document.getElementById('copyBtn');
+  const origLabel = copyBtn.textContent;
+  copyBtn.addEventListener('click', function() {
+    const txt = document.getElementById('receiptText').textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta);
+    }
+    copyBtn.textContent = "Copied to Clipboard!";
+    setTimeout(() => { copyBtn.textContent = origLabel; }, 2400);
+  });
+
+  tickPulse();
+  setInterval(tickPulse, 1000);
+})();
+</script>
+<script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

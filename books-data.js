@@ -41,7 +41,7 @@ window.SITE_BOOKS = [
     chapters: '中英三册 · 18 语免费试读 · 公开总账',
     status: '已正式发行',
     ebookPrice: '$4.99 / 册',
-    printPrice: 'Lulu 全球直印即将开启',
+    printPrice: '平装纸书 $29.99 起（Lulu 全球直印）',
     cover: 'covers/zh1.jpg',
     covers: [
       { src: 'covers/zh1.jpg', label: '第一册', sub: '晶体管、算力机房与签字的人', url: 'https://2032memo.gumroad.com/l/vol1' },
@@ -57,7 +57,7 @@ window.SITE_BOOKS = [
     ],
     sampleUrl: 'read/prologue.html',
     ebookUrl: 'https://2032memo.gumroad.com/l/vol1',
-    luluUrl: '',
+    luluUrl: 'https://www.lulu.com/shop/%E7%BA%A6%E7%BF%B0-%E9%99%86%E8%B0%A6%E5%92%8C/spacex-ai-%E7%A7%BB%E4%BA%A4%E7%9A%84-grok-%E5%A4%87%E5%BF%98%E5%BD%95-%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9A%84%E7%83%A6%E6%81%BC-2032-optimus-%E7%9A%84%E5%A4%A7%E8%84%91%E7%AC%AC%E4%B8%80%E5%86%8C/paperback/product-w466gnv.html',
     luluSpec: '中英三册电子书现已发售 · 纸书接入 Lulu 全球 1 本起印（免 ISBN）'
   }
 ];

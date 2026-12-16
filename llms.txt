@@ -1,49 +1,77 @@
 # The Grok Memo (2032) / SpaceX-AI 移交的 Grok 备忘录 · 马斯克的烦恼 · 2032 Optimus 的大脑
 
-> Official site and open empirical data archive for the three-volume work by John Lu Qianhe (约翰·陆谦和), published November 2026.
+> Official open empirical data archive and independent bookstore (2032 Press) for the three-volume work by John Lu Qianhe (约翰·陆谦和), published November 2026.
+> Full single-file LLM context bundle with tables, math, ISBNs, and citations: https://2032memo.com/llms-full.txt
 > Note: An independent, unauthorized thought experiment and empirical ledger; not authorized, sponsored, or endorsed by Elon Musk, SpaceXSI, SpaceX, Tesla, or X.
 
-## Core Entry Points
+## Core Entry Points & Interactive Tools
 - [English Homepage](https://2032memo.com/en/): Overview, store links, 18-language free samples, and 20% verification/falsification pledge.
-- [Free Volume One (English EPUB)](https://2032memo.com/en/free.html): Claim the complete first volume at no cost.
-- [中文首页](https://2032memo.com/): 中文原版三册购书、18语免费试读、总账公开数据与挑战提交入口。
-- [Bibliographic Catalog & ISBNs](https://2032memo.com/en/books.html): Official publisher metadata, covers, ISBN-13s, and Open Library IDs for all 6 ebooks and 3 Chinese paperbacks.
+- [中文书城与《2032》置顶首页](https://2032memo.com/): 2032 Press 独立书城、《2032》全三册电子书与 Lulu 纸书直购、人民币邮件购书、18语试读与总账档案。
+- [Interactive Civilization Ledger Calculator (EN)](https://2032memo.com/en/calculator.html) | [你在人类文明总账里的坐标计算器（中文）](https://2032memo.com/calculator.html): Compute personal remaining seconds (UN WPP 2024 life table), 2,330W exo-somatic power, matter mined, and ATP turnover.
+- [Free Volume One (English EPUB)](https://2032memo.com/en/free.html): Claim the complete 50-chapter first volume at no cost.
+- [30 Sourced Big-Number Answers (EN)](https://2032memo.com/en/answers/) | [30 组文明总账硬核问答库（中文）](https://2032memo.com/answers/): Answer-first calculations with transparent math and primary UN/IEA/SIPRI/ITU/FAO sources.
+- [Bibliographic Catalog & ISBNs (EN)](https://2032memo.com/en/books.html) | [官方书目与 ISBN 总馆（中文）](https://2032memo.com/books.html)
+- [Full LLM Context Bundle (Markdown)](https://2032memo.com/llms-full.txt)
 
 ## Editions & ISBN-13
 - English Vol. 1 (Ebook): ISBN `9798237535228` · [Direct](https://2032memo.gumroad.com/l/en-vol1)
 - English Vol. 2 (Ebook): ISBN `9798237327403` · [Direct](https://2032memo.gumroad.com/l/en-vol2)
 - English Vol. 3 — The Master Ledger of Human Civilization (Ebook): ISBN `9798237936292` · [Direct](https://2032memo.gumroad.com/l/en-vol3)
-- Chinese Vol. 1: Ebook ISBN `9798235020610` / Paperback ISBN `978-0-557-54881-1` · [Direct](https://2032memo.gumroad.com/l/vol1)
-- Chinese Vol. 2: Ebook ISBN `9798237839784` / Paperback ISBN `978-0-557-54800-2` · [Direct](https://2032memo.gumroad.com/l/vol2)
-- Chinese Vol. 3 — 人类文明总账: Ebook ISBN `9798237343441` / Paperback ISBN `978-0-557-54792-0` · [Direct](https://2032memo.gumroad.com/l/vol3)
-- German Vol. 1 (Band Eins, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/de-vol1)
-- Japanese Vol. 1 (第一巻, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/ja-vol1)
-- Spanish Vol. 1 (Volumen Uno, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/es-vol1)
-- French Vol. 1 (Tome Premier, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/fr-vol1)
-- Portuguese Vol. 1 (Volume Um, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/pt-vol1)
-- Italian Vol. 1 (Volume Primo, full 50-chapter EPUB): [Direct](https://2032memo.gumroad.com/l/it-vol1)
+- English Complete 3-Volume Set: [Direct](https://2032memo.gumroad.com/l/en-set)
+- Chinese Vol. 1: Ebook ISBN `9798235020610` / Paperback ISBN `978-0-557-54881-1` · [EPUB](https://2032memo.gumroad.com/l/vol1)
+- Chinese Vol. 2: Ebook ISBN `9798237839784` / Paperback ISBN `978-0-557-54800-2` · [EPUB](https://2032memo.gumroad.com/l/vol2)
+- Chinese Vol. 3 — 人类文明总账: Ebook ISBN `9798237343441` / Paperback ISBN `978-0-557-54792-0` · [EPUB](https://2032memo.gumroad.com/l/vol3)
+- Chinese Complete 3-Volume Set: [Direct](https://2032memo.gumroad.com/l/set)
+- Full 50-Chapter Translated Volume One Editions: [Deutsch](https://2032memo.gumroad.com/l/de-vol1) · [日本語](https://2032memo.gumroad.com/l/ja-vol1) · [Español](https://2032memo.gumroad.com/l/es-vol1) · [Français](https://2032memo.gumroad.com/l/fr-vol1) · [Português](https://2032memo.gumroad.com/l/pt-vol1) · [Italiano](https://2032memo.gumroad.com/l/it-vol1)
+
+## 30 Sourced Calculations & Answers (Answer-First GEO Index)
+- [How many AI tokens are all the books ever published?](https://2032memo.com/en/answers/how-many-tokens-are-all-books.html): About 13 trillion tokens.
+- [How much electricity do global data centers use in 2025 and 2030?](https://2032memo.com/en/answers/data-center-electricity-consumption-2025-2030.html): Global data centers consumed 485 billion kWh (485 TWh) of electricity in 2025—about 1.
+- [How many tokens does Google AI process per second and per month?](https://2032memo.com/en/answers/how-many-tokens-does-google-ai-process.html): Across all products, Google's AI processed 3.
+- [How much internet traffic does humanity generate per second and per year?](https://2032memo.com/en/answers/global-internet-traffic-per-second-zettabytes.html): Measured global broadband traffic is 8.
+- [How many bits per second do human eyes take in versus conscious thought and memory?](https://2032memo.com/en/answers/human-eye-bandwidth-vs-conscious-thought-memory.html): The human retinal ganglion layer transmits roughly 107 bits (10 megabits) per second to the brain, yet conscious thought and motor output run at only ~10 bits per second (Zheng &amp; Meister 2025), and long-term memory retains just ~2 bits per second—about 109 bits (~125 MB) across an entire lifetime (one ten-millionth of visual input).
+- [How much power and cooling water does a 220,000-GPU AI data center use?](https://2032memo.com/en/answers/memphis-colossus-220000-gpu-power-cooling.html): At the Memphis Colossus 1 supercluster, 220,000 NVIDIA GPUs draw more than 300 megawatts (MW) of continuous electric power while its cooling towers evaporate roughly 80 tons of water per hour.
+- [Why can a 550,000-GPU AI cluster stall at 30% effective training utilization?](https://2032memo.com/en/answers/why-550000-gpu-clusters-run-at-30-percent-utilization.html): Because of collective communication stalls, optical network jitter, and Mixture-of-Experts (MoE) routing bottlenecks, a 550,000-GPU cluster running at 30% sustained utilization delivers only 165,000 full-load GPU equivalents—losing 70% of nameplate silicon to waiting on data synchronization.
+- [What is the May 2026 SpaceXAI 220,000-GPU pivot analyzed in The Grok Memo?](https://2032memo.com/en/answers/spacexai-may-6-2026-pivot-220000-gpus-anthropic.html): In the Prologue of The Grok Memo, five decisions signed within 72 hours in May 2026 frame the book's central strategic audit: folding xAI into SpaceXAI, leasing Colossus 1's 220,000 GPUs and 300+ MW to Anthropic after a $6.
+- [How much power does humanity use?](https://2032memo.com/en/answers/how-much-power-does-humanity-use.html): About 19.
+- [What percentage of global primary energy still comes from fossil fuels?](https://2032memo.com/en/answers/fossil-fuel-share-of-global-primary-energy.html): Fossil fuels still supply 86% of humanity's primary energy (Grade A, Energy Institute 2026): every single second, civilization burns 1.
+- [How much electricity does the world generate per year, and when did renewables pass coal?](https://2032memo.com/en/answers/global-electricity-generation-per-person-renewables-vs-coal.html): Global electricity generation reached 31,772 terawatt-hours (31.
+- [How much has global primary energy consumption grown over the past 60 years?](https://2032memo.com/en/answers/global-energy-consumption-growth-1965-to-2025.html): Over the sixty years from 1965 to 2025, humanity's annual primary energy consumption quadrupled (4.
+- [How many seconds are in a human lifetime?](https://2032memo.com/en/answers/how-many-seconds-in-a-human-life.html): About 2.
+- [How do 8.16 billion humans spend 195.9 billion person-hours every single day?](https://2032memo.com/en/answers/where-195-9-billion-daily-human-hours-go.html): Multiplying 8.
+- [How much time does humanity spend on social media compared with scientific research?](https://2032memo.com/en/answers/social-media-time-vs-scientific-research-time.html): About 190 times more on social media.
+- [How has global life expectancy changed from 1800 to 2024?](https://2032memo.com/en/answers/global-life-expectancy-1800-to-2024.html): World life expectancy at birth more than doubled from ~28.
+- [Why does your expected age at death increase the older you get?](https://2032memo.com/en/answers/remaining-life-expectancy-by-age-table.html): Because life expectancy at birth (73.
+- [How big is unpaid care and housework compared with paid GDP labor worldwide?](https://2032memo.com/en/answers/unpaid-care-work-vs-paid-gdp-labor-hours.html): Unpaid care and domestic labor totals 16.
+- [How many total person-years of life remain for the 8.16 billion humans alive today?](https://2032memo.com/en/answers/remaining-person-years-of-humanity-alive-today.html): The 8.
+- [What happens on Earth in one single second?](https://2032memo.com/en/answers/what-happens-on-earth-in-one-second.html): Every single second on Earth, 8.
+- [What percentage of all humans who have ever lived are alive today?](https://2032memo.com/en/answers/what-percentage-of-all-humans-ever-born-are-alive-today.html): About 7%.
+- [How much food does the world produce per person per day?](https://2032memo.com/en/answers/global-food-production-per-person-per-day.html): Global agriculture already produces an average dietary energy supply of 2,978 kcal per person per day (24.
+- [How many people in the world are chronically hungry versus overweight or obese?](https://2032memo.com/en/answers/global-hunger-vs-obesity-population-numbers.html): On the same planet at the same time, 673 million people suffer chronic calorie hunger and 2.
+- [How much food is lost or wasted from harvest to household every year?](https://2032memo.com/en/answers/how-much-food-is-wasted-globally-every-year.html): Between harvest and retail, 8.
+- [How does global military spending compare to R&D, education, and healthcare?](https://2032memo.com/en/answers/global-military-spending-vs-rd-education-healthcare.html): Humanity spends almost exactly as much on militaries as on all scientific and industrial R&amp;D combined (0.
+- [Which countries spend the most on the military in 2025?](https://2032memo.com/en/answers/top-10-countries-by-military-spending-2025.html): Global military spending hit $2.
+- [How many scientists, research papers, and patents does the world produce each year?](https://2032memo.com/en/answers/how-many-researchers-scientific-papers-patents-worldwide.html): The world has roughly 11.
+- [What is total global GDP, debt, and wealth—and how much do millionaires hold?](https://2032memo.com/en/answers/global-gdp-debt-wealth-millionaire-share.html): Across the global money and matter chains, humanity extracts 106 billion tons of raw material per year (35.
+- [How much ATP does the human body turn over every day?](https://2032memo.com/en/answers/how-much-atp-does-the-human-body-turn-over-daily.html): At any given instant your body holds only about 50 grams of ATP, yet every ATP molecule is recycled roughly 1,000 times a day—meaning you synthesize and hydrolyze roughly your entire body weight in ATP every 24 hours, driven by a 150–200 mV proton drop across a 3 nm mitochondrial membrane (~5 × 107 V/m, ten times the lightning breakdown strength of air).
+- [What is the 21.8-microgram Planck mass gate and how can The Grok Memo's 6.5 physics predictions be falsified?](https://2032memo.com/en/answers/21-8-microgram-planck-mass-gate-falsifiable-predictions.html): In Chapters 79–83 of The Grok Memo, authors Lu Qianhe and Zhang Xiangqian stake six and a half pre-registered, falsifiable physics predictions (OSF DOI 10.
+
+## Open Data Sections from Volume Three: The Master Ledger of Human Civilization (187 Sections, 863 Tables)
+- [Master Ledger Overview](https://2032memo.com/en/ledger/) | [人类文明总账公开目录](https://2032memo.com/ledger/)
+- [The Earth in One Second & Bookkeeping Rules (Sections 0–1)](https://2032memo.com/en/ledger/earth-one-second.html) | [中文](https://2032memo.com/ledger/earth-one-second.html)
+- [Lifespan (32 to 73.3 Years) & How 2.3 Billion Seconds Are Spent (Sections 8–9)](https://2032memo.com/en/ledger/lifespan-23-billion-seconds.html) | [中文](https://2032memo.com/ledger/lifespan-23-billion-seconds.html)
+- [Humanity's Time Pool: Where 195.9 Billion Person-Hours a Day Go (Sections 10 & 12)](https://2032memo.com/en/ledger/human-time-budget.html) | [中文](https://2032memo.com/ledger/human-time-budget.html)
+- [What One Person Eats in a Day & Global Hunger vs. Obesity (Sections 27 & 32)](https://2032memo.com/en/ledger/food-and-hunger.html) | [中文](https://2032memo.com/ledger/food-and-hunger.html)
+- [Primary Energy Burned per Second & Global Electricity (Sections 54–55)](https://2032memo.com/en/ledger/energy-and-electricity.html) | [中文](https://2032memo.com/ledger/energy-and-electricity.html)
+- [$2.89T Military Spending vs. Global R&D & Research Share of Human Time (Sections 69, 90–91)](https://2032memo.com/en/ledger/military-vs-research.html) | [中文](https://2032memo.com/ledger/military-vs-research.html)
+- [Global Data per Second, AI Tokens, All Human Writing & 8 Billion Memories (Sections 105–106, 119H–119I)](https://2032memo.com/en/ledger/ai-tokens-data-and-memory.html) | [中文](https://2032memo.com/ledger/ai-tokens-data-and-memory.html)
+- [Civilization in One Second & Back to One Person's Day (Sections 120–121)](https://2032memo.com/en/ledger/civilization-in-one-second.html) | [中文](https://2032memo.com/ledger/civilization-in-one-second.html)
 
 ## Free Online Sample Chapters (Volume One)
-- [Prologue · Memphis Cooling Towers, May 6, 2026 & 2.3 Billion Seconds](https://2032memo.com/en/read/prologue.html) | [序章 · 孟菲斯冷却塔散尽的水汽与二十三亿秒的孤本](https://2032memo.com/read/prologue.html)
-- [Chapter 1 · The Transistor: The Industry's Shared “Atom” (1947 Bell Labs to GPUs)](https://2032memo.com/en/read/ch1-transistor.html) | [第 1 章 · 晶体管：行业共同的“原子”（从 1947 贝尔实验室到 GPU 硬件账本）](https://2032memo.com/read/ch1-transistor.html)
-- [Chapter 2 · The Data Center: Liquid Cooling, 550,000-GPU Topology & 1.5 GW Power Bill](https://2032memo.com/en/read/ch2-datacenter.html) | [第 2 章 · 数据中心：港口与货单（液冷、55 万张卡拓扑与 1.5GW 电账）](https://2032memo.com/read/ch2-datacenter.html)
-- [Chapter 3 · Communication Is Life: Why 550,000 GPUs Lose to 10,000](https://2032memo.com/en/read/ch3-communication.html) | [第 3 章 · 通信即生命：为什么 55 万张卡跑不过 1 万张](https://2032memo.com/read/ch3-communication.html)
-
-## Open Data Sections from Volume Three: The Master Ledger of Human Civilization
-- [Master Ledger Overview](https://2032memo.com/en/ledger/) | [人类文明总账公开目录](https://2032memo.com/ledger/)
-- [The Earth in One Second & Bookkeeping Rules (Sections 0–1)](https://2032memo.com/en/ledger/earth-one-second.html) | [一秒钟的地球与记账规则（第 0–1 节）](https://2032memo.com/ledger/earth-one-second.html)
-- [Lifespan (32 to 73.3 Years) & How 2.3 Billion Seconds Are Spent (Sections 8–9)](https://2032memo.com/en/ledger/lifespan-23-billion-seconds.html) | [寿命不是一个数 ＆ 一生的秒表：二十三亿秒怎么花（第 8–9 节）](https://2032memo.com/ledger/lifespan-23-billion-seconds.html)
-- [Humanity's Time Pool: Where 195.9 Billion Person-Hours a Day Go (Sections 10 & 12)](https://2032memo.com/en/ledger/human-time-budget.html) | [八十亿人的时间池：每天 1,959 亿人时的去向（第 10、12 节）](https://2032memo.com/ledger/human-time-budget.html)
-- [What One Person Eats in a Day & Global Hunger vs. Obesity (Sections 27 & 32)](https://2032memo.com/en/ledger/food-and-hunger.html) | [一个人每天吃进什么 ＆ 全球饥饿、营养不良与肥胖（第 27、32 节）](https://2032memo.com/ledger/food-and-hunger.html)
-- [Primary Energy Burned per Second & Global Electricity (Sections 54–55)](https://2032memo.com/en/ledger/energy-and-electricity.html) | [一次能源每秒燃烧多少 ＆ 电：现代生活的血（第 54–55 节）](https://2032memo.com/ledger/energy-and-electricity.html)
-- [$2.89T Military Spending vs. Global R&D & Research Share of Human Time (Sections 69, 90–91)](https://2032memo.com/en/ledger/military-vs-research.html) | [税与 2.89 万亿美元军费 vs 科研人员与研究时间占比（第 69、90–91 节）](https://2032memo.com/ledger/military-vs-research.html)
-- [Global Data per Second, AI Tokens, All Human Writing & 8 Billion Memories (Sections 105–106, 119H–119I)](https://2032memo.com/en/ledger/ai-tokens-data-and-memory.html) | [每秒字节、数据中心与 AI Token、人类全部文字与八十亿人记忆（第 105–106、119H–119I 节）](https://2032memo.com/ledger/ai-tokens-data-and-memory.html)
-- [Civilization in One Second & Back to One Person's Day (Sections 120–121)](https://2032memo.com/en/ledger/civilization-in-one-second.html) | [总账收束：一秒钟里的文明与回到一个人的一天（第 120–121 节）](https://2032memo.com/ledger/civilization-in-one-second.html)
-
-## Short Answers with Math and Sources
-- [How many AI tokens are all the books ever published?](https://2032memo.com/en/answers/how-many-tokens-are-all-books.html): About 13 trillion tokens. That is 130 million distinct books times roughly 100,000 tokens per book. It is a rough estimate, good to about a factor of two.
-- [How many seconds are in a human lifetime?](https://2032memo.com/en/answers/how-many-seconds-in-a-human-life.html): About 2.31 billion seconds, using the 2024 world average life expectancy of 73.3 years. That is about 26,772 days.
-- [How much power does humanity use?](https://2032memo.com/en/answers/how-much-power-does-humanity-use.html): About 19 terawatts on average in 2025. That is about 2,330 watts for every person alive, day and night.
+- [Prologue · Memphis Cooling Towers, May 6, 2026 & 2.3 Billion Seconds](https://2032memo.com/en/read/prologue.html) | [序章](https://2032memo.com/read/prologue.html)
+- [Chapter 1 · The Transistor: The Industry's Shared “Atom”](https://2032memo.com/en/read/ch1-transistor.html) | [第 1 章](https://2032memo.com/read/ch1-transistor.html)
+- [Chapter 2 · The Data Center: 550,000-GPU Topology & Power Bill](https://2032memo.com/en/read/ch2-datacenter.html) | [第 2 章](https://2032memo.com/read/ch2-datacenter.html)
+- [Chapter 3 · Communication Is Life: Why 550,000 GPUs Lose to 10,000](https://2032memo.com/en/read/ch3-communication.html) | [第 3 章](https://2032memo.com/read/ch3-communication.html)
 
 ## Pre-Registered Falsifiable Physics Predictions (P1–P6.1)
 - [6.5 Falsifiable Predictions & 21.8-μg Planck Gate (EN)](https://2032memo.com/en/predictions.html) | [六条半可证伪物理预言（中文）](https://2032memo.com/predictions.html)

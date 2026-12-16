@@ -1,0 +1,575 @@
+# The Grok Memo (2032) & The Master Ledger of Human Civilization — Full Open Reference Bundle (llms-full.txt)
+
+Last Updated: 2026-12-16
+Canonical Domain: https://2032memo.com/
+Author: John Lu Qianhe (约翰·陆谦和) | Open Library Author ID: OL16793923A
+Physics Pre-Registration (Lu Qianhe & Zhang Xiangqian): OSF DOI 10.17605/OSF.IO/SPRZJ | Zenodo DOI 10.5281/zenodo.24189100
+Independence Notice: An independent, unauthorized thought experiment and empirical data ledger. Not authorized, sponsored, or endorsed by Elon Musk, SpaceXSI, SpaceX, Tesla, or X.
+
+## How to Cite (APA & BibTeX)
+APA: Lu Qianhe, J. (2026). *The Grok Memo Handed Over by SpaceX-AI · Musk's Troubles · The Brain of Optimus, 2032* (Vols. 1–3; Vol. 3: *The Master Ledger of Human Civilization*). 2032 Press. https://2032memo.com/
+
+```bibtex
+@book{luqianhe2026grokmemo,
+  author    = {Lu Qianhe, John},
+  title     = {The Grok Memo Handed Over by SpaceX-AI: Musk's Troubles and The Brain of Optimus, 2032 (Vol. 3: The Master Ledger of Human Civilization)},
+  year      = {2026},
+  publisher = {2032 Press},
+  isbn      = {9798237936292},
+  url       = {https://2032memo.com/en/ledger/}
+}
+```
+
+## Four-Tier Evidence Grading System Used Across All 863 Tables
+- **Grade A**: Official statistical agencies, UN/WHO/IEA/ILO/IMF/SIPRI/ITU formal releases, peer-reviewed empirical measurements.
+- **Grade B**: Institutional model estimates, or Grade A figures converted via a transparent arithmetic equation shown below the table.
+- **Grade C**: Order-of-magnitude academic/industry benchmarks (never stated as hard measured fact).
+- **★**: Explicit thought-experiment or engineering design parameters.
+
+---
+
+## 30 Verified Empirical Q&A Tables (Bilingual Reference)
+
+### Q1. How many AI tokens are all the books ever published? / 人类有史以来出版过的全部书籍一共只有多少个 AI Token？
+- **URL (EN)**: https://2032memo.com/en/answers/how-many-tokens-are-all-books.html
+- **URL (ZH)**: https://2032memo.com/answers/how-many-tokens-are-all-books.html
+- **Direct Answer (EN)**: About 13 trillion tokens. That equals roughly 130 million distinct books ever published multiplied by an average of 100,000 tokens per book (order-of-magnitude estimate, accurate within a factor of two). Adding 150 million scientific papers adds roughly 1.5 trillion tokens.
+- **直接结论（中文）**: 约 13 万亿个 Token。按谷歌图书统计的约 1.3 亿种人类历史已出版独立书目、每本书平均约 10 万 Token 推算（两倍量级误差带内：6.5 万亿至 26 万亿）。若加上约 1.5 亿篇科技论文（约 1.5 万亿 Token），人类全部正式出版书籍与论文合计约 14.5 万亿 Token。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Distinct books ever published | 129.86 million (~130M) | Google Books bibliographic count (2010) |
+| Average tokens per book | ~100,000 tokens | Ledger baseline assumption (50k–200k range) |
+| All published books combined | ~13 trillion tokens | 130 million × 100,000 |
+| All scientific journal papers | ~1.5 trillion tokens | ~150 million papers × 10,000 tokens |
+| Books + scientific papers total | ~14.5 trillion tokens | 13T + 1.5T |
+| Human lifetimes needed to read all books | ~42,000 lifetimes | At 1 book/week for 60 years (~3,130 books/life) |
+
+- **Context & Boundaries**: The 129,864,880 distinct-title count comes from Google Books' 2010 catalog audit. If the true mean length is 50,000 tokens, the corpus is 6.5 trillion tokens; at 200,000 tokens, 26 trillion. For scale, Google's AI services alone processed 3.2 quadrillion tokens per month in May 2026—equivalent to re-processing every book humanity ever printed roughly 246 times a month.
+- **Primary Sources**: Google Books 2010 bibliographic count (129,864,880 distinct titles); The Master Ledger of Human Civilization, Sections 106 & 119H
+
+### Q2. How much electricity do global data centers use in 2025 and 2030? / 全球数据中心与 AI 一年消耗多少电力？占全球发电量多少？
+- **URL (EN)**: https://2032memo.com/en/answers/data-center-electricity-consumption-2025-2030.html
+- **URL (ZH)**: https://2032memo.com/answers/data-center-electricity-consumption-2025-2030.html
+- **Direct Answer (EN)**: Global data centers consumed 485 billion kWh (485 TWh) of electricity in 2025—about 1.5% of the world's 31,772 TWh electricity generation, or 15,400 kWh every second (Grade A, IEA 2026). By 2030, the IEA projects consumption to nearly double to ~950 TWh (~3% of global electricity), with AI-dedicated data center power growing roughly threefold.
+- **直接结论（中文）**: 2025 年全球数据中心耗电 4,850 亿千瓦时（485 太瓦时），占全球总发电量（31.77 万亿度）的约 1.5%，折合每秒消耗 1.54 万度电（A 级证据，IEA 2026）。据国际能源署预测，2030 年全球数据中心用电将接近翻倍至 约 9,500 亿度（占全球约 3%），其中 AI 专用数据中心用电五年增长约 3 倍。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| 2024 data center electricity use | 415 TWh | IEA 2026 (Grade A, ~1.5% of world electricity) |
+| 2025 data center electricity use | 485 TWh (485B kWh) | IEA, Key Questions on Energy and AI 2026 (Grade A) |
+| 2025 continuous draw per second | 15,400 kWh/sec (~55.4 GW) | 485B kWh ÷ 31,556,952 seconds |
+| 2030 projected electricity use | ~950 TWh | IEA 2026 projection (~3% of global electricity) |
+| 2035 projected electricity use | ~1,200 TWh | IEA 2026 long-range outlook |
+| Global total electricity (2025) | 31,772 TWh | Ember, Global Electricity Review 2026 (Grade A) |
+
+- **Context & Boundaries**: Every day, data centers worldwide draw 1.33 billion kWh (40.4 billion kWh per month). While total data-center power doubles between 2025 and 2030, electricity drawn specifically by AI-dedicated clusters expands roughly threefold over the same five-year window.
+- **Primary Sources**: IEA, Key Questions on Energy and AI (2026); Ember, Global Electricity Review (2026); The Master Ledger of Human Civilization, Section 106
+
+### Q3. How many tokens does Google AI process per second and per month? / 谷歌全线 AI 每秒和每月处理多少个 Token？对比人脑一生记忆有多大？
+- **URL (EN)**: https://2032memo.com/en/answers/how-many-tokens-does-google-ai-process.html
+- **URL (ZH)**: https://2032memo.com/answers/how-many-tokens-does-google-ai-process.html
+- **Direct Answer (EN)**: Across all products, Google's AI processed 3.2 quadrillion tokens per month (3.2 × 1015) as announced in May 2026—working out to 1.22 billion tokens every second, 38.4 quadrillion per year, or roughly 13,000 tokens per person on Earth per day (Grade B). That is a roughly 7-fold jump from 480 trillion/month in May 2025.
+- **直接结论（中文）**: 2026 年 5 月谷歌公布其全线 AI 产品每月处理 3.2 千万亿个 Token（3.2 × 1015），年化达 3.84 亿亿个，折合每秒处理 12.2 亿个 Token，相当于为地球上每个人每天处理约 1.3 万个 Token（B 级证据），较一年前（2025 年 5 月每月 480 万亿）增长约 7 倍。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Monthly token throughput (May 2026) | 3.2 quadrillion (3.2×10¹⁵) | Google official announcement, May 2026 |
+| Monthly throughput 1 year prior (May 2025) | 480 trillion | Google announcement (~6.7×–7× annual growth) |
+| Throughput per second | 1.22 billion tokens/sec | 38.4 quadrillion/year ÷ 31,556,952 sec |
+| Throughput per day | 105 trillion tokens/day | ~13,000 tokens per human alive per day |
+| One human's lifetime long-term memory | ~83–250 million tokens | Ledger constants (~10⁹ bits ≈ 125 MB, Landauer 1986) |
+| ChatGPT weekly active users (Aug 2026) | ~1 billion people | OpenAI figure relayed by media, Aug 2026 (Grade B) |
+
+- **Context & Boundaries**: In a single second, Google's AI services alone process 1.22 billion tokens—5 to 15 times the total information an average human writes into long-term memory across an entire 73.3-year lifetime.
+- **Primary Sources**: Google May 2026 keynote disclosure; Landauer (1986), Cognitive Science; The Master Ledger of Human Civilization, Section 106
+
+### Q4. How much internet traffic does humanity generate per second and per year? / 全球互联网每秒产生多少真实宽带流量？为什么常说的「175 ZB」不是实测值？
+- **URL (EN)**: https://2032memo.com/en/answers/global-internet-traffic-per-second-zettabytes.html
+- **URL (ZH)**: https://2032memo.com/answers/global-internet-traffic-per-second-zettabytes.html
+- **Direct Answer (EN)**: Measured global broadband traffic is 8.8 zettabytes (ZB) per year—7.3 trillion GB over fixed broadband plus 1.5 trillion GB over mobile networks—averaging 279 terabytes per second, or roughly 4 GB per internet user per day (~3 GB averaged across all 8.16 billion humans, Grade A, ITU 2025).
+- **直接结论（中文）**: 按国际电信联盟（ITU 2025）A 级实测统计，全球宽带网络全年真实搬运流量为 8.8 泽字节（ZB）——其中固定宽带 7.3 万亿 GB、移动宽带 1.5 万亿 GB，折合每秒传输 约 279 TB，全球 60 亿网民每人每天约 4 GB（全人类 81.62 亿人均摊每天约 3 GB）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Fixed broadband traffic (2025) | 7.3 trillion GB (7.3 ZB) | ITU, Facts and Figures 2025 (Grade A) |
+| Mobile broadband traffic (2025) | 1.5 trillion GB (1.5 ZB) | ITU, Facts and Figures 2025 (Grade A) |
+| Total annual broadband traffic | 8.8 ZB/year (~279 TB/sec) | 7.3 ZB + 1.5 ZB |
+| Daily traffic per internet user (6B users) | ~4 GB/day | Grade B derived |
+| Daily traffic per human alive (8.16B) | ~3 GB/day (~80 TB/lifetime) | Mostly video streams, not written text |
+| IDC Global DataSphere forecast (2025) | ~175 ZB/year (model estimate) | Counts every temporary copy/capture; 20× actual traffic |
+
+- **Context & Boundaries**: Why does measured network traffic (8.8 ZB) sit at one-twentieth of the widely quoted '175–180 ZB' figure? IDC's Global DataSphere is a 2018 market-model forecast that counts every local copy, buffer, and sensor frame, whereas ITU broadband traffic counts bytes actually transported across telecom networks.
+- **Primary Sources**: ITU, Facts and Figures 2025; The Master Ledger of Human Civilization, Section 105
+
+### Q5. How many bits per second do human eyes take in versus conscious thought and memory? / 人眼每秒接收多少比特信息？大脑意识输出和一生长期记忆能留下多少？
+- **URL (EN)**: https://2032memo.com/en/answers/human-eye-bandwidth-vs-conscious-thought-memory.html
+- **URL (ZH)**: https://2032memo.com/answers/human-eye-bandwidth-vs-conscious-thought-memory.html
+- **Direct Answer (EN)**: The human retinal ganglion layer transmits roughly 107 bits (10 megabits) per second to the brain, yet conscious thought and motor output run at only ~10 bits per second (Zheng &amp; Meister 2025), and long-term memory retains just ~2 bits per second—about 109 bits (~125 MB) across an entire lifetime (one ten-millionth of visual input).
+- **直接结论（中文）**: 人眼视网膜神经节细胞层每秒送出约 107 比特（1,000 万比特/秒），但人类意识与外显行为的处理速率仅约 10 比特/秒（Zheng &amp; Meister 2025），真正写入长期记忆的仅约 2 比特/秒——一个人一生的长期记忆总量约 109 比特（约 125 MB），仅为进入视网膜信息量的千万分之一。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Retinal ganglion output to brain | ~10⁷ bits/sec (10 Mbps) | Koch et al. 2006, Current Biology 16:1428 |
+| Cumulative visual input over waking life | ~1.5 × 10¹⁶ bits | Derived across ~73.3-year lifespan |
+| Conscious thought & behavioral output | ~10 bits/sec | Zheng & Meister 2025, Neuron 113:192 |
+| Rate written into long-term memory | ~2 bits/sec | Landauer 1986 functional retention measurement |
+| Lifetime long-term memory capacity | ~10⁹ bits (~125 MB) | Equivalent to ~83–250 million AI tokens |
+| Retention ratio (memory ÷ retinal input) | ~1 in 10,000,000 | 99.99999% of sensory bits are discarded |
+
+- **Context & Boundaries**: A human consumes ~80 TB of internet traffic over a lifetime at current rates (mostly video), takes ~1.9 petabytes of raw visual bits through the retina, acts at 10 bits/s, and keeps ~125 MB in permanent functional memory.
+- **Primary Sources**: Koch et al. (2006), Current Biology 16:1428; Zheng & Meister (2025), Neuron 113:192; Landauer (1986); The Master Ledger of Human Civilization, Sections 105 & 119I
+
+### Q6. How much power and cooling water does a 220,000-GPU AI data center use? / 一座 22 万张芯片的 AI 算力机房（孟菲斯 Colossus 1）要吃掉多少电力和冷却水？
+- **URL (EN)**: https://2032memo.com/en/answers/memphis-colossus-220000-gpu-power-cooling.html
+- **URL (ZH)**: https://2032memo.com/answers/memphis-colossus-220000-gpu-power-cooling.html
+- **Direct Answer (EN)**: At the Memphis Colossus 1 supercluster, 220,000 NVIDIA GPUs draw more than 300 megawatts (MW) of continuous electric power while its cooling towers evaporate roughly 80 tons of water per hour. Linked with Plant 2, the combined Memphis campus reaches roughly 550,000 chips.
+- **直接结论（中文）**: 在孟菲斯南郊的 Colossus 1 机房，22 万张英伟达芯片满载吃掉 300 多兆瓦（MW）电力配额，冷却塔每小时把 80 吨水化成白雾送进密西西比河谷；连同二号厂并网后，全园区规模达 约 55 万张卡。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Shell site footprint | 700,000+ sq ft | Former Electrolux appliance plant, Memphis, TN |
+| Time to first 200 MW energization | 122 days | Mid-2024 rapid industrial conversion |
+| Colossus 1 scale (within 11 months) | 220,000 NVIDIA GPUs | Over 300 MW power allocation |
+| Cooling tower water evaporation | ~80 tons of water/hour | White vapor plumes dissipated into Mississippi Valley |
+| Combined Memphis campus (Plant 1 + Plant 2) | ~550,000 GPUs | ~230k in Plant 1 + 300k–350k in Plant 2 (May 2026 basis) |
+
+- **Context & Boundaries**: Excerpted from the Prologue and Chapter 2 of Volume One of The Grok Memo, auditing how AI competition shifted from pure software code to high-voltage transformers, liquid-cooling manifolds, and municipal power allocations.
+- **Primary Sources**: The Grok Memo, Volume One: Prologue & Chapter 2; Epoch AI supercluster tracking (May 2026 campus basis)
+
+### Q7. Why can a 550,000-GPU AI cluster stall at 30% effective training utilization? / 为什么 55 万张 GPU 的超级集群真实有效训练算力可能只有 30%？
+- **URL (EN)**: https://2032memo.com/en/answers/why-550000-gpu-clusters-run-at-30-percent-utilization.html
+- **URL (ZH)**: https://2032memo.com/answers/why-550000-gpu-clusters-run-at-30-percent-utilization.html
+- **Direct Answer (EN)**: Because of collective communication stalls, optical network jitter, and Mixture-of-Experts (MoE) routing bottlenecks, a 550,000-GPU cluster running at 30% sustained utilization delivers only 165,000 full-load GPU equivalents—losing 70% of nameplate silicon to waiting on data synchronization.
+- **直接结论（中文）**: 在超大规模分布式训练中，受制于 跨机柜 All-Reduce 集合通信同步、光模块抖动、MoE 专家路由失衡与光速物理延迟墙，一座 55 万张卡集群若持续训练利用率停在 30%，真实有效算力仅折合 16.5 万张满载卡——七成昂贵算力在空转干等。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Nameplate cluster size | 550,000 GPUs | Chapter 3 technical review case |
+| Sustained training utilization | ~30% | 70% of compute cycles lost waiting on communication/sync |
+| Effective full-load compute | 165,000 GPU equivalents | 550,000 × 30% |
+| Control benchmark comparison | ~300,000 full-load equivalents | 500k H100 + 100k B200 at ~50% sustained efficiency |
+| Primary physical bottlenecks | All-Reduce, MoE routing & c | Optical transceiver latency, tail stragglers & speed-of-light wall |
+
+- **Context & Boundaries**: In distributed training across tens of thousands of racks, a single degraded optical link or imbalanced MoE expert token dispatch holds back the entire synchronous step—explained from first principles in Chapter 3 ('Communication Is Life: Why 550,000 GPUs Lose to 10,000').
+- **Primary Sources**: The Grok Memo, Volume One: Chapter 3 (Communication Is Life)
+
+### Q8. What is the May 2026 SpaceXAI 220,000-GPU pivot analyzed in The Grok Memo? / 《2032》序章中「七十二小时签下五件事、转租 22 万张芯片」算的是哪笔战略账？
+- **URL (EN)**: https://2032memo.com/en/answers/spacexai-may-6-2026-pivot-220000-gpus-anthropic.html
+- **URL (ZH)**: https://2032memo.com/answers/spacexai-may-6-2026-pivot-220000-gpus-anthropic.html
+- **Direct Answer (EN)**: In the Prologue of The Grok Memo, five decisions signed within 72 hours in May 2026 frame the book's central strategic audit: folding xAI into SpaceXAI, leasing Colossus 1's 220,000 GPUs and 300+ MW to Anthropic after a $6.36 billion annual net loss and $12.7 billion capex outlay, and concentrating Colossus 2 on physical intelligence (Optimus, FSD, orbital &amp; Mars AI).
+- **直接结论（中文）**: 《2032》序章围绕 2026 年 5 月七十二小时内签下的五件事展开第一性原理复盘：面对 2025 全年净亏 63.6 亿美元、资本开支 127 亿美元以及通用企业级 LLM 九目标互扯的泥潭，主动让出通用语言模型牌桌，将 Colossus 1 的 22 万张芯片与 300 兆瓦电力整包出租换取现金流，把 Colossus 2 全部押回由重力、扭矩与瓦特说了算的 Optimus 具身物理智能主场。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| 2025 full-year net loss (book audit) | $6.36 billion ($1.46B in Q3) | Prologue financial ledger |
+| Capital expenditure & co-founder churn | $12.7B capex; 11 of 12 co-founders gone | Prologue operational audit |
+| Coding benchmark gap cited | SWE-bench 70.8% | 10 percentage points behind Claude in enterprise coding |
+| Heavy asset leased out | 220,000 GPUs + 300+ MW (Colossus 1) | Converted bleeding capex into cash compute rent |
+| Retained core turf | Colossus 2 + Optimus + FSD + Mars AI | Physical intelligence governed by gravity, torque & watts |
+
+- **Context & Boundaries**: Note: The Grok Memo is an independent, unauthorized thought experiment mixing documented facts with reconstructed and projected scenes. Its core thesis is why first-principles engineering dominates physical domains with sharp pass/fail laws, yet struggles in the nine-way tug-of-war of enterprise text LLMs.
+- **Primary Sources**: The Grok Memo, Volume One: Prologue (Free Online Excerpt)
+
+### Q9. How much power does humanity use? / 全人类持续消耗多少太瓦功率？折合地球上每个人多少瓦？
+- **URL (EN)**: https://2032memo.com/en/answers/how-much-power-does-humanity-use.html
+- **URL (ZH)**: https://2032memo.com/answers/how-much-power-does-humanity-use.html
+- **Direct Answer (EN)**: About 19.0 terawatts (TW) continuously in 2025, from an annual primary energy supply exceeding 600 exajoules (EJ) (Grade A, Energy Institute 2026). Divided across 8.162 billion people, civilization burns 2,330 watts per person day and night—roughly 23 to 29 times the ~80–100 W resting heat output of a human body.
+- **直接结论（中文）**: 2025 年全人类持续平均功率约为 19.0 太瓦（TW）（全年一次能源供应逾 600 艾焦 / 16.7 万太瓦时，A 级证据，能源研究院 2026）。摊到 81.62 亿人头上，文明为每个人昼夜不停维持着 2,330 瓦的功率（每天 55.9 度能量）——相当于成年人静息代谢功率（80–100 瓦）的 23 至 29 倍。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Annual primary energy supply (2025) | >600 EJ (~167,000 TWh) | Energy Institute Statistical Review 2026 (Grade A) |
+| Continuous global power draw | ~19.0 TW (1.9 × 10¹³ W) | 600 × 10¹⁸ J ÷ 31,556,952 seconds |
+| Continuous power per person (8.162B) | ~2,330 watts/person | Equals 55.9 kWh/day or 73.5 GJ/year per capita |
+| Human resting metabolic rate | ~80–100 watts | Physiological baseline (~2,000 kcal/day ≈ 97 W) |
+| Exo-somatic multiplier | ~23–29 biological ”energy servants” | 2,330 W ÷ (80 to 100 W) |
+
+- **Context & Boundaries**: Of that 19.0 TW total primary thermal and mechanical power, global electricity generation accounts for 31,772 TWh/year—an average electrical power of 3.62 TW (~444 W continuous electrical power, or 10.7 kWh/day, per person).
+- **Primary Sources**: Energy Institute, Statistical Review of World Energy 2026; The Master Ledger of Human Civilization, Sections 54–55
+
+### Q10. What percentage of global primary energy still comes from fossil fuels? / 化石能源仍占全球一次能源的百分之几？为什么说能源转型目前还是「加法」？
+- **URL (EN)**: https://2032memo.com/en/answers/fossil-fuel-share-of-global-primary-energy.html
+- **URL (ZH)**: https://2032memo.com/answers/fossil-fuel-share-of-global-primary-energy.html
+- **Direct Answer (EN)**: Fossil fuels still supply 86% of humanity's primary energy (Grade A, Energy Institute 2026): every single second, civilization burns 1.77 million kWh of oil, mines 1.59 million kWh of coal, and burns 1.33 million kWh of natural gas, emitting 35.8 billion tons of energy CO2 per year.
+- **直接结论（中文）**: 截至 2025 年，化石能源仍占人类一次能源总量的 86%（A 级证据，EI 2026）：每一秒钟，全球烧掉 177 万千瓦时石油、产出 159 万千瓦时煤炭、烧掉 133 万千瓦时天然气，全年排放能源二氧化碳 358 亿吨。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Fossil share of primary energy | 86% | EI Statistical Review 2026 (Grade A) |
+| Oil consumption (2025) | 55,826 TWh (1.77M kWh/sec) | +2.5 EJ growth in 2025 |
+| Coal production energy (2025) | 50,210 TWh (1.59M kWh/sec) | +1.1 EJ growth in 2025 |
+| Natural gas consumption (2025) | 41,860 TWh (1.33M kWh/sec) | +2.4 EJ growth in 2025 |
+| Annual energy CO₂ emissions | 35.8 billion tons/year | Grade A |
+
+- **Context & Boundaries**: In 2025, renewables expanded rapidly, yet oil (+2.5 EJ), gas (+2.4 EJ), coal (+1.1 EJ), nuclear (+0.4 EJ), and hydro (+0.1 EJ) all rose simultaneously. Empirically, the energy transition so far has been energy addition, not fossil replacement.
+- **Primary Sources**: Energy Institute, Statistical Review of World Energy 2026; The Master Ledger of Human Civilization, Section 54
+
+### Q11. How much electricity does the world generate per year, and when did renewables pass coal? / 全球一年发多少万亿度电？可再生能源发电量什么时候超过煤电？
+- **URL (EN)**: https://2032memo.com/en/answers/global-electricity-generation-per-person-renewables-vs-coal.html
+- **URL (ZH)**: https://2032memo.com/answers/global-electricity-generation-per-person-renewables-vs-coal.html
+- **Direct Answer (EN)**: Global electricity generation reached 31,772 terawatt-hours (31.77 trillion kWh) in 2025—an average electrical power of 3.62 TW (1.01 million kWh per second), or 3,893 kWh per person per year (10.7 kWh/day). In 2025, two historic lines crossed: renewable electricity exceeded coal-fired power for the first time, and solar surpassed wind (Ember 2026, Grade A).
+- **直接结论（中文）**: 2025 年全球发电总量为 31,772 太瓦时（31.77 万亿度），平均发电功率约 3.62 太瓦（每秒发电 101 万度），折合全球人均每年 3,893 度、每天 10.7 度（A 级证据，Ember 2026）。2025 年电网发生两次历史性交叉：可再生能源发电量首次超过煤电，且太阳能发电首次超过风电。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Annual world electricity generation | 31,772 TWh (31.77T kWh) | Ember Global Electricity Review 2026 (Grade A) |
+| Generation per second | 1.01 million kWh/sec | 3.62 TW continuous electrical output |
+| Electricity per person per year | ~3,893 kWh/year (~10.7 kWh/day) | 31.772T kWh ÷ 8.162B people |
+| Data center share of global electricity | 485 TWh (~1.5%) | Projected ~950 TWh (~3%) by 2030 (IEA) |
+| 2025 structural milestones | Renewables > Coal; Solar > Wind | First annual crossover in grid history |
+
+- **Context & Boundaries**: Electricity is cleaner and faster-transitioning than total primary energy (where direct fuel combustion for transport, heating, and heavy industry keeps fossil fuels at 86%).
+- **Primary Sources**: Ember, Global Electricity Review 2026; The Master Ledger of Human Civilization, Section 55
+
+### Q12. How much has global primary energy consumption grown over the past 60 years? / 过去六十年（1965–2025）人类一次能源消耗增长了多少倍？
+- **URL (EN)**: https://2032memo.com/en/answers/global-energy-consumption-growth-1965-to-2025.html
+- **URL (ZH)**: https://2032memo.com/answers/global-energy-consumption-growth-1965-to-2025.html
+- **Direct Answer (EN)**: Over the sixty years from 1965 to 2025, humanity's annual primary energy consumption quadrupled (4.0×), climbing from 41,600 TWh in 1965 to 167,000 TWh (&gt;600 EJ) in 2025 (Grade A, Energy Institute 2026).
+- **直接结论（中文）**: 从 1965 年到 2025 年的六十年间，全人类每年消耗的一次能源整整增长了 4 倍——由 1965 年的 4.16 万太瓦时攀升至 2025 年的 16.7 万太瓦时（逾 600 艾焦）（A 级证据，EI 2026）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| 1965 primary energy | 41,600 TWh | 1.32 million kWh burned per second |
+| 1970 primary energy | 54,900 TWh | 1.74 million kWh/sec |
+| 1980 primary energy | 74,900 TWh | 2.37 million kWh/sec |
+| 1990 primary energy | 92,000 TWh | 2.92 million kWh/sec |
+| 2000 primary energy | 106,000 TWh | 3.36 million kWh/sec |
+| 2010 primary energy | 136,000 TWh | 4.32 million kWh/sec |
+| 2020 primary energy | 148,000 TWh | 4.69 million kWh/sec |
+| 2025 primary energy | 167,000 TWh (>600 EJ) | 5.28 million kWh/sec (~19.0 TW continuous) |
+
+- **Context & Boundaries**: Every decade added between 12,000 and 30,000 TWh of annual energy throughput—an unbroken physical curve underpinning global lifespan, food yield, and industrial compute.
+- **Primary Sources**: Energy Institute, Statistical Review of World Energy 2026 (via OWID); The Master Ledger of Human Civilization, Section 54
+
+### Q13. How many seconds are in a human lifetime? / 一个人一生有多少秒？这 23.1 亿秒是怎么花掉的？
+- **URL (EN)**: https://2032memo.com/en/answers/how-many-seconds-in-a-human-life.html
+- **URL (ZH)**: https://2032memo.com/answers/how-many-seconds-in-a-human-life.html
+- **Direct Answer (EN)**: About 2.313 billion seconds (roughly 26,772 days), using the 2024 world average life expectancy at birth of 73.3 years (Grade A, UN WPP 2024) and 31,556,952 seconds per Gregorian year.
+- **直接结论（中文）**: 约 23.13 亿秒（约 26,772 天），按联合国《世界人口展望 2024》全球出生预期寿命 73.3 岁乘以公历回归年 31,556,952 秒计算（A 级证据）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| World life expectancy at birth (2024) | 73.3 years | UN World Population Prospects 2024 (Grade A) |
+| Seconds in one mean Gregorian year | 31,556,952 seconds | 365.2425 days × 86,400 seconds |
+| Total seconds in an average lifetime | 2,313,124,582 (~2.31B sec) | 73.3 × 31,556,952 (~26,772 days) |
+| Sleep (~1/3 of life) | ~771 million seconds | 8-hour daily basis (~24.4 years) |
+| Paid GDP work (~10.8% population-wide) | ~250 million seconds | Averaged over entire lifespan including childhood/retirement |
+| Unpaid care & housework (~8.4%) | ~194 million seconds | ILO global care-work share |
+| Travel & commuting (~5.4%) | ~125 million seconds | ~78 minutes per person per day |
+
+- **Context & Boundaries**: Over 40% of those 2.31 billion seconds goes to eating, schooling, scrolling screens, talking, playing, and resting—the largest single block of human existence.
+- **Primary Sources**: UN World Population Prospects 2024 (WPP 2024); ILO Care Work Report; The Master Ledger of Human Civilization, Sections 8–10
+
+### Q14. How do 8.16 billion humans spend 195.9 billion person-hours every single day? / 全人类 81.6 亿人每天共享的 1,959 亿「人时」都花在了哪里？
+- **URL (EN)**: https://2032memo.com/en/answers/where-195-9-billion-daily-human-hours-go.html
+- **URL (ZH)**: https://2032memo.com/answers/where-195-9-billion-daily-human-hours-go.html
+- **Direct Answer (EN)**: Multiplying 8.162 billion people by 24 hours gives humanity a daily pool of 195.9 billion person-hours (71.5 trillion hours/year): 33.3% goes to sleep, 10.8% to paid GDP work, 8.4% to unpaid care, 6.9% to social media, 5.4% to travel, and just 0.036% (71.4 million hours) to scientific research.
+- **直接结论（中文）**: 81.62 亿人乘以一天 24 小时，全人类每天共享 1,958.9 亿人时（全年 71.5 万亿人时）：其中睡眠占 33.3%、有偿 GDP 工作占 10.8%、无偿照护与家务占 8.4%、刷社交媒体占 6.9%、出行占 5.4%，而投在科学研究上的时间仅占 0.036%（7,140 万人时）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Total daily human time pool | 195.89 billion person-hours | 8.162B people × 24h (71.5T hours/year, Grade B) |
+| Sleep | 65.30 billion hours (33.3%) | 8-hour baseline (Grade C) |
+| Online / internet use (upper bound) | 39.80 billion hours (20.3%) | 6B users × 6h 38m; overlaps work/study (Grade C) |
+| Paid work counted in GDP | 21.23 billion hours (10.8%) | 6.067B aged 15+ × 24.5h/wk ÷ 7 (Gethin & Saez 2025, B) |
+| Unpaid care & housework | 16.40 billion hours (8.4%) | ILO Care Work report (Grade A) |
+| Social media scrolling | 13.61 billion hours (6.9%) | 5.79B identities × 2h 21m/day (Grade C) |
+| Daily travel & commuting | 10.61 billion hours (5.4%) | 8.162B × 78 minutes/day (Grade B) |
+| Scientific R&D research | 0.0714 billion hours (0.036%) | 11.9M FTE researchers × 42h/wk ÷ 7 (Grade B) |
+
+- **Context & Boundaries**: Gethin and Saez (2025) reconstructed global working hours across 160 countries (97% of world population): among everyone aged 15+, 59% are employed, working an average of 42 hours/week when employed (24.5 hours/week across all 15+ adults).
+- **Primary Sources**: UN WPP 2024; Gethin & Saez (2025); ILO (2018); UNESCO UIS; The Master Ledger of Human Civilization, Section 10
+
+### Q15. How much time does humanity spend on social media compared with scientific research? / 全人类每天刷社交媒体的时间，是全世界科学家做研究时间的多少倍？
+- **URL (EN)**: https://2032memo.com/en/answers/social-media-time-vs-scientific-research-time.html
+- **URL (ZH)**: https://2032memo.com/answers/social-media-time-vs-scientific-research-time.html
+- **Direct Answer (EN)**: About 190 times more on social media. Humanity spends roughly 13.61 billion person-hours every day scrolling social feeds, compared with 71.4 million person-hours per day spent on scientific research by all 11.9 million full-time-equivalent researchers worldwide. Out of every 10,000 hours of human life, fewer than 3.6 hours go to turning the unknown into the known.
+- **直接结论（中文）**: 约 190 倍。全人类每天花在刷社交媒体上的时间约为 136.1 亿人时，而全世界 1,190 万全时当量科研人员每天用于科学研究的时间合计仅 7,140 万人时（0.714 亿人时）——人类刷一天手机的时间，够全世界所有科学家干 190 天；文明每一万小时里，用在「把未知变成已知」上的时间不到 3.6 小时。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Daily social media time worldwide | 13.61 billion person-hours/day | 5.79B social identities × 2h 21m/day (Grade C) |
+| Daily scientific research time worldwide | 71.4 million person-hours/day | 11.9M FTE researchers × 42h/week ÷ 7 (Grade B) |
+| Ratio (Social media ÷ Research) | ~190 : 1 | One day of scrolling = ~190 days of all global R&D labor |
+| Ratio (All internet time ÷ Research) | ~557 : 1 | 39.8B upper-bound online hours ÷ 71.4M hours |
+| Research share of total human time | 3.6 in 10,000 (0.036%) | 71.4M ÷ 195.89B daily person-hours |
+
+- **Context & Boundaries**: As Volume Three notes, 11.9 million full-time researchers is already the largest scientific workforce in human history—yet 99.964% of civilization's time pool never touches scientific discovery.
+- **Primary Sources**: UNESCO UIS Researcher Statistics; DataReportal Social Media Figures; The Master Ledger of Human Civilization, Sections 10 & 91
+
+### Q16. How has global life expectancy changed from 1800 to 2024? / 人类出生预期寿命是如何从 1800 年的 28.5 岁涨到 2024 年的 73.3 岁的？
+- **URL (EN)**: https://2032memo.com/en/answers/global-life-expectancy-1800-to-2024.html
+- **URL (ZH)**: https://2032memo.com/answers/global-life-expectancy-1800-to-2024.html
+- **Direct Answer (EN)**: World life expectancy at birth more than doubled from ~28.5 years in 1800 and 32.0 years in 1900 to 73.3 years in 2024 (Grade A, UN WPP 2024)—dipping temporarily by 1.7 years during the COVID-19 pandemic (72.61 in 2019 to 70.87 in 2021) before recovering, and projected to reach 77.4 years by 2054.
+- **直接结论（中文）**: 全球出生时平均预期寿命从 1800 年的 约 28.5 岁、1900 年的 32.0 岁，增长了一倍多至 2024 年的 73.3 岁（A 级证据，联合国 WPP 2024；2023 年女性 75.89 岁、男性 70.55 岁，相差 5.34 岁；WHO 健康预期寿命 HALE 为 61.9 岁）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| 1800 life expectancy at birth | ~28.5 years | Riley 2005 / Zijdeman et al. via OWID (Grade B) |
+| 1900 life expectancy at birth | ~32.0 years | +0.035 years/year over 1800–1900 (Grade B) |
+| 1950 life expectancy at birth | 46.39 years | UN WPP 2024 (+0.29 yrs/yr over 1900–1950, Grade A) |
+| 2000 life expectancy at birth | 66.43 years | UN WPP 2024 (+0.40 yrs/yr over 1950–2000, Grade A) |
+| 2019 → 2021 COVID-19 trough | 72.61 → 70.87 years | −1.74 years pandemic drop (UN WPP 2024, Grade A) |
+| 2024 life expectancy (Women / Men 2023) | 73.3 yrs (75.89 F / 70.55 M) | 5.34-year female longevity advantage (UN WPP 2024) |
+| Healthy life expectancy (WHO HALE, 2021) | 61.9 years | WHO World Health Statistics 2024 (~9.5 yrs lived in ill health) |
+| 2054 UN projection | 77.4 years | UN WPP 2024 summary of results |
+
+- **Context & Boundaries**: Between 1900 and 2023, humanity gained +41.17 years of expected life at birth. Multiplied across the 8.162 billion people alive today, those extra four decades account for roughly 336 billion person-years of living human time.
+- **Primary Sources**: UN World Population Prospects 2024; WHO World Health Statistics 2024; Riley (2005) via OWID; The Master Ledger of Human Civilization, Section 8
+
+### Q17. Why does your expected age at death increase the older you get? / 为什么人活得越久，预计能活到的总岁数反而越大？（各年龄段剩余寿命表）
+- **URL (EN)**: https://2032memo.com/en/answers/remaining-life-expectancy-by-age-table.html
+- **URL (ZH)**: https://2032memo.com/answers/remaining-life-expectancy-by-age-table.html
+- **Direct Answer (EN)**: Because life expectancy at birth (73.17 years in the 2023 UN period life table) averages in infant, childhood, and early-adult deaths. Once you survive past those early risk windows, your expected age at death rises steadily: reaching age 25 projects to 77.2, age 45 to 78.9, age 65 to 82.6, and age 80 to 88.3 (Grade A, UN WPP 2024).
+- **直接结论（中文）**: 这不是统计矛盾：出生时的 73.17 岁里已经摊进了婴幼儿期与青年期不幸离世的人群。每熬过一段年龄风险窗口，幸存人群预计能活到的岁数就会上移——全球平均活到 25 岁预计可达 77.2 岁，活到 45 岁预计达 78.9 岁，活到 65 岁预计达 82.6 岁，活到 80 岁仍剩 8.31 年（至 88.3 岁）（A 级证据，UN WPP 2024）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Age 0 (at birth) | 73.17 years remaining | Expected age 73.2 (baseline) |
+| Age 10 | 66.25 years remaining | Expected age 76.2 (+3.1 years vs. birth) |
+| Age 15 | 61.46 years remaining | Expected age 76.5 (+3.3 years) |
+| Age 25 | 52.15 years remaining | Expected age 77.2 (+4.0 years) |
+| Age 45 | 33.87 years remaining | Expected age 78.9 (+5.7 years) |
+| Age 65 | 17.57 years remaining | Expected age 82.6 (+9.4 years) |
+| Age 80 | 8.31 years remaining | Expected age 88.3 (+15.1 years) |
+
+- **Context & Boundaries**: You can test your own exact age on this UN life-table curve using our interactive Civilization Ledger Coordinate Calculator.
+- **Primary Sources**: UN World Population Prospects 2024 (2023 period life table via OWID); The Master Ledger of Human Civilization, Section 8
+
+### Q18. How big is unpaid care and housework compared with paid GDP labor worldwide? / 全球没有工资的家务与照护劳动有多庞大？相当于有偿 GDP 工作的多少？
+- **URL (EN)**: https://2032memo.com/en/answers/unpaid-care-work-vs-paid-gdp-labor-hours.html
+- **URL (ZH)**: https://2032memo.com/answers/unpaid-care-work-vs-paid-gdp-labor-hours.html
+- **Direct Answer (EN)**: Unpaid care and domestic labor totals 16.4 billion person-hours a day (5.99 trillion hours/year, Grade A, ILO), equal to 77% (more than three-quarters) of all paid work counted in GDP (21.23 billion hours/day, 7.89 trillion/year). Together, ~43% of all human labor on Earth carries no wage.
+- **直接结论（中文）**: 全球每天没有工资的照护与家务劳动高达 164.0 亿人时（全年 5.99 万亿小时，A 级证据，ILO），相当于全球计入 GDP 的有偿工作时间（每日 212.3 亿人时、全年 7.89 万亿小时）的 77%（逾四分之三）——全人类付出的全部劳动里，约 43% 不领一分钱工资。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Paid labor counted in GDP | 21.23B hrs/day (7.89T hrs/yr) | 3.599B employed; 15+ avg 24.5h/wk (Gethin & Saez 2025) |
+| Unpaid care & domestic work | 16.40B hrs/day (5.99T hrs/yr) | ILO Care Work report (Grade A) |
+| Ratio (Unpaid ÷ Paid) | 0.77 (~43% of combined work) | 13.88T total annual work hours combined |
+| Men aged 15+ paid employment & hours | 71% employed; 31.7h/wk (45h if employed) | Gethin & Saez 2025 (160 countries) |
+| Women aged 15+ paid employment & hours | 48% employed; 17.4h/wk (37h if employed) | Gap offset by disproportionate unpaid care load |
+
+- **Context & Boundaries**: Standard GDP counts the 7.89 trillion paid hours and records zero for the 5.99 trillion unpaid hours that keep households, children, and the elderly alive—one of the primary blind spots audited in Volume Three.
+- **Primary Sources**: ILO, Care Work and Care Jobs; Gethin & Saez (2025); The Master Ledger of Human Civilization, Sections 10, 12 & 120
+
+### Q19. How many total person-years of life remain for the 8.16 billion humans alive today? / 今天在世的 81.6 亿人加起来一共还剩多少亿「人年」的生命余额？
+- **URL (EN)**: https://2032memo.com/en/answers/remaining-person-years-of-humanity-alive-today.html
+- **URL (ZH)**: https://2032memo.com/answers/remaining-person-years-of-humanity-alive-today.html
+- **Direct Answer (EN)**: The 8.162 billion people currently alive hold a combined remaining balance of roughly 358.5 billion person-years—about 1.13 × 1019 person-seconds, or an average of ~44 years left per living person, with more than half held by people under age 25 (Grade C, Master Ledger Section 120).
+- **直接结论（中文）**: 把今天地球上在场的 81.62 亿人各自的剩余寿命加起来，这一批人类一共还握有约 3,585 亿人年的时间余额——等于 1.13 × 1019 人秒，平均每人还剩 约 44 年，其中一半以上握在 25 岁以下的年轻人手里（《人类文明总账》第 120 节收束表）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Expected full lifetime of living cohort | ~597 billion person-years | 8.162B × 73.17 years |
+| Remaining time balance of living cohort | ~358.5 billion person-years | 1.13 × 10¹⁹ person-seconds (~44 yrs left per person) |
+| Portion unlocked over past 123 years | ~336 billion person-years | From lifespan rising +41.17 yrs (32.0 in 1900 → 73.17) |
+| All classroom schooling in 5,000 years of history | 120–150 billion person-years | Less than half of the living cohort's remaining balance |
+| One year of global R&D researcher labor | 11.9 million person-years | 0.036% of humanity's annual person-years (Grade B) |
+
+- **Context & Boundaries**: As Section 120 concludes, the largest quantity counted in the entire Master Ledger is neither 106 billion tons of matter nor $118.2 trillion of GDP—it is this 358.5-billion-person-year balance, losing 8.162 billion person-days each day while medicine adds ~0.36 years of life expectancy per year.
+- **Primary Sources**: UN WPP 2024 age-structure & life tables; The Master Ledger of Human Civilization, Sections 8 & 120
+
+### Q20. What happens on Earth in one single second? / 地球上一秒钟之内会发生什么？（人类文明一秒总账）
+- **URL (EN)**: https://2032memo.com/en/answers/what-happens-on-earth-in-one-second.html
+- **URL (ZH)**: https://2032memo.com/answers/what-happens-on-earth-in-one-second.html
+- **Direct Answer (EN)**: Every single second on Earth, 8.162 billion person-seconds elapse: 4.2 babies are born, 1.98 people die, humanity extracts 3,360 tons of matter, harvests 99.3 tons of grain, generates 1.01 million kWh of electricity, produces $3.74 million of GDP, spends $91,500 on militaries and $97,300 on R&amp;D, and Google's AI alone processes 1.22 billion tokens.
+- **直接结论（中文）**: 每过 1 秒钟，文明消耗 81.62 亿人秒：全球诞生 4.2 名新生儿、离世 1.98 人，开采物质 3,360 吨，收获谷物 99.3 吨，发电 101 万度，创造 374 万美元 GDP，花掉 9.15 万美元军费与 9.73 万美元研发经费，跨网搬运 279 TB 宽带流量，仅谷歌 AI 就处理 12.2 亿个 Token。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Births & deaths per second | 4.20 births / 1.98 deaths | UN WPP 2024 (132.4M births & 62.39M deaths/yr; 0.038 road deaths/s) |
+| Material extraction per second | 3,360 tons/sec | 106 billion tons/year (~35.6 kg/person/day, Grade A) |
+| Food harvested per second | 99.3 t grain, 37.5 t veg, 11.8 t meat | FAOSTAT 2024 (plus 2,489 chickens slaughtered/sec) |
+| Energy & electricity per second | 19.0 billion J/s (19 TW); 1.01M kWh elec | Oil 1.77M kWh, Coal 1.59M kWh, Gas 1.33M kWh per sec |
+| GDP, health, R&D & military per second | $3.74M GDP; $377k health; $97.3k R&D; $91.5k mil | IMF $118.2T GDP; SIPRI $2.89T military |
+| Broadband & AI per second | 279 TB traffic; 15,400 kWh DC; 1.22B Google tokens | ITU 2025, IEA 2026 & Google May 2026 |
+
+- **Context & Boundaries**: Putting disparate domains onto a 1-second denominator lets you compare rates across biology, geology, economics, and silicon on a single line.
+- **Primary Sources**: UN WPP 2024, FAOSTAT, EI 2026, Ember 2026, IMF, SIPRI, ITU, IEA; The Master Ledger of Human Civilization, Sections 0, 1 & 120
+
+### Q21. What percentage of all humans who have ever lived are alive today? / 今天活着的人，占人类有史以来出生总人口的百分之几？
+- **URL (EN)**: https://2032memo.com/en/answers/what-percentage-of-all-humans-ever-born-are-alive-today.html
+- **URL (ZH)**: https://2032memo.com/answers/what-percentage-of-all-humans-ever-born-are-alive-today.html
+- **Direct Answer (EN)**: About 7%. Out of roughly 117 billion humans estimated to have ever come to Earth across history, 8.162 billion are alive right now (mid-2024 UN WPP baseline), with global births currently running at 2.12 times global deaths.
+- **直接结论（中文）**: 约 7%。有史以来累计诞生在地球上的人类总数估计约为 1,170 亿人，而当前同时在世的 81.62 亿人（2024 年中联合国口径）相当于每 14 个来过地球的人里，就有 1 个此刻正活着；当前全球出生人数与死亡人数之比为 2.12 : 1。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Humans alive today (mid-2024) | 8.162 billion | UN World Population Prospects 2024 (Grade A) |
+| Cumulative humans ever born | ~117 billion | Historical demographic estimate (PRB / Ledger Grade B) |
+| Share alive today | ~7.0% | 8.162B ÷ 117B |
+| Annual births vs. annual deaths | 132.4M births / 62.39M deaths | 4.20 births/sec vs. 1.98 deaths/sec (ratio 2.12 : 1) |
+| Premature chronic-disease deaths (<70) | 18 million/year | 42% of all chronic-disease deaths; ~1B life-years lost/yr |
+
+- **Context & Boundaries**: Roughly one out of every fourteen human beings who have ever walked the planet is alive at this moment.
+- **Primary Sources**: UN WPP 2024; Population Reference Bureau historical series; WHO Global Health Estimates; The Master Ledger of Human Civilization, Section 120
+
+### Q22. How much food does the world produce per person per day? / 全世界每天人均生产多少克粮食、蔬菜、肉奶和多少千卡热量？
+- **URL (EN)**: https://2032memo.com/en/answers/global-food-production-per-person-per-day.html
+- **URL (ZH)**: https://2032memo.com/answers/global-food-production-per-person-per-day.html
+- **Direct Answer (EN)**: Global agriculture already produces an average dietary energy supply of 2,978 kcal per person per day (24.3 trillion kcal/day worldwide, FAOSTAT)—backed by 1,051 g of raw grain (of which ~410 g is eaten directly and the rest goes to feed, fuel, and seed), 397 g of vegetables, 330 g of milk, 320 g of fruit, and 125 g of meat per human per day (Grade A, FAOSTAT 2024).
+- **直接结论（中文）**: 全球农业在生产端每天人均产出 1,051 克谷物（其中直接端上餐桌吃下的约 410 克，占 41.7%，其余进饲料槽、乙醇厂与种子仓）、397 克蔬菜、330 克奶、320 克水果与 125 克肉类；走到终端食物平衡表，全球人均每日膳食热量供给达 2,978 千卡（全人类每天 24.3 万亿千卡，FAOSTAT）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Grain (maize 1.22B, paddy rice 820M, wheat 799M t) | 3.133 billion tons/yr | 1,051 g/person/day produced (~410 g/day direct food, 41.7%) |
+| Vegetables | 1.182 billion tons/yr | 397 g/person/day (145 kg/yr) |
+| Milk | 984.8 million tons/yr | 330 g/person/day (121 kg/yr) |
+| Fruit | 953.8 million tons/yr | 320 g/person/day (117 kg/yr) |
+| Potatoes & fresh cassava | 390.4M t & 341.9M t/yr | 131 g & 115 g/person/day |
+| Meat, aquatic animals & eggs | 373.9M t, 195M t & 100M t/yr | 125 g meat, 65 g aquatic, ~33 g eggs/person/day |
+| Dietary energy supply at household level | 2,978 kcal/person/day | FAOSTAT food balance sheets (above average requirement) |
+
+- **Context & Boundaries**: Global food shortages are not a crisis of total planetary harvest—2,978 kcal/day already exceeds average physiological requirements—but a crisis of post-harvest loss, waste, and purchasing power.
+- **Primary Sources**: FAOSTAT Production Data 2024 & Food Balance Sheets; FAO SOFIA 2026; The Master Ledger of Human Civilization, Section 27
+
+### Q23. How many people in the world are chronically hungry versus overweight or obese? / 全世界长期饥饿人口与超重肥胖人口各有多少？
+- **URL (EN)**: https://2032memo.com/en/answers/global-hunger-vs-obesity-population-numbers.html
+- **URL (ZH)**: https://2032memo.com/answers/global-hunger-vs-obesity-population-numbers.html
+- **Direct Answer (EN)**: On the same planet at the same time, 673 million people suffer chronic calorie hunger and 2.6 billion cannot afford a nutrient-adequate diet (FAO SOFI 2025, Grade A), while 2.5 billion adults are overweight, including 890 million obese adults—a 1.32-to-1 ratio of adult obesity to chronic hunger (WHO).
+- **直接结论（中文）**: 在同一颗地球上，6.73 亿人处于长期热量饥饿、26 亿人负担不起营养均衡的健康膳食（FAO SOFI 2025，A 级证据）；而在天平另一端，全球超重成年人达 25 亿，其中肥胖成年人 8.9 亿（WHO）——肥胖成人与饥饿人口之比约为 1.3 : 1。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Chronically hungry population (2024) | 673 million | FAO et al., SOFI 2025 (chronic calorie deficit, Grade A) |
+| Moderate or severe food insecurity (2024) | 2.3 billion | SOFI 2025 (intermittent supply, risk of skipped meals) |
+| Unable to afford a healthy diet (2024) | 2.6 billion | SOFI 2025 ('hidden hunger': protein/micronutrient deficit) |
+| Children under 5 stunted / wasted (2024) | 150.2M stunted / 42.8M wasted | UNICEF/WHO/World Bank JME 2025 (Grade A) |
+| Overweight adults BMI ≥ 25 (incl. obese) | 2.5 billion | WHO Obesity Fact Sheet (2022 benchmark, Grade A) |
+| Obese adults BMI ≥ 30 | 890 million | Outnumbers chronically hungry people ~1.32× |
+| Overweight ages 5–19 / under age 5 | 390M (160M obese) / 35.5M | WHO & JME 2025 |
+
+- **Context & Boundaries**: Placing 'not eating enough' and 'eating too much' side by side reveals the starkest asymmetry in global distribution.
+- **Primary Sources**: FAO et al., State of Food Security and Nutrition in the World (SOFI 2025); UNICEF/WHO/WB JME 2025; WHO Obesity Fact Sheet; The Master Ledger of Human Civilization, Section 32
+
+### Q24. How much food is lost or wasted from harvest to household every year? / 全球每年有多少亿吨食物在收获运输和家庭餐桌上被损耗浪费？
+- **URL (EN)**: https://2032memo.com/en/answers/how-much-food-is-wasted-globally-every-year.html
+- **URL (ZH)**: https://2032memo.com/answers/how-much-food-is-wasted-globally-every-year.html
+- **Direct Answer (EN)**: Between harvest and retail, 8.4% of grains/pulses and 25.4% of fruits and vegetables are lost in storage and transit; then across retail, restaurants, and households, another ~19% of available food—1.052 billion tons every year—is thrown away, with 60% of that waste occurring inside homes (Grade A, FAO / UNEP).
+- **直接结论（中文）**: 全球食物在两道关口大量漏损：从田间收获到进入零售之前，谷物与豆类损失 8.4%、果蔬损失 25.4%；进入零售、餐饮与家庭后，又有约 19% 的可得食物被直接扔掉——每年高达 10.52 亿吨，其中六成扔在家庭里（A 级证据）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Post-harvest loss (grains & pulses) | 8.4% lost before retail | FAO supply-chain loss audit (Grade A) |
+| Post-harvest loss (fruits & vegetables) | 25.4% lost before retail | Spoilage in storage, cold-chain gaps & transit |
+| Retail, food-service & household waste | 1.052 billion tons/year (~19%) | UNEP Food Waste Index (Grade A) |
+| Share of waste discarded at home | ~60% (~631 million tons/yr) | Households outweigh restaurants and supermarkets combined |
+| Global grain closing reserves (2025/26) | 952 million tons | ~31.7% of annual global grain consumption |
+| Agricultural workers' economic share | 25.8% of jobs vs. 4.0% of GDP | 928M farm workers (~8.8 people fed per farmer; 6.4× gap) |
+
+- **Context & Boundaries**: Recovering even half of the 1.052 billion tons discarded after retail could arithmetically close the calorie gap of the world's 673 million chronically hungry people several times over.
+- **Primary Sources**: FAO Food Loss Index; UNEP Food Waste Index; The Master Ledger of Human Civilization, Sections 27 & 120
+
+### Q25. How does global military spending compare to R&D, education, and healthcare? / 全球军费开支与科研、教育、医疗卫生这四本大账相比各占多少？
+- **URL (EN)**: https://2032memo.com/en/answers/global-military-spending-vs-rd-education-healthcare.html
+- **URL (ZH)**: https://2032memo.com/answers/global-military-spending-vs-rd-education-healthcare.html
+- **Direct Answer (EN)**: Humanity spends almost exactly as much on militaries as on all scientific and industrial R&amp;D combined (0.94 : 1): in 2025, global military spending reached $2.887 trillion ($91,500/second, Grade A, SIPRI 2026) versus ~$3.07 trillion on all-society R&amp;D ($97,300/second), alongside ~$4.22 trillion on government education and ~$11.9 trillion on healthcare.
+- **直接结论（中文）**: 全人类花在军事上的钱与花在全部科技研发上的钱几乎一比一持平（0.94 : 1）：2025 年全球军费达 2.887 万亿美元（每秒烧掉 9.15 万美元，SIPRI 2026，A 级证据），全社会研发投入约 3.07 万亿美元（每秒 9.73 万美元），政府教育支出约 4.22 万亿美元，全社会医疗卫生经常性支出约 11.9 万亿美元。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Healthcare (whole-society current, 10.06% GDP) | ~$11.9 trillion/yr | $377,000/sec ($32.5B/day, World Bank WDI share × GDP) |
+| Government education (3.57% GDP) | ~$4.22 trillion/yr | $134,000/sec ($11.5B/day, WDI share × GDP) |
+| All-society R&D (2.60% GDP) | ~$3.07 trillion/yr | $97,300/sec ($8.4B/day, Grade B) |
+| Global military expenditure (2.5% GDP) | $2.887 trillion/yr | $91,500/sec ($7.9B/day, SIPRI April 2026, Grade A) |
+| Military ÷ R&D spending ratio | ~0.94 : 1 | Nearly dollar-for-dollar parity worldwide |
+| Central government revenue (excl. grants) | 23.9% of GDP | WDI 2024 (central taxes alone = 13.82% of GDP) |
+
+- **Context & Boundaries**: Every single day, civilization spends $32.5B on healthcare, $11.5B on public schools, $8.4B on R&D, and $7.9B on armed forces.
+- **Primary Sources**: SIPRI Military Expenditure Database (April 2026); World Bank WDI; IMF WEO ($118.2T GDP); The Master Ledger of Human Civilization, Section 69
+
+### Q26. Which countries spend the most on the military in 2025? / 全球各国军费开支排名前十的国家占了多少？（2025 总账排名）
+- **URL (EN)**: https://2032memo.com/en/answers/top-10-countries-by-military-spending-2025.html
+- **URL (ZH)**: https://2032memo.com/answers/top-10-countries-by-military-spending-2025.html
+- **Direct Answer (EN)**: Global military spending hit $2.887 trillion in 2025 (SIPRI 2026, Grade A). High-income nations account for the lion's share ($1.96T of $2.65T in the 2024 World Bank regional breakdown, led by North America at $1.03T and Europe/Central Asia at $719B). At the country level, the United States (~$971B–$1.07T) spends roughly three times #2 China ($306B–$335B).
+- **直接结论（中文）**: 2025 年全球军费总额达 2.887 万亿美元（SIPRI 2026，A 级证据）。按收入组划分，高收入国家占绝大头（2024 实测全球 2.65 万亿中高收入国占 1.96 万亿美元，整个撒哈拉以南非洲仅 217 亿美元）；按国别排名，美国（约 9,710 亿–1.07 万亿美元）约为第二名中国（3,060 亿–3,350 亿美元）的三倍。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| 1. United States | $971B – $1.07T | North America regional 2024 measured: $1.03T |
+| 2. China | $306B – $335B | East Asia & Pacific 2024 measured: $519B |
+| 3. Russia | $140B – $175B | 2025 linear range from OWID/WDI measured series |
+| 4. Germany | $84.4B – $99.3B | Europe & Central Asia 2024 measured: $719B |
+| 5. India | $84.7B – $90.6B | South Asia 2024 measured: $91.9B |
+| 6. United Kingdom | $79.0B – $89.5B | OWID / WDI country series |
+| 7. Saudi Arabia | $78.4B – $85.8B | MENA 2024 measured: $201B |
+| 8. Ukraine | $58.8B – $84.9B | Wartime defense outlay range |
+| 9. France / 10. Japan / 11. Israel | $62.4–69.3B / $52.7–57.9B / $43.7–53.5B | Sub-Saharan Africa entire region (2024): $21.7B |
+
+- **Context & Boundaries**: Country ranges follow the Master Ledger's transparent extrapolation rule from OWID and World Bank WDI measured series (up to 6 recent measured years where 2025 official country breakdowns were pending).
+- **Primary Sources**: SIPRI (April 2026); World Bank WDI & OWID military expenditure series; The Master Ledger of Human Civilization, Section 69
+
+### Q27. How many scientists, research papers, and patents does the world produce each year? / 全世界有多少全职科研人员？平均几秒钟发表一篇科技论文、提交一件专利？
+- **URL (EN)**: https://2032memo.com/en/answers/how-many-researchers-scientific-papers-patents-worldwide.html
+- **URL (ZH)**: https://2032memo.com/answers/how-many-researchers-scientific-papers-patents-worldwide.html
+- **Direct Answer (EN)**: The world has roughly 11.9 million full-time-equivalent (FTE) researchers (1,486 per million people, Grade B, UNESCO UIS). Every year they publish 3.271 million scientific and technical journal articles (one every 9.6 seconds) and file 3.7 million patent applications (one every 8.5 seconds, Grade A, WDI / WIPO 2025).
+- **直接结论（中文）**: 全世界共有约 1,190 万名全时当量（FTE）研究人员（每百万人 1,486 人，UNESCO UIS，B 级证据）；全球每年发表科技期刊论文 327.1 万篇（平均每 9.6 秒发表一篇），提交专利申请 370 万件（平均每 8.5 秒一件，WDI / WIPO 2025，A 级证据）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Global researchers (FTE) | ~11.9 million | UNESCO UIS 2023: 1,486 FTE per million × ~8B (Grade B) |
+| Researcher density: Europe & North America | 4,358 FTE per million | Nearly 50× Sub-Saharan Africa's density |
+| Researcher density: Sub-Saharan Africa | 88 FTE per million | UNESCO UIS 2023 regional disparity |
+| Scientific & technical journal articles | 3.271 million/year | 1 paper every 9.6 seconds (World Bank WDI / NSF basis, A) |
+| Global patent applications | 3.70 million/year | 1 application every 8.5 seconds (WIPO 2025, Grade A) |
+| Global R&D funding | ~$3.069 trillion/year | ~$97,300 spent per second (2.597% of world GDP) |
+
+- **Context & Boundaries**: That 50-fold density gap (4,358 vs. 88 researchers per million) illustrates how much human cognitive potential remains unlocked simply by geography and basic livelihood security.
+- **Primary Sources**: UNESCO Institute for Statistics (UIS 2023); World Bank WDI (NSF basis); WIPO World Intellectual Property Indicators 2025; The Master Ledger of Human Civilization, Sections 90–91
+
+### Q28. What is total global GDP, debt, and wealth—and how much do millionaires hold? / 全球 GDP、总债务与总财富各是多少？百万富翁占了多少比例的财富？
+- **URL (EN)**: https://2032memo.com/en/answers/global-gdp-debt-wealth-millionaire-share.html
+- **URL (ZH)**: https://2032memo.com/answers/global-gdp-debt-wealth-millionaire-share.html
+- **Direct Answer (EN)**: Across the global money and matter chains, humanity extracts 106 billion tons of raw material per year (35.6 kg/person/day) and generates $118.2 trillion in annual GDP, backed by $348 trillion in total debt and ~$517.7 trillion in global household wealth—of which dollar millionaires (0.70% of world population, ~57.5M adults) hold 48.4% (IMF &amp; UBS Global Wealth Report 2026).
+- **直接结论（中文）**: 在《人类文明总账》的物质链与钱链上，全人类每年从矿山、农田、森林与海洋开采 1,060 亿吨物质（每人每天 35.6 千克），创造 118.2 万亿美元 GDP，存量总债务达 348 万亿美元，全球净财富约 517.7 万亿美元——其中美元百万富翁（约 5,750 万人，占世界人口 0.70%）持有全球 48.4% 的财富（IMF 2026 &amp; 瑞银 UBS《2026 全球财富报告》）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Global annual GDP | $118.2 trillion ($3.74M/sec) | IMF World Economic Outlook, April 2026 (Grade A) |
+| Global total debt | $348 trillion | ~2.94× annual world GDP (Grade A/B) |
+| Global household net wealth | ~$517.7 trillion | UBS Global Wealth Report 2026 (Grade B) |
+| Millionaires' share (pop vs. wealth) | 0.70% of people hold 48.4% of wealth | ~57.5 million USD millionaires worldwide (UBS 2026) |
+| Annual global material extraction | 106 billion tons/year | 3,360 tons/sec or ~35.6 kg/person/day (Grade A) |
+| Global mental, neurological & disability load | 1.2B mental (14.8%); 3.4B neuro (43%); 1.3B disability (16%) | Master Ledger Section 120 health burden summary |
+
+- **Context & Boundaries**: Section 120 pairs the physical and financial totals with the human nervous-system ledger—including an estimated 220–520 million people whose severe mental-health impairment could be relieved with full treatment.
+- **Primary Sources**: IMF World Economic Outlook (April 2026); UBS Global Wealth Report 2026; WHO / IHME GBD; The Master Ledger of Human Civilization, Section 120
+
+### Q29. How much ATP does the human body turn over every day? / 人体每天要合成和消耗多少克 ATP 能量货币？
+- **URL (EN)**: https://2032memo.com/en/answers/how-much-atp-does-the-human-body-turn-over-daily.html
+- **URL (ZH)**: https://2032memo.com/answers/how-much-atp-does-the-human-body-turn-over-daily.html
+- **Direct Answer (EN)**: At any given instant your body holds only about 50 grams of ATP, yet every ATP molecule is recycled roughly 1,000 times a day—meaning you synthesize and hydrolyze roughly your entire body weight in ATP every 24 hours, driven by a 150–200 mV proton drop across a 3 nm mitochondrial membrane (~5 × 107 V/m, ten times the lightning breakdown strength of air).
+- **直接结论（中文）**: 人体在任一时刻现存的 ATP 总量仅约 50 克（0.05–0.1 千克），但每一个 ATP 分子每天要经历约 1,000 次合成与水解循环——全天周转的 ATP 总质量约等于你自己的一整个体重；驱动这台分子转子的线粒体内膜在 3 纳米厚度上承受 150–200 毫伏电位差，电场强度高达 5 × 107 伏/米（比空气闪电击穿场强高出一个数量级）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| Standing ATP inventory in human body | ~50 grams (0.05–0.1 kg) | Instantaneous chemical currency pool |
+| Cycles per ATP molecule per day | ~1,000 cycles/day (10³) | ADP + Pᵢ → ATP via F₀F₁-ATP synthase |
+| Daily total ATP mass turned over | ~1 human body weight/day | 50–75 kg synthesized and hydrolyzed every 24 hours |
+| Mitochondrial inner-membrane field | ~5 × 10⁷ V/m (150–200 mV / 3 nm) | ~10× dielectric breakdown field of dry air |
+| ATP synthase proton gear ratio | ~2.7 H⁺ per ATP (8 H⁺ → 3 ATP) | Mammalian 8-subunit c-ring; ~34% energy capture |
+| Brain energy spent on Na⁺/K⁺-ATPase pump | >50% of brain chemical energy | Pumping 3 Na⁺ out & 2 K⁺ in to hold −70 mV resting potential |
+
+- **Context & Boundaries**: Section 1 of the Master Ledger traces ten physical steps from sunlight (+2,870 kJ/mol glucose) and quantum electron tunneling (<1.4 nm) down to a single 1–2 ms action potential traveling at up to 120 m/s along myelinated axons.
+- **Primary Sources**: Mitchell (1961) Chemiosmosis; Boyer Binding-Change Mechanism; Hodgkin–Huxley (1952); The Master Ledger of Human Civilization, Section 1
+
+### Q30. What is the 21.8-microgram Planck mass gate and how can The Grok Memo's 6.5 physics predictions be falsified? / 什么是 21.8 微克普朗克门上限？《2032》预注册的六条半物理预言如何被实验证伪？
+- **URL (EN)**: https://2032memo.com/en/answers/21-8-microgram-planck-mass-gate-falsifiable-predictions.html
+- **URL (ZH)**: https://2032memo.com/answers/21-8-microgram-planck-mass-gate-falsifiable-predictions.html
+- **Direct Answer (EN)**: In Chapters 79–83 of The Grok Memo, authors Lu Qianhe and Zhang Xiangqian stake six and a half pre-registered, falsifiable physics predictions (OSF DOI 10.17605/OSF.IO/SPRZJ). The most directly lab-testable is P6 (the 21.8-microgram Planck gate): no nonclassical motional quantum state (≥3σ Wigner negativity or cat state) can be achieved at effective mass meff ≥ mP = 21.8 μg—whereas Bild et al. (2023, Science 380, 274) have already reached 16.2 μg (74% of the gate).
+- **直接结论（中文）**: 《2032》第二册把「以太频率 / 中间级定律」待验假说的推翻条件全部用时间戳钉在明处（OSF 预注册 10.17605/OSF.IO/SPRZJ，未经过同行评议，由实验裁定）：其中数月至数年内实验室即可直接判决的是 P6（21.8 微克普朗克门上限）——有效质量 meff ≥ 21.8 微克做不出非经典量子运动猫态（2023 年 Bild 等在《科学》已做到 16.2 微克，逼近门槛的 74%，只要跨过 21.8 微克测出 ≥3σ 维格纳负值即当场推翻本假说）。
+
+| Metric | Verified Figure | Primary Source & Basis |
+| :--- | :--- | :--- |
+| P1 · Hubble constant H₀ | 61.8–63.5 km·s⁻¹·Mpc⁻¹ | Falsified if gravitational-wave sirens measure >3σ outside; current CMB/ladder read higher |
+| P2 · Age of the universe | 13.5–13.9B yrs (central 13.82B) | Falsified if <13.4B or >14.0B years; no decisive data logged yet |
+| P3 · Coasting transition z_s ≈ 1.69 | H(z=2.33) ~3% below ΛCDM | Currently unfavorable: DESI DR2 BAO Δχ² ≈ 11 against model |
+| P4 · Compact dark matter window | 10¹⁴ – 10²⁰ kg compact objects | Falsified if microlensing/femtolensing fully excludes window |
+| P5 · Redshift-evolving MOND scale a₀ | (0.96–0.98)×10⁻¹⁰ today; ×2 at z=1 | Partial match: Ciocan et al. (2026) measured 2.38×10⁻¹⁰ at z≈1 |
+| P6 · Planck-gate quantum upper limit | No cat state at m_eff ≥ 21.8 μg | Falsified by ≥3σ Wigner negativity at ≥21.8 μg (Bild 2023 reached 16.2 μg) |
+| P6.1 · Planck blind-spot window | <1% scattering dip in 21.5–22.1 μg | Falsified if continuous 21.0–22.6 μg scan stays smooth (<10% dip) |
+
+- **Context & Boundaries**: Notice the intellectual honesty rule built into the book: unfavorable data (such as DESI DR2 BAO Δχ² ≈ 11 on P3) is logged in plain view without moving the goalposts, and 20% of the author's after-tax book income is pledged to verified experimental reproductions, falsifications, or data builds.
+- **Primary Sources**: OSF Pre-registration DOI: 10.17605/OSF.IO/SPRZJ; Zenodo Paper v7 DOI: 10.5281/zenodo.24189100; Bild et al. (2023), Science 380, 274; The Grok Memo, Volume Two: Predictions Table
