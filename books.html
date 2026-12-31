@@ -636,12 +636,12 @@
       <a href="ledger/">文明总账</a>
       <a href="answers/">总账问答</a>
       <a href="calculator.html">坐标测算</a>
-      <a href="./#creators">作者入驻</a>
+      <a href="publish.html">作者入驻</a>
       <a href="en/books.html">EN</a>
     </nav>
 
     <div class="header-actions">
-      <a class="btn btn-dark btn-sm" href="./#creators">我要出书</a>
+      <a class="btn btn-dark btn-sm" href="publish.html">我要出书</a>
     </div>
   </div>
 </header>
@@ -746,6 +746,24 @@
     </div>
   </section>
 <!-- ISBN-CATALOG-END -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="press-sub-strip" id="subscribe">
+        <div>
+          <h2 style="margin:0 0 6px;font-family:var(--serif);font-size:22px">订阅 2032 Press 新书上架通知</h2>
+          <p style="margin:0;font-size:14.5px;color:var(--ink-2)">有新书发布、免费试读更新或独立作者开放上架动态时第一时间送达，绝不群发广告。</p>
+        </div>
+        <form data-press-subscribe data-lang="zh" data-source="zh-books">
+          <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
+          <div class="press-sub-inline">
+            <input type="email" name="email" required placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
+            <button type="submit" class="btn btn-dark">订阅通知</button>
+          </div>
+          <div class="form-feedback" data-press-feedback aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
@@ -758,6 +776,7 @@
       <a href="answers/">总账问答</a>
       <a href="calculator.html">坐标计算器</a>
       <a href="predictions.html">预言追踪</a>
+      <a href="publish.html">我要出书</a>
       <a href="https://2032memo.gumroad.com/affiliates" target="_blank" rel="noopener">30% 推荐联盟</a>
       <a href="en/books.html">English</a>
     </div>
@@ -877,6 +896,9 @@
   render();
 })();
 </script>
+<script src="vendor/qrcode.min.js"></script>
+<script src="crypto-pay.js"></script>
+<script src="press-ui.js" defer></script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

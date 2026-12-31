@@ -646,7 +646,7 @@
         <span>购书袋</span>
         <span class="bag-count" id="bagCount">0</span>
       </button>
-      <a class="btn btn-dark btn-sm" href="#creators">我要出书</a>
+      <a class="btn btn-dark btn-sm" href="publish.html">我要出书</a>
     </div>
   </div>
 </header>
@@ -661,7 +661,7 @@
         <div class="hero-actions">
           <a class="btn btn-primary" href="#bookstore">逛分龄书城</a>
           <a class="btn btn-secondary" href="#ai-guide">体验 AI 分龄伴读</a>
-          <a class="btn btn-secondary" href="#creators">申请作者入驻</a>
+          <a class="btn btn-secondary" href="publish.html">我要出书（90–92% 分成）</a>
         </div>
 
         <div class="platform-facts">
@@ -815,35 +815,38 @@
             <p>电子书与纸书双轨直售，作者完全保留版权、随时推送修订新版，享受远高于传统渠道的透明分成。</p>
           </div>
         </div>
+        <p style="margin:18px 0 0"><a class="btn btn-secondary btn-sm" href="publish.html">查看 90%–92% 分成细则、创世 10 席零费出书方案与 FAQ →</a></p>
       </div>
 
       <div class="creator-form-card">
         <h3>申请成为入驻作者</h3>
-        <p>填写你的写作方向与样章构想，成为首批共建 AI 时代书城的独立作者。</p>
-        <form id="creatorForm">
+        <p>填写你的写作方向与样章构想，提交后直达编辑部后台队列并生成受理编号（48 小时内回复）。</p>
+        <form id="creatorForm" data-press-author-form data-lang="zh" data-source="zh-home-creators">
+          <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
           <div class="form-row">
             <label for="cName">作者署名 / 笔名</label>
-            <input id="cName" required placeholder="例如：林知行">
+            <input id="cName" name="pen_name" required placeholder="例如：林知行">
           </div>
           <div class="form-row">
             <label for="cEmail">联系邮箱</label>
-            <input id="cEmail" type="email" required placeholder="name@example.com">
+            <input id="cEmail" name="email" type="email" required placeholder="name@example.com">
           </div>
           <div class="form-row">
             <label for="cTrack">计划写作方向</label>
-            <select id="cTrack">
+            <select id="cTrack" name="category">
               <option>儿童至高一硬核科普（6–16 岁）</option>
               <option>AI 时代工具、编程与思维方法</option>
+              <option>跨境出海、商业与投资实证</option>
               <option>未来推演、经济算账与科幻实证</option>
-              <option>双语启蒙与亲子共读</option>
+              <option>双语启蒙与深度专栏合集</option>
             </select>
           </div>
           <div class="form-row">
             <label for="cPitch">书名或一句话构想</label>
-            <textarea id="cPitch" required placeholder="用一两句话介绍你想写的书，以及准备写给哪个年龄段的读者"></textarea>
+            <textarea id="cPitch" name="pitch" required placeholder="用一两句话介绍你想写的书、大概字数或目标读者"></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="width:100%">提交入驻意向</button>
-          <div class="form-feedback" id="creatorFeedback">已记录你的入驻意向（本地演示模式已保存至浏览器；平台正式开放接口后将自动直达编辑部邮箱）。</div>
+          <button type="submit" class="btn btn-primary" style="width:100%">提交入驻申请</button>
+          <div class="form-feedback" id="creatorFeedback" data-press-feedback aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -858,11 +861,26 @@
         </div>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <a class="btn btn-primary btn-sm" href="https://2032memo.gumroad.com/l/vol1" target="_blank" rel="noopener">购买《2032》中文三册</a>
+        <a class="btn btn-primary btn-sm" href="https://2032memo.gumroad.com/l/set" target="_blank" rel="noopener">购买《2032》中文三册</a>
         <a class="btn btn-secondary btn-sm" href="read/prologue.html">在线读序章至第 3 章</a>
         <a class="btn btn-secondary btn-sm" href="ledger/">查看《人类文明总账》</a>
         <a class="btn btn-secondary btn-sm" href="predictions.html">追踪六条半物理预言</a>
         <a class="btn btn-secondary btn-sm" href="books.html#samples">下载 18 语免费试读</a>
+      </div>
+
+      <div class="press-sub-strip" id="subscribe" style="margin-top:36px">
+        <div>
+          <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:22px">订阅 2032 Press 新书与总账更新</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--ink-2)">绝不发垃圾邮件。仅在独立书城新书上架、开放免费试读或 6.5 条物理预言迎现实检验节点时，发一封简短邮件通知您。</p>
+        </div>
+        <form data-press-subscribe data-lang="zh" data-source="zh-home">
+          <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
+          <div class="press-sub-inline">
+            <input type="email" name="email" required placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
+            <button type="submit" class="btn btn-dark">订阅通知</button>
+          </div>
+          <div class="form-feedback" data-press-feedback aria-live="polite"></div>
+        </form>
       </div>
     </div>
   </section>
@@ -893,6 +911,7 @@
       <a href="answers/">总账问答</a>
       <a href="calculator.html">坐标计算器</a>
       <a href="predictions.html">预言追踪</a>
+      <a href="publish.html">我要出书</a>
       <a href="https://2032memo.gumroad.com/affiliates" target="_blank" rel="noopener">30% 推荐联盟</a>
       <a href="en/">English</a>
     </div>
@@ -1155,13 +1174,6 @@
     });
   });
 
-  document.getElementById('creatorForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const fb = document.getElementById('creatorFeedback');
-    fb.style.display = 'block';
-    e.target.reset();
-  });
-
   saveBag();
   renderStore();
   renderAI();
@@ -1169,6 +1181,7 @@
 </script>
 <script src="vendor/qrcode.min.js"></script>
 <script src="crypto-pay.js"></script>
+<script src="press-ui.js" defer></script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

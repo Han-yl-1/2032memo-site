@@ -820,10 +820,60 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
 .footer-links a { color: var(--ink-2); }
 
+/* 读者邮箱订阅条与表单防刷/反馈 */
+.press-sub-strip {
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+.press-sub-inline {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.press-sub-inline input[type="email"] {
+  flex: 1;
+  min-width: 210px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  font-size: 14.5px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.form-feedback[data-state="error"] {
+  background: #FEF2F2;
+  border-color: #FECACA;
+  color: #991B1B;
+}
+.form-row input,
+.form-row select {
+  height: 44px;
+  font-family: var(--sans);
+}
+.form-row textarea {
+  font-family: var(--sans);
+}
+a .logo-full:empty { display: none; }
+
 /* 响应式 */
 @media (max-width: 1024px) {
   .store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-grid, .ai-studio, .creator-grid { grid-template-columns: 1fr; }
+  .hero-grid, .ai-studio, .creator-grid, .press-sub-strip { grid-template-columns: 1fr; }
   .header-search { display: none; }
 }
 

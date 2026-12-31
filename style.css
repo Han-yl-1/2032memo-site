@@ -121,4 +121,12 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-of
 html[lang^="zh"] .bets dl div{grid-template-columns:4em 1fr}
 .bets dt{color:var(--muted)}.bets dd{margin:0}
 .followline{font-size:15px;color:var(--muted);margin:12px 4px 0}
+.press-inline-form{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.press-inline-form input[type="email"]{flex:1;min-width:210px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:15px inherit}
+.press-inline-form input[type="email"]:focus{outline:2px solid var(--accent);outline-offset:1px}
+.press-inline-form button{border:none;cursor:pointer}
+.press-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.press-fb{display:none;margin-top:10px;padding:9px 13px;border-radius:8px;font-size:14px;line-height:1.5;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));color:var(--ink)}
+.press-fb[data-state="error"]{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+a .logo-full:empty{display:none}
 footer{margin-top:52px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}

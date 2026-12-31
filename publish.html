@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我要出书 · 作者入驻与 5 分钟一键上架 — 2032 Press 独立出版平台</title>
+<meta name="description" content="2032 Press 面向全球独立作者开放入驻：告别传统平台 30%–55% 高抽成与漫长审核。支持零乱码 EPUB 自动精排、Lulu 全球按需纸书、Crypto 链上直付（92% 归作者）与站内法币直购（90% 归作者），版权 100% 归作者所有。">
+<link rel="canonical" href="https://2032memo.com/publish.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2032memo.com/publish.html">
+<link rel="alternate" hreflang="en" href="https://2032memo.com/en/publish.html">
+<link rel="alternate" hreflang="x-default" href="https://2032memo.com/en/publish.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2032 Press">
+<meta property="og:url" content="https://2032memo.com/publish.html">
+<meta property="og:title" content="写完即出版：5 分钟拥有全球直卖书店 — 2032 Press 作者入驻">
+<meta property="og:description" content="平台仅抽 8%–10%（创世前 10 席特惠 5%），支持零乱码公式精排、全球纸书按需直印与 Crypto/法币双轨收款。">
+<meta property="og:image" content="https://2032memo.com/covers/zh1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BeiMing5533">
+<link rel="stylesheet" href="v2.css">
+<style>
+  .pub-hero {
+    padding: 56px 0 44px;
+    background: linear-gradient(180deg, #F8FAFF 0%, #FFFFFF 100%);
+    border-bottom: 1px solid var(--line);
+  }
+  .pub-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .pub-title {
+    margin: 0 0 14px;
+    font-family: var(--serif);
+    font-size: clamp(30px, 4.2vw, 46px);
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    max-width: 24ch;
+  }
+  .pub-lead {
+    margin: 0 0 26px;
+    font-size: 17px;
+    color: var(--ink-2);
+    max-width: 64ch;
+  }
+  .pub-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .metric-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(17, 19, 24, 0.03);
+  }
+  .metric-val {
+    font-family: var(--serif);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .metric-val span {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-left: 6px;
+  }
+  .metric-title {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .metric-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.6;
+  }
+  .genesis-banner {
+    border: 1.5px solid #C7D7FE;
+    background: linear-gradient(135deg, #F8FAFF 0%, #FFFFFF 100%);
+    border-radius: 18px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  @media (max-width: 820px) {
+    .genesis-banner { grid-template-columns: 1fr; }
+  }
+  .genesis-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+  .genesis-list li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .genesis-check {
+    color: var(--accent);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+  }
+  .step-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px;
+  }
+  .step-num {
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .step-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+  }
+  .step-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+  .pub-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 32px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .pub-form-grid { grid-template-columns: 1fr; }
+  }
+  .form-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 600px) {
+    .form-two-col { grid-template-columns: 1fr; }
+  }
+  .hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .form-feedback[data-state="error"] {
+    background: #FEF2F2;
+    border-color: #FECACA;
+    color: #991B1B;
+  }
+  .faq-list {
+    display: grid;
+    gap: 12px;
+    max-width: 820px;
+  }
+  .faq-item {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #FFFFFF;
+    padding: 16px 20px;
+  }
+  .faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15.5px;
+    color: var(--ink);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: "+";
+    font-size: 20px;
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+  .faq-item[open] summary::after { content: "−"; }
+  .faq-item p {
+    margin: 12px 0 0;
+    font-size: 14.5px;
+    color: var(--ink-2);
+    line-height: 1.72;
+  }
+  .sub-strip {
+    background: var(--bg-elevated);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  @media (max-width: 820px) {
+    .sub-strip { grid-template-columns: 1fr; }
+  }
+  .sub-inline {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .sub-inline input[type="email"] {
+    flex: 1;
+    min-width: 210px;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    font-size: 14.5px;
+    background: #FFFFFF;
+    color: var(--ink);
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark">书</span>
+      <span>2032 Press</span>
+      <span class="brand-sub">AI 时代独立出版平台</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="./#flagship-2032">《2032》置顶</a>
+      <a href="./#bookstore">书城</a>
+      <a href="books.html">全部目录</a>
+      <a href="ledger/">文明总账</a>
+      <a href="publish.html" aria-current="page">我要出书</a>
+      <a href="en/publish.html">EN</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="#apply">立即提交书稿意向</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="pub-hero">
+    <div class="container">
+      <div class="pub-kicker">独立出版基础设施 · 首批创世作者招募中</div>
+      <h1 class="pub-title">写完即出版：5 分钟拥有全球直卖书店</h1>
+      <p class="pub-lead">厌倦了传统出版平台动辄 30%–55% 的抽成、反复被打回的封面出血与公式乱码、以及漫长的审核与跨国收款门槛？把文稿交给我们——你只管写好作品，精排、零跳转结账、链上与法币收款、全球按需印书全由 2032 Press 帮你跑通。</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-primary" href="#apply">申请首批入驻（创世 10 席）</a>
+        <a class="btn btn-secondary" href="./#flagship-2032">看旗舰样板书《2032》效果</a>
+      </div>
+
+      <div class="pub-metrics">
+        <div class="metric-card">
+          <div class="metric-val">92%<span>创世特惠 95%</span></div>
+          <div class="metric-title">Crypto 稳定币直付归作者</div>
+          <p>支持 Base / BSC / Polygon / Arbitrum 官方 USDC &amp; USDT 查链发书；零国界、零拒付、自动生成 SHA-256 防篡改藏书凭证，平台仅收 8%（创世作者 5%）。</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">90%<span>版权 100% 归你</span></div>
+          <div class="metric-title">法币站内无跳转直购分成</div>
+          <p>买家无需离开书页即可弹窗完成信用卡/Apple Pay 付款并即时下载，透明扣除基础支付通道费后，平台只收 10% 服务费，不签排他锁死合同。</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">5 分钟<span>0 押金 · 0 月租</span></div>
+          <div class="metric-title">零乱码精排 + 全球 1 本起印纸书</div>
+          <p>告别数学公式变代码乱码！支持 Markdown / Word 一键输出苹果图书级 EPUB、在线免费试读页，并可无缝对接 Lulu 全球白牌纸书按需直邮。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="genesis-banner">
+        <div>
+          <span style="display:inline-block;font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:0.08em;margin-bottom:8px">GENESIS 10 · 创世种子作者计划</span>
+          <h2 style="margin:0 0 10px;font-family:var(--serif);font-size:clamp(22px,2.8vw,30px);line-height:1.28">前 10 位入驻作者：零制作费「交钥匙出书」</h2>
+          <p style="margin:0;font-size:15px;color:var(--ink-2)">如果你已经写完一部书稿，或在公众号 / X / YouTube / 小红书 / 知识星球积累了 20–30 篇深度长文，一直想汇集成书变现却被排版与上架劝退——前 10 位创世作者我们免费包圆全套工程活。</p>
+        </div>
+        <ul class="genesis-list">
+          <li><span class="genesis-check">✓</span><span><strong>免费精排成书</strong>：48 小时内制成零乱码 EPUB、网页试读前 4 章与 Lulu 合规纸书 PDF。</span></li>
+          <li><span class="genesis-check">✓</span><span><strong>免费赠宣发大片</strong>：赠送一条 60–78 秒横竖双版 AI 电影级新书预告片，拿去直接发社媒。</span></li>
+          <li><span class="genesis-check">✓</span><span><strong>创世特惠费率</strong>：链上直付仅收 5% 平台费，同步开通 20%–30% 读友自动分佣裂变链接。</span></li>
+          <li><span class="genesis-check">✓</span><span><strong>零排他零风险</strong>：版权 100% 归你，随时可热更新修订版，也可同步在其他渠道发行。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>三步极速上架流程</h2>
+          <p>用真实跑通《2032》全三册八国语言与全球五卷纸书的同一套工具链，直接为您服务。</p>
+        </div>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">STEP 01</div>
+          <h3>提交文稿或长文清单</h3>
+          <p>在下方填写书名、领域与简介（支持 Markdown、Word、Notion 或专栏文章合集），48 小时内编辑部确认排期。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">STEP 02</div>
+          <h3>自动精排 + 专属落地页上架</h3>
+          <p>生成高颜值 EPUB 与全球印刷级 PDF，在 2032 Press 书城上线专属单书页（含在线免费试读、SEO 与 AI 搜索收录）。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">STEP 03</div>
+          <h3>全球收款与透明分成</h3>
+          <p>开启法币站内弹窗结账 + 多链 USDC/USDT 链上直付，搭配读友分佣链接推流；每笔订单公开可查、透明结算。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="apply">
+    <div class="container pub-form-grid">
+      <div>
+        <h2 style="margin:0 0 12px;font-family:var(--serif);font-size:clamp(26px,3.2vw,34px);line-height:1.25">提交你的出书与入驻申请</h2>
+        <p style="margin:0 0 20px;font-size:15.5px;color:var(--ink-2)">优先欢迎以下领域的独立作者与人机共创作品（只需公开透明标注）：</p>
+        <div class="creator-pillars" style="margin-top:0">
+          <div class="pillar">
+            <h3>AI 实战、编程与硬核科技</h3>
+            <p>工程手记、模型实测、独立开发指南、算力与未来推演。</p>
+          </div>
+          <div class="pillar">
+            <h3>跨境出海、商业与投资实证</h3>
+            <p>一线外贸实战、独立站增长、宏观数据账本与量化复盘。</p>
+          </div>
+          <div class="pillar">
+            <h3>6–16 岁分龄科学启蒙读物</h3>
+            <p>把物理、芯片、能源、数学讲给孩子和家长听的好书。</p>
+          </div>
+          <div class="pillar">
+            <h3>高质量专栏长文合集</h3>
+            <p>您已在各平台验证过口碑的深度系列文章，快速精编成册。</p>
+          </div>
+        </div>
+        <p style="margin:20px 0 0;font-size:13.5px;color:var(--ink-3)">也可以直接发样章至 <a href="mailto:hello@2032memo.com?subject=2032%20Press%20%E4%BD%9C%E8%80%85%E5%85%A5%E9%A9%BB%E7%94%B3%E8%AF%B7">hello@2032memo.com</a>，我们同样会在 48 小时内回复。</p>
+      </div>
+
+      <div class="creator-form-card">
+        <h3>作者入驻申请表</h3>
+        <p>提交后立刻写入后台队列并生成唯一受理编号（<code>PUB-...</code>），绝不泄露您的私人联系方式。</p>
+        <form data-press-author-form data-lang="zh" data-source="publish-page">
+          <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
+          <div class="form-two-col">
+            <div class="form-row">
+              <label for="pName">作者署名 / 笔名 *</label>
+              <input id="pName" name="pen_name" required placeholder="例如：林知行">
+            </div>
+            <div class="form-row">
+              <label for="pEmail">联系邮箱 *</label>
+              <input id="pEmail" name="email" type="email" required placeholder="name@example.com">
+            </div>
+          </div>
+
+          <div class="form-two-col">
+            <div class="form-row">
+              <label for="pHandle">社媒 / 微信 / 主页（选填）</label>
+              <input id="pHandle" name="contact_handle" placeholder="例如：X @yourhandle 或微信号">
+            </div>
+            <div class="form-row">
+              <label for="pCategory">作品领域 *</label>
+              <select id="pCategory" name="category">
+                <option>AI 时代工具、编程与硬核科技</option>
+                <option>跨境出海、商业与投资实证</option>
+                <option>儿童至高一硬核科普（6–16 岁）</option>
+                <option>未来推演、经济算账与非虚构</option>
+                <option>人文随笔 / 深度专栏合集</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="pTitle">书名或暂定书名 *</label>
+            <input id="pTitle" name="book_title" required placeholder="例如：《2027 独立开发者出海手册》">
+          </div>
+
+          <div class="form-two-col">
+            <div class="form-row">
+              <label for="pStatus">当前书稿进度</label>
+              <select id="pStatus" name="manuscript_status">
+                <option value="completed">已完稿，可直接排版上架</option>
+                <option value="articles_to_compile">已有 20+ 篇长文，希望整合成书</option>
+                <option value="in_progress">正在写作中（已有大纲或前几章）</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="pPayout">偏好收款与分账方式</label>
+              <select id="pPayout" name="payout_pref">
+                <option value="both">法币 + Crypto 双轨都开（推荐）</option>
+                <option value="crypto_92">Crypto 稳定币直结（USDC/USDT · 92% 归作者）</option>
+                <option value="fiat_90">法币通道结算（90% 归作者）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="pPitch">作品简介与亮点（字数/目标读者/是否有现成粉丝渠道）*</label>
+            <textarea id="pPitch" name="pitch" required placeholder="用 2–4 句话介绍这本书帮读者解决什么问题、大概多少字，以及是否需要纸书或预告片支持"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%">提交申请并获取受理编号</button>
+          <div class="form-feedback" data-press-feedback aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>作者常见问题</h2>
+          <p>把分成、版权、合规与印书边界全部讲在明面上。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>版权归谁？必须签独家排他协议吗？</summary>
+          <p>版权 100% 永久归作者本人所有，绝不签排他协议。您可以随时修改价格、热更新修订版、或同步在 Amazon / 个人网站 / 微信渠道发行。</p>
+        </details>
+        <details class="faq-item">
+          <summary>上架需要交押金、月租或自己买 ISBN 吗？</summary>
+          <p>全部 0 押金、0 月租。电子书无需 ISBN 即可直接面向全球销售；如需上架 Lulu 全球按需纸质书，我们提供免 ISBN 直印或免费 ISBN 方案，按真实订单扣除印厂成本，绝无库存风险。</p>
+        </details>
+        <details class="faq-item">
+          <summary>我在中国大陆没有海外银行卡，也能向全球卖书收款吗？</summary>
+          <p>可以。我们的多链稳定币直付通道支持 Base / BSC / Polygon / Arbitrum 官方 USDC/USDT，买家付款直达自托管钱包，不受传统跨境银行卡限制；法币渠道同样提供清晰的透明对账与合规结算路径。</p>
+        </details>
+        <details class="faq-item">
+          <summary>支持 AI 辅助创作的书籍吗？</summary>
+          <p>欢迎诚实透明的人机共创作品。只要内容对读者有真实密度、数据可核验、不侵犯他人版权且符合基本法律底线，我们支持作者公开署名与工具说明，不会因为「含 AI 辅助」而机械拒稿。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sub-strip">
+        <div>
+          <h2 style="margin:0 0 6px;font-family:var(--serif);font-size:24px">订阅 2032 Press 新书与平台进展</h2>
+          <p style="margin:0;font-size:14.5px;color:var(--ink-2)">不发垃圾邮件。每当有新书上架、开放免费试读或自助出书工具开放公测时，第一时间发一封简短邮件通知您。</p>
+        </div>
+        <form data-press-subscribe data-lang="zh" data-source="publish-footer">
+          <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
+          <div class="sub-inline">
+            <input type="email" name="email" required placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
+            <button type="submit" class="btn btn-dark">订阅通知</button>
+          </div>
+          <div class="form-feedback" data-press-feedback aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© 2026 2032 Press（2032memo.com） · AI 时代独立出版平台</div>
+    <div class="footer-links">
+      <a href="./">书城首页</a>
+      <a href="books.html">全部目录与ISBN</a>
+      <a href="read/prologue.html">在线试读</a>
+      <a href="ledger/">文明总账</a>
+      <a href="publish.html">我要出书</a>
+      <a href="https://2032memo.gumroad.com/affiliates" target="_blank" rel="noopener">30% 推荐联盟</a>
+      <a href="en/publish.html">English</a>
+    </div>
+  </div>
+</footer>
+
+<script src="press-ui.js" defer></script>
+<script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
