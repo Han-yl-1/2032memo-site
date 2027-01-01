@@ -599,7 +599,7 @@
 </head>
 <body>
 <main>
-  <nav class="topnav" aria-label="Main navigation"><a class="brand" href="../en/">2032 MEMO</a><div class="navlinks"><a href="../en/#buy">Buy</a><a href="../en/read/">Free Sample</a><a href="../en/ledger/">Master Ledger</a><a href="../en/answers/">Answers</a><a href="calculator.html">Calculator</a><a href="../en/predictions.html">Predictions</a><a href="../en/books.html">Books &amp; ISBNs</a><a href="../en/publish.html">Publish With Us</a></div><a class="lang-pill" href="/" hreflang="zh-CN">中文</a></nav>
+  <nav class="topnav" aria-label="Main navigation"><a class="brand" href="../en/">2032 MEMO</a><div class="navlinks"><a href="../en/#buy" data-i18n="nav.buy">Buy</a><a href="../en/read/" data-i18n="nav.sample">Free Sample</a><a href="../en/ledger/" data-i18n="nav.ledger">Master Ledger</a><a href="../en/answers/" data-i18n="nav.answers">Answers</a><a href="calculator.html" data-i18n="nav.calc">Calculator</a><a href="../en/predictions.html" data-i18n="nav.predictions">Predictions</a><a href="../en/books.html" data-i18n="nav.books">Books &amp; ISBNs</a><a href="../en/publish.html" data-i18n="nav.publish">Publish With Us</a></div><a class="lang-pill" href="/" hreflang="zh-CN">中文</a></nav>
     <header class="hero">
     <div class="hero-text">
       <p class="hook">In May 2026, within seventy-two hours, the same hand signed off on five things.</p>
@@ -745,13 +745,13 @@
     </div>
 
     <div class="card" id="subscribe">
-      <h2>Reader Dispatch · New Books &amp; Ledger Updates<span class="tag">Zero Spam</span></h2>
-      <p>Get notified when new independent books launch on 2032 Press, or when the 6.5 physics predictions hit real-world experimental verdicts.</p>
+      <h2 data-i18n="home.sub_title">Reader Dispatch · New Books &amp; Ledger Updates</h2>
+      <p data-i18n="home.sub_desc">Get notified when new independent books launch on 2032 Press, or when the 6.5 physics predictions hit real-world experimental verdicts.</p>
       <form data-press-subscribe data-lang="en" data-source="en-home">
         <input class="press-hp" type="text" name="website_hp" tabindex="-1" autocomplete="off">
         <div class="press-inline-form">
-          <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
-          <button type="submit" class="btn">Subscribe</button>
+          <input type="email" name="email" required data-i18n-placeholder="home.sub_ph" placeholder="you@example.com" aria-label="Email address">
+          <button type="submit" class="btn" data-i18n="home.sub_btn">Subscribe</button>
         </div>
         <div class="press-fb" data-press-feedback aria-live="polite"></div>
       </form>
@@ -763,6 +763,8 @@
 </main>
 <script src="../vendor/qrcode.min.js"></script>
 <script src="../crypto-pay.js"></script>
+<script src="../i18n-dict.js" defer></script>
+<script src="../i18n-global.js" defer></script>
 <script src="../press-ui.js" defer></script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

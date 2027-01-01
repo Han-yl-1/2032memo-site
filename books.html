@@ -631,17 +631,17 @@
     </div>
 
     <nav class="nav-links" aria-label="主导航">
-      <a href="./">书城首页</a>
-      <a href="books.html" aria-current="page">全部目录</a>
-      <a href="ledger/">文明总账</a>
-      <a href="answers/">总账问答</a>
-      <a href="calculator.html">坐标测算</a>
-      <a href="publish.html">作者入驻</a>
+      <a href="./" data-i18n="nav.home">书城首页</a>
+      <a href="books.html" aria-current="page" data-i18n="nav.books">全部目录</a>
+      <a href="ledger/" data-i18n="nav.ledger">文明总账</a>
+      <a href="answers/" data-i18n="nav.answers">总账问答</a>
+      <a href="calculator.html" data-i18n="nav.calc">坐标测算</a>
+      <a href="publish.html" data-i18n="nav.publish">作者入驻</a>
       <a href="en/books.html">EN</a>
     </nav>
 
     <div class="header-actions">
-      <a class="btn btn-dark btn-sm" href="publish.html">我要出书</a>
+      <a class="btn btn-dark btn-sm" href="publish.html" data-i18n="nav.publish">我要出书</a>
     </div>
   </div>
 </header>
@@ -750,14 +750,14 @@
     <div class="container">
       <div class="press-sub-strip" id="subscribe">
         <div>
-          <h2 style="margin:0 0 6px;font-family:var(--serif);font-size:22px">订阅 2032 Press 新书上架通知</h2>
-          <p style="margin:0;font-size:14.5px;color:var(--ink-2)">有新书发布、免费试读更新或独立作者开放上架动态时第一时间送达，绝不群发广告。</p>
+          <h2 style="margin:0 0 6px;font-family:var(--serif);font-size:22px" data-i18n="home.sub_title">订阅 2032 Press 新书上架通知</h2>
+          <p style="margin:0;font-size:14.5px;color:var(--ink-2)" data-i18n="home.sub_desc">有新书发布、免费试读更新或独立作者开放上架动态时第一时间送达，绝不群发广告。</p>
         </div>
-        <form data-press-subscribe data-lang="zh" data-source="zh-books">
+        <form data-press-subscribe data-lang="zh-CN" data-source="zh-books">
           <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
           <div class="press-sub-inline">
-            <input type="email" name="email" required placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
-            <button type="submit" class="btn btn-dark">订阅通知</button>
+            <input type="email" name="email" required data-i18n-placeholder="home.sub_ph" placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
+            <button type="submit" class="btn btn-dark" data-i18n="home.sub_btn">订阅通知</button>
           </div>
           <div class="form-feedback" data-press-feedback aria-live="polite"></div>
         </form>
@@ -898,6 +898,8 @@
 </script>
 <script src="vendor/qrcode.min.js"></script>
 <script src="crypto-pay.js"></script>
+<script src="i18n-dict.js" defer></script>
+<script src="i18n-global.js" defer></script>
 <script src="press-ui.js" defer></script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

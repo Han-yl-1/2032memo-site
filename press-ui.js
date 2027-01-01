@@ -71,6 +71,25 @@
     el.dataset.state = isError ? 'error' : 'ok';
   }
 
+  function getActiveLang(form) {
+    if (window.PRESS_I18N && typeof window.PRESS_I18N.getLang === 'function') {
+      return window.PRESS_I18N.getLang();
+    }
+    return (form && form.dataset && form.dataset.lang) || document.documentElement.lang || 'zh-CN';
+  }
+
+  function msg(key, fallbackZh, fallbackEn, lang, vars) {
+    if (window.PRESS_I18N && typeof window.PRESS_I18N.t === 'function') {
+      const val = window.PRESS_I18N.t(key, vars);
+      if (val) return val;
+    }
+    let out = String(lang || '').toLowerCase().startsWith('zh') ? fallbackZh : fallbackEn;
+    if (vars) {
+      Object.keys(vars).forEach(function (k) { out = out.replace('{' + k + '}', String(vars[k])); });
+    }
+    return out;
+  }
+
   function wireSubscribeForms() {
     document.querySelectorAll('form[data-press-subscribe]').forEach(function (form) {
       if (form.dataset.pressWired === '1') return;
@@ -78,8 +97,7 @@
 
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
-        const lang = (form.dataset.lang || (document.documentElement.lang || 'zh')).toLowerCase().startsWith('en') ? 'en' : 'zh';
-        const isEn = lang === 'en';
+        const lang = getActiveLang(form);
         const source = form.dataset.source || window.location.pathname || 'site';
         const emailInput = form.querySelector('input[type="email"]');
         const hpInput = form.querySelector('input[name="website_hp"]');
@@ -88,14 +106,14 @@
 
         const email = emailInput ? emailInput.value.trim() : '';
         if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-          showFeedback(feedbackEl, isEn ? 'Please enter a valid email address.' : '请输入有效的电子邮箱地址。', true);
+          showFeedback(feedbackEl, msg('fb.invalid_email', '请输入有效的电子邮箱地址。', 'Please enter a valid email address.', lang), true);
           return;
         }
 
         const prevLabel = submitBtn ? submitBtn.textContent : '';
         if (submitBtn) {
           submitBtn.disabled = true;
-          submitBtn.textContent = isEn ? 'Subscribing...' : '提交中…';
+          submitBtn.textContent = msg('fb.submitting', '提交中…', 'Submitting...', lang);
         }
 
         try {
@@ -111,22 +129,18 @@
           });
           const data = await res.json().catch(function () { return {}; });
           if (!res.ok || !data.ok) {
-            throw new Error(data.message || (isEn ? 'Subscription failed. Please retry.' : '提交失败，请稍后重试。'));
+            throw new Error(data.message || 'error');
           }
           if (data.is_new === false) {
             showFeedback(
               feedbackEl,
-              isEn
-                ? 'You are already subscribed! New releases and open Ledger updates will reach your inbox.'
-                : '该邮箱已在订阅名单中！新书上架、开放试读与总账更新都会第一时间发给您。',
+              msg('fb.sub_exists', '该邮箱已在订阅名单中！新书上架、开放试读与总账更新都会第一时间发给您。', 'You are already subscribed! New releases and open Ledger updates will reach your inbox.', lang),
               false
             );
           } else {
             showFeedback(
               feedbackEl,
-              isEn
-                ? 'Subscribed! We will only email you for new books, open Ledger releases, and prediction milestones.'
-                : '订阅成功！我们绝不发垃圾邮件，仅在新书上架、公开试读与预言追踪更新时通知您。',
+              msg('fb.sub_ok', '订阅成功！我们绝不发垃圾邮件，仅在新书上架、公开试读与预言追踪更新时通知您。', 'Subscribed! Zero spam—only new releases, free samples, and prediction milestones.', lang),
               false
             );
           }
@@ -134,9 +148,7 @@
         } catch (err) {
           showFeedback(
             feedbackEl,
-            isEn
-              ? 'Could not reach the server right now. You can also write to hello@2032memo.com to join the reader list.'
-              : '网络暂时连接不上服务器，您也可以直接发邮件至 hello@2032memo.com 加入读者通知名单。',
+            msg('fb.sub_err', '暂时无法连接服务器，您也可以直接发邮件至 hello@2032memo.com 加入读者通知名单。', 'Could not reach the server right now. You can also write to hello@2032memo.com.', lang),
             true
           );
         } finally {
@@ -156,8 +168,7 @@
 
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
-        const lang = (form.dataset.lang || (document.documentElement.lang || 'zh')).toLowerCase().startsWith('en') ? 'en' : 'zh';
-        const isEn = lang === 'en';
+        const lang = getActiveLang(form);
         const source = form.dataset.source || 'publish';
         const submitBtn = form.querySelector('button[type="submit"]');
         const feedbackEl = form.querySelector('[data-press-feedback]');
@@ -184,9 +195,7 @@
         if (!payload.pen_name || !payload.email || payload.pitch.length < 5) {
           showFeedback(
             feedbackEl,
-            isEn
-              ? 'Please fill in your pen name, valid email, and a short pitch (at least 5 characters).'
-              : '请完整填写作者署名、有效邮箱以及至少一句话的作品构想。',
+            msg('fb.author_missing', '请完整填写作者署名、有效邮箱以及至少一句话的作品构想。', 'Please fill in your pen name, valid email, and a short pitch (at least 5 characters).', lang),
             true
           );
           return;
@@ -195,7 +204,7 @@
         const prevLabel = submitBtn ? submitBtn.textContent : '';
         if (submitBtn) {
           submitBtn.disabled = true;
-          submitBtn.textContent = isEn ? 'Submitting...' : '正在提交…';
+          submitBtn.textContent = msg('fb.submitting', '提交中…', 'Submitting...', lang);
         }
 
         try {
@@ -206,23 +215,19 @@
           });
           const data = await res.json().catch(function () { return {}; });
           if (!res.ok || !data.ok) {
-            throw new Error(data.message || (isEn ? 'Submission failed. Please retry.' : '提交失败，请检查表单后重试。'));
+            throw new Error(data.message || 'error');
           }
           const code = data.app_code || 'PUB-RECEIVED';
           showFeedback(
             feedbackEl,
-            isEn
-              ? 'Application received! Reference ID: ' + code + '. We will review your pitch and reply within 48 hours to set up layout & direct sales.'
-              : '入驻申请已正式受理！您的申请编号：' + code + '。编辑部将在 48 小时内邮件联系您沟通排版、上架与分账事宜。',
+            msg('fb.author_ok', '入驻申请已正式受理！您的申请编号：{code}。编辑部将在 48 小时内邮件联系您。', 'Application received! Reference ID: {code}. We will reply within 48 hours.', lang, { code: code }),
             false
           );
           form.reset();
         } catch (err) {
           showFeedback(
             feedbackEl,
-            isEn
-              ? 'Unable to reach the submission server right now. Please send your pitch directly to hello@2032memo.com.'
-              : '暂时无法连接入驻服务器，请稍后重试或直接将书稿构想发送至 hello@2032memo.com。',
+            msg('fb.author_err', '暂时无法连接入驻服务器，请稍后重试或直接发邮件至 hello@2032memo.com。', 'Unable to reach the submission server right now. Please write to hello@2032memo.com.', lang),
             true
           );
         } finally {

@@ -623,30 +623,30 @@
     <a class="brand" href="./">
       <span class="brand-mark">书</span>
       <span>2032 Press</span>
-      <span class="brand-sub">AI 时代独立出版平台</span>
+      <span class="brand-sub" data-i18n="nav.brand_sub">AI 时代独立出版平台</span>
     </a>
 
     <div class="header-search">
       <span class="header-search-icon" aria-hidden="true">⌕</span>
-      <input id="globalSearch" type="search" placeholder="搜索书名、作者、主题（芯片 / AI / 量子）" aria-label="搜索全站书籍">
+      <input id="globalSearch" type="search" data-i18n-placeholder="nav.search_ph" placeholder="搜索书名、作者、主题（芯片 / AI / 量子）" aria-label="搜索全站书籍">
     </div>
 
     <nav class="nav-links" aria-label="主导航">
-      <a href="#flagship-2032" aria-current="page">《2032》置顶</a>
-      <a href="#bookstore">书城</a>
-      <a href="ledger/">文明总账</a>
-      <a href="answers/">总账问答</a>
-      <a href="calculator.html">坐标测算</a>
-      <a href="books.html">全部目录</a>
+      <a href="#flagship-2032" aria-current="page" data-i18n="nav.flagship">《2032》置顶</a>
+      <a href="#bookstore" data-i18n="nav.store">书城</a>
+      <a href="ledger/" data-i18n="nav.ledger">文明总账</a>
+      <a href="answers/" data-i18n="nav.answers">总账问答</a>
+      <a href="calculator.html" data-i18n="nav.calc">坐标测算</a>
+      <a href="books.html" data-i18n="nav.books">全部目录</a>
       <a href="en/">EN</a>
     </nav>
 
     <div class="header-actions">
       <button type="button" class="bag-btn" id="openBagBtn" aria-label="打开购书袋">
-        <span>购书袋</span>
+        <span data-i18n="nav.bag">购书袋</span>
         <span class="bag-count" id="bagCount">0</span>
       </button>
-      <a class="btn btn-dark btn-sm" href="publish.html">我要出书</a>
+      <a class="btn btn-dark btn-sm" href="publish.html" data-i18n="nav.publish">我要出书</a>
     </div>
   </div>
 </header>
@@ -655,13 +655,13 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <h1 class="hero-title">属于 AI 时代的独立书城与开放出版平台</h1>
-        <p class="hero-lead">重点深耕 6–16 岁儿童至高一硬核科学读物，同时向全球 AI 时代写作者开放入驻。电子书即时交付，实体纸书直连 Lulu 全球 1 本起印直邮，不被传统出版平台卡脖子。</p>
+        <h1 class="hero-title" data-i18n="home.hero_title">属于 AI 时代的独立书城与开放出版平台</h1>
+        <p class="hero-lead" data-i18n="home.hero_lead">重点深耕 6–16 岁儿童至高一硬核科学读物，同时向全球 AI 时代写作者开放入驻。电子书即时交付，实体纸书直连 Lulu 全球 1 本起印直邮，不被传统出版平台卡脖子。</p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#bookstore">逛分龄书城</a>
-          <a class="btn btn-secondary" href="#ai-guide">体验 AI 分龄伴读</a>
-          <a class="btn btn-secondary" href="publish.html">我要出书（90–92% 分成）</a>
+          <a class="btn btn-primary" href="#bookstore" data-i18n="home.cta_store">逛分龄书城</a>
+          <a class="btn btn-secondary" href="#ai-guide" data-i18n="home.cta_ai">体验 AI 分龄伴读</a>
+          <a class="btn btn-secondary" href="publish.html" data-i18n="home.cta_publish">我要出书（90–92% 分成）</a>
         </div>
 
         <div class="platform-facts">
@@ -870,14 +870,14 @@
 
       <div class="press-sub-strip" id="subscribe" style="margin-top:36px">
         <div>
-          <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:22px">订阅 2032 Press 新书与总账更新</h3>
-          <p style="margin:0;font-size:14.5px;color:var(--ink-2)">绝不发垃圾邮件。仅在独立书城新书上架、开放免费试读或 6.5 条物理预言迎现实检验节点时，发一封简短邮件通知您。</p>
+          <h3 style="margin:0 0 6px;font-family:var(--serif);font-size:22px" data-i18n="home.sub_title">订阅 2032 Press 新书与总账更新</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--ink-2)" data-i18n="home.sub_desc">绝不发垃圾邮件。仅在独立书城新书上架、开放免费试读或 6.5 条物理预言迎现实检验节点时，发一封简短邮件通知您。</p>
         </div>
-        <form data-press-subscribe data-lang="zh" data-source="zh-home">
+        <form data-press-subscribe data-lang="zh-CN" data-source="zh-home">
           <input class="hp-field" type="text" name="website_hp" tabindex="-1" autocomplete="off">
           <div class="press-sub-inline">
-            <input type="email" name="email" required placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
-            <button type="submit" class="btn btn-dark">订阅通知</button>
+            <input type="email" name="email" required data-i18n-placeholder="home.sub_ph" placeholder="输入您的电子邮箱" aria-label="输入您的电子邮箱">
+            <button type="submit" class="btn btn-dark" data-i18n="home.sub_btn">订阅通知</button>
           </div>
           <div class="form-feedback" data-press-feedback aria-live="polite"></div>
         </form>
@@ -1181,6 +1181,8 @@
 </script>
 <script src="vendor/qrcode.min.js"></script>
 <script src="crypto-pay.js"></script>
+<script src="i18n-dict.js" defer></script>
+<script src="i18n-global.js" defer></script>
 <script src="press-ui.js" defer></script>
 <script data-goatcounter="https://2032memo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
