@@ -1,9 +1,9 @@
 /* 2032 Press · Multi-Chain Crypto Checkout & On-Chain Hash Receipt Widget
- * Connects to https://farm.2032memo.com:8443/bookpay
+ * Connects via Cloudflare Edge proxy (https://press-2032-api.hanvart8.workers.dev)
  * Supports Base (USDC), BSC (USDT/USDC), Polygon (USDC/USDT), Arbitrum (USDC/USDT)
  */
 (function () {
-  const API_BASE = 'https://farm.2032memo.com:8443/bookpay';
+  const API_BASE = 'https://press-2032-api.hanvart8.workers.dev';
   const FALLBACK_RECIPIENT = '0x5A14eb8948D062D538F4BcE2a83CE91179e5f786';
   const IS_EN = /^\/en(\/|$)/.test(window.location.pathname);
 
@@ -37,7 +37,7 @@
     addrLabel: 'Author Self-Custody Address (0x...)',
     copyBtn: 'Copy Address',
     copied: 'Copied!',
-    warn: 'Send official USDC or USDT on the selected network only. Works with MetaMask, OKX, Trust, Coinbase, Binance withdrawal, or LeashWallet.',
+    warn: 'Send official USDC or USDT on the selected network only. Works with MetaMask, OKX, Trust, Coinbase, or Binance withdrawal.',
     emailLabel: 'Your email (for receipt & backup delivery)',
     emailPh: 'you@example.com',
     txLabel: 'Transaction Hash (TxHash)',
@@ -56,7 +56,7 @@
     errNet: 'Unable to reach verification server. Please retry in a moment or write to hello@2032memo.com.'
   } : {
     title: '加密货币扫码直购 · 自动查链即时发书',
-    sub: '0% 平台抽成 · 直达作者自托管钱包（LeashWallet）· 自动生成防篡改 SHA-256 链式读者凭证。',
+    sub: '0% 平台抽成 · 直达作者自托管钱包 · 自动生成防篡改 SHA-256 链式读者凭证。',
     step1: '1. 选择版本与低费链',
     step2: '2. 扫码或复制地址转账稳定币',
     step3: '3. 提交邮箱与交易哈希，3 秒链上验真领书',

@@ -4,7 +4,7 @@
  * 3. Wires author publishing application forms ([data-press-author-form]) to BookPay SQLite backend
  */
 (function () {
-  const API_BASE = 'https://farm.2032memo.com:8443/bookpay';
+  const API_BASE = 'https://press-2032-api.hanvart8.workers.dev';
   const GUMROAD_PRODUCT_RE = /^https:\/\/2032memo\.gumroad\.com\/l\/[a-zA-Z0-9_-]+/;
   let gumroadScriptRequested = false;
 
