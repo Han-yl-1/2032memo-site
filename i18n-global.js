@@ -87,6 +87,8 @@
     const pack = DICT[currentLang] || {};
     if (window.location.pathname.indexOf('publish.html') !== -1 && pack['pub.title']) {
       document.title = pack['pub.title'] + ' — 2032 Press';
+    } else if (window.location.pathname.indexOf('affiliates.html') !== -1 && pack['aff.title']) {
+      document.title = pack['aff.title'] + ' — 2032 Press';
     }
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       const key = el.getAttribute('data-i18n');
